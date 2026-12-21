@@ -14,6 +14,10 @@ a { color: var(--b); }
 #header { background: var(--bg2); padding: 10px 15px; border-bottom: 1px solid var(--bd); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 #header .brand a { color: var(--fg); text-decoration: none; font-size: 1.2em; font-weight: 700; }
 #header .brand span { font-size: .8em; color: var(--mut); margin-left: 10px; }
+#lang { display: flex; gap: 3px; flex-wrap: wrap; }
+#lang button { background: none; border: 1px solid var(--bd); color: var(--mut); padding: 3px 8px; border-radius: 4px; cursor: pointer; font-size: .78em; font-weight: 600; letter-spacing: .02em; }
+#lang button:hover { color: var(--wh); background: var(--bg3); }
+#lang button.on { background: var(--acc); border-color: var(--b); color: #fff; }
 #price-info { display: flex; align-items: center; gap: 8px; margin-left: auto; }
 #pr { font-size: 1.4em; font-weight: 700; }
 #status.st-ok { border-color: #238636; color: var(--g); }
@@ -26,7 +30,7 @@ a { color: var(--b); }
 #tf button, #prof-sel button, .seg button { background: none; border: 1px solid var(--bd); color: var(--mut); padding: 4px 10px; border-radius: 4px; cursor: pointer; font-size: .85em; }
 #tf button:hover, #prof-sel button:hover, .seg button:hover { color: var(--wh); background: var(--bg3); }
 #tf button.on, #prof-sel button.on, .seg button.on { background: var(--acc); border-color: var(--b); color: #fff; font-weight: 700; }
-#prof-sel::before { content: "Profil:"; color: var(--mut); font-size: .85em; align-self: center; margin-right: 3px; }
+#prof-lbl { font-size: .85em; align-self: center; }
 #upd { margin-left: auto; font-size: .8em; }
 
 .banner { margin: 8px 12px; padding: 10px 12px; border: 1px solid #da3633; border-left: 4px solid var(--r); border-radius: 6px; background: #2d1214; color: #ffa198; font-weight: 600; }
@@ -71,6 +75,7 @@ table.t td.n, table.t th.n { text-align: right; font-variant-numeric: tabular-nu
 @media (max-width: 700px) {
   #header .brand span { display: none; }
   #price-info { margin-left: 0; }
+  #lang { order: 3; }
   #ct { height: 38vh; min-height: 230px; }
   #panel { padding: 8px; }
   .grid { grid-template-columns: 1fr; }
