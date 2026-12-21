@@ -370,8 +370,12 @@
   var CONE_CAL = { 5: [0.8007, 0.8999, 7.24], 10: [0.8002, 0.8985, 6.86], 15: [0.8009, 0.899, 6.53], 20: [0.7999, 0.8991, 6.41], 30: [0.7989, 0.8976, 6.21], 60: [0.795, 0.8964, 5.35] };
   var CONE = { t: 0, err: null, last: null, vol: null, asof: null, q: null, hist: null, timer: null };
   function loadCone() {
-    fetch('https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&limit=1500', { cache: 'no-store' })
+    fetch(API + '/klines_1m.json', { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .catch(function () {
+        return fetch('https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&limit=1500', { cache: 'no-store' })
+          .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+      })
       .then(function (k) {
         k = k.slice(0, -1); // açıq (bitməmiş) şam çıxarılır
         if (k.length < 200) throw new Error(t('coneFew'));
