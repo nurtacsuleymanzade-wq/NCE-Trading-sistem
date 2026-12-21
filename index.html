@@ -1,23 +1,25 @@
 <!DOCTYPE html>
-<html lang="az">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NCE Trading System · BTCUSDT</title>
-<meta name="description" content="NCE: BTCUSDT order flow, volume profile (AMT), ICT strukturu, capital flow, likvidasiya xəritəsi və ölçülmüş yekdil qərar. Maliyyə məsləhəti deyil.">
-<link rel="stylesheet" href="assets/nce.css?v=20261104a">
+<meta name="description" content="NCE: BTCUSDT order flow, volume profile (AMT), ICT yapısı, capital flow, likidasyon haritası ve ölçülmüş konsensüs. Finansal tavsiye değildir.">
+<link rel="stylesheet" href="assets/nce.css?v=20261221a">
 <script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>
 </head>
 <body>
 <div id="app">
   <header id="header">
     <div class="brand"><a href="./">NCE Trading System</a><span>BTCUSDT · Binance USDT-M</span></div>
+    <div id="lang" class="lang-switch" role="group" aria-label="Dil"></div>
     <div id="price-info"><span id="pr">—</span><span id="cg" class="pill">—</span></div>
-    <div id="status" class="pill st-load" title="Backend vəziyyəti">yüklənir…</div>
+    <div id="status" class="pill st-load" title="Backend durumu">yükleniyor…</div>
   </header>
   <div id="toolbar">
     <div id="tf" role="tablist" aria-label="Zaman dilimi"></div>
-    <div id="prof-sel" aria-label="Qrafikdə göstərilən profil"></div>
+    <span id="prof-lbl" class="muted">Profil:</span>
+    <div id="prof-sel" aria-label="Grafikte gösterilen profil"></div>
     <span id="upd" class="muted"></span>
   </div>
   <div id="offline" class="banner" hidden></div>
@@ -26,14 +28,15 @@
     <div id="ct-delta"></div>
     <div id="legend" class="muted"></div>
   </section>
-  <nav id="tabs" aria-label="Bölmələr"></nav>
+  <nav id="tabs" aria-label="Bölümler"></nav>
   <main id="panel"></main>
   <footer id="foot">
-    <span>Data: Binance / Bybit / Deribit public · Mühərrik: nce-core (hər 60 s) · Bütün statistika tarixi jurnaldan, baza ilə müqayisədə.</span>
-    <b>Bu, maliyyə məsləhəti deyil.</b>
-    <a href="legacy/index.html">Köhnə sayt (arxiv)</a>
+    <span id="foot-data">Veri: Binance / Bybit / Deribit public · Motor: nce-core (her 60 s) · Tüm istatistikler tarihsel günlükten, baza ile karşılaştırmalı.</span>
+    <b id="foot-disc">Bu, finansal tavsiye değildir.</b>
+    <a id="foot-legacy" href="legacy/index.html">Eski site (arşiv)</a>
   </footer>
 </div>
-<script src="assets/nce-app.js?v=20261104a"></script>
+<script src="assets/i18n.js?v=20261221a"></script>
+<script src="assets/nce-app.js?v=20261221a"></script>
 </body>
 </html>
