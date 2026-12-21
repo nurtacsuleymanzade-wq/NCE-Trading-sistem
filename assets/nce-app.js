@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var QS = new URLSearchParams(location.search);
-  var API = (QS.get('api') || 'https://151.115.77.234.sslip.io/nce-api').replace(/\/$/, '');
+  var API = (QS.get('api') || 'https://130-61-29-131.sslip.io/nce-api').replace(/\/$/, '');
   var TFS = ['1s', '1m', '3m', '5m', '15m', '1h', '4h', '1D', '3D'];
   var PROFS = ['1h', '4h', '1D', '3D'];
   var EVAL = { '1s': '1m', '1m': '1m', '3m': '3m', '5m': '5m', '15m': '15m', '1h': '1h', '4h': '4h', '1D': '4h', '3D': '4h' };

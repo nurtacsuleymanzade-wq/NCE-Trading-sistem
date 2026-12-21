@@ -11,7 +11,7 @@ likvidasiya xəritəsi və **ölçülmüş** yekdil qərar. **Bu, maliyyə məsl
 |---|---|---|
 | Sayt (bu repo) | `index.html`, `assets/nce-app.js`, `assets/nce.css` | Bir nüsxə kod. TF: 1s, 1m, 3m, 5m, 15m, 1h, 4h, 1D, 3D. Panellər: yekdil qərar, TF matrisi, volume profile, ICT, capital flow, likvidasiya, ssenarilər, jurnal statistikası, metod |
 | Backend | private repo `nce-core` (VPS-də işləyir) | 7/24 collector (Binance/Bybit/Deribit public), hər 60 s mühərrik, jurnallar (hədəf, ICT, ssenari, proqnoz), yekdil qərar |
-| API | `https://151.115.77.234.sslip.io/nce-api/` | Yalnız oxuma JSON (`all.json`, `consensus.json`, `stats.json` …). CORS yalnız bu saytın domeninə |
+| API | `https://130-61-29-131.sslip.io/nce-api/` | Yalnız oxuma JSON (`all.json`, `consensus.json`, `stats.json` …). CORS yalnız bu saytın domeninə |
 | Data | VPS `/data/muhittin_models/ncecore/` + Google Drive `Muhittin/NCE_data` (gündə 2 dəfə) | Xam data (order book 100 ms, trade, OI, funding, likvidasiya, max pain), 1 s snapshot-lar, DuckDB jurnalları |
 | Arxiv | private repo `NCE-arxiv` (bütün branch-lar), VPS-də git bundle, bu repoda tag `arxiv-2026-10-14` | 14.10.2026-ya qədərki tam vəziyyət |
 
