@@ -1,6 +1,35 @@
 {
  "schema": 1,
  "symbol": "BTCUSDT",
- "events": [],
- "updated_utc3": "2026-12-31T01:09:45+03:00"
+ "events": [
+  {
+   "id": "T20261231-0154-KK-L",
+   "time_ms": 1798671240000,
+   "time_utc3": "2026-12-31T01:54:00+03:00",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49603.8,
+   "entry": 49600,
+   "stop": 49470,
+   "target": 50008,
+   "trigger_values": {
+    "close_15m_0100": 49736.6,
+    "close_15m_0115": 49562.1,
+    "vah": 49175,
+    "oi_chg_15m_pct": 0.611,
+    "oi_chg_1h_pct": 0.178,
+    "taker_5m_1": 1.61,
+    "taker_5m_2": 1.74
+   },
+   "mechanism": "Değer üstünde yeni fiyat kabulü + satıcı savunmasının çekilmesi; geri çekilmede alıcılar 50008 likiditesine taşır.",
+   "evidence": "veri birikiyor",
+   "text_tr": "LONG sinyali (kağıt) — Kabul + kırılım\nGiriş 49600 (limit, 01:54'te doldu) · Stop 49470 · Hedef 50008 (günün tepesi; üstte HVN yok) → brüt 3.14R, ücret sonrası 2.76R\nKombo: Kabul + kırılım (Smart Money teyidi yok – SM net short; Balina emilimi yok)\nTrader tipi: belirsiz (son 5×1dk barda 4 tipin eşiği tutmadı)\nTetikler: 15dk kapanışlar VAH 49175 üstü (01:00=49737, 01:15=49562); OI 15dk +0.61% / 1s +0.18% (01:43); taker 5dk 1.61→1.74; 49798–49828 fut ask duvarları (84/48.8/37.6 BTC) blöf/çekildi.\nYakın duvarlar: izlenen ≥10× medyan duvar yok; Oracle: 49600 fut ask (184.5 BTC, 11.3 BTC işlem) blöf-çekildi, 49623 fut bid kırıldı, 49531/49489 fut bid blöf.\nKanıt: veri birikiyor (n=0)\nMekanizma: değer (VAH 49175) üstünde yeni fiyat kabul ediliyor ve satıcı savunması çekildi; geri çekilmede alıcılar devam ederse 50008 likiditesi hedef."
+  }
+ ],
+ "updated_utc3": "2026-12-31T01:59:02+03:00"
 }
