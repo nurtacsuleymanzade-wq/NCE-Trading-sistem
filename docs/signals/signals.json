@@ -56,7 +56,38 @@
    "mechanism": "Yeni değer kabulü sürüyor; risk sıfırlandı, hedef 50008 tepe likiditesi.",
    "evidence": "veri birikiyor",
    "text_tr": "STOP TAŞINDI (LONG, Kabul + kırılım, T20261231-0154-KK-L): stop 49470 → 49600 (giriş/BE). Tetik: 02:18'de 1dk tepe 49878.3 ≥ planlanan 49850 BE eşiği; fiyat 49808 (+1.6R açık kâr), hedef 50008 aynı. Trader tipi: belirsiz. Bağlam: 24s değerin üstünde kabul (VAH 49175, POC 48662), OI 1s +1.44%, 15dk +0.28%, funding 0.0036%, squeeze normal (long 31.8 / short 48). Yakın duvarlar (≥10× medyan yok, Oracle etiketleri): 49758.6 spot alış 13.1 BTC tutuyor; 49801 fut alış 38.7 BTC kırıldı; 49849.5 fut satış 28 BTC blöf; 49883.6 fut satış 44.8 BTC blöf. Kanıt: veri birikiyor (n=0). Mekanizma: fiyat yeni değeri kabul ediyor; risk sıfırlanarak 50008 tepe likiditesine kadar pozisyon serbest bırakılıyor."
+  },
+  {
+   "id": "T20261231-0154-KK-L-close-1798674180332",
+   "ref_id": "T20261231-0154-KK-L",
+   "time_ms": 1798674180332,
+   "time_utc3": "2026-12-31T02:43:00+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49729.6,
+   "entry": 49600,
+   "stop": 49600,
+   "target": 50008,
+   "result": "win",
+   "pnl_pct": 0.723,
+   "trigger_values": {
+    "high_1m_0237": 50170,
+    "exit": 50008,
+    "gross_R": 3.14,
+    "net_R": 2.76
+   },
+   "mechanism": "Değer üstü kabul 50008 tepe likiditesine taşıdı.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "LONG KAPANDI – HEDEF (Kabul + kırılım, T20261231-0154-KK-L): giriş 49600 → çıkış 50008 (02:37'de 1dk tepe 50170, aynı mumda stop 49600 görülmedi). Sonuç: brüt +3.14R, %0.10 ücret sonrası net +2.76R. Toplam: +2.76R (1 işlem). Kabul + kırılım kaydı: 1/1 kazanç (n=1, veri birikiyor). Trader tipi: belirsiz. Sonrası: fiyat 49730'a geri döndü; 60 dk'da short likidasyonu $249k. Yakın duvarlar (≥10× medyan yok, Oracle etiketleri): 49844.5 spot alış 30.2 BTC kırıldı; 49824.3 ve 49801.1 vadeli alış kırıldı; 49901 spot alış blöf. Mekanizma: değer üstündeki kabul 50008 tepe likiditesine taşıdı ve shortlar likide oldu."
   }
  ],
- "updated_utc3": "2026-12-31T02:23:36+03:00"
+ "updated_utc3": "2026-12-31T02:43:01+03:00"
 }
