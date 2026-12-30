@@ -29,7 +29,34 @@
    "mechanism": "Değer üstünde yeni fiyat kabulü + satıcı savunmasının çekilmesi; geri çekilmede alıcılar 50008 likiditesine taşır.",
    "evidence": "veri birikiyor",
    "text_tr": "LONG sinyali (kağıt) — Kabul + kırılım\nGiriş 49600 (limit, 01:54'te doldu) · Stop 49470 · Hedef 50008 (günün tepesi; üstte HVN yok) → brüt 3.14R, ücret sonrası 2.76R\nKombo: Kabul + kırılım (Smart Money teyidi yok – SM net short; Balina emilimi yok)\nTrader tipi: belirsiz (son 5×1dk barda 4 tipin eşiği tutmadı)\nTetikler: 15dk kapanışlar VAH 49175 üstü (01:00=49737, 01:15=49562); OI 15dk +0.61% / 1s +0.18% (01:43); taker 5dk 1.61→1.74; 49798–49828 fut ask duvarları (84/48.8/37.6 BTC) blöf/çekildi.\nYakın duvarlar: izlenen ≥10× medyan duvar yok; Oracle: 49600 fut ask (184.5 BTC, 11.3 BTC işlem) blöf-çekildi, 49623 fut bid kırıldı, 49531/49489 fut bid blöf.\nKanıt: veri birikiyor (n=0)\nMekanizma: değer (VAH 49175) üstünde yeni fiyat kabul ediliyor ve satıcı savunması çekildi; geri çekilmede alıcılar devam ederse 50008 likiditesi hedef."
+  },
+  {
+   "id": "T20261231-0154-KK-L-sm-1798673014805",
+   "ref_id": "T20261231-0154-KK-L",
+   "time_ms": 1798673014805,
+   "time_utc3": "2026-12-31T02:23:00+03:00",
+   "type": "stop_move",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49808.3,
+   "entry": 49600,
+   "stop": 49600,
+   "target": 50008,
+   "trigger_values": {
+    "high_1m_0218": 49878.3,
+    "be_threshold": 49850,
+    "old_stop": 49470,
+    "oi_chg_1h_pct": 1.437,
+    "oi_chg_15m_pct": 0.282
+   },
+   "mechanism": "Yeni değer kabulü sürüyor; risk sıfırlandı, hedef 50008 tepe likiditesi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "STOP TAŞINDI (LONG, Kabul + kırılım, T20261231-0154-KK-L): stop 49470 → 49600 (giriş/BE). Tetik: 02:18'de 1dk tepe 49878.3 ≥ planlanan 49850 BE eşiği; fiyat 49808 (+1.6R açık kâr), hedef 50008 aynı. Trader tipi: belirsiz. Bağlam: 24s değerin üstünde kabul (VAH 49175, POC 48662), OI 1s +1.44%, 15dk +0.28%, funding 0.0036%, squeeze normal (long 31.8 / short 48). Yakın duvarlar (≥10× medyan yok, Oracle etiketleri): 49758.6 spot alış 13.1 BTC tutuyor; 49801 fut alış 38.7 BTC kırıldı; 49849.5 fut satış 28 BTC blöf; 49883.6 fut satış 44.8 BTC blöf. Kanıt: veri birikiyor (n=0). Mekanizma: fiyat yeni değeri kabul ediyor; risk sıfırlanarak 50008 tepe likiditesine kadar pozisyon serbest bırakılıyor."
   }
  ],
- "updated_utc3": "2026-12-31T01:59:02+03:00"
+ "updated_utc3": "2026-12-31T02:23:36+03:00"
 }
