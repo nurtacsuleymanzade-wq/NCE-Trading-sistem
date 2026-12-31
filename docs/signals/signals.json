@@ -1654,7 +1654,41 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL)\n• Değer kenarı testi — 4s VAH 49275, ikinci yukarı test: son 15 dk tepe 49327.1 (seviyenin +%0.10 üstü, eşik ≥%0.02), fiyat şimdi 49275.4 (tam seviyede). Test sırasında vadeli 5dk delta +75.7 / +106.5 BTC (~$8.98M toplam), spot −6.1 BTC; OI 15dk −%0.13, 1s −%0.16 (yükseliş yine short kapanışından, yeni pozisyon açılmıyor); son 60 dk long liq $124K, short liq $1.9K. Önde 49380–49390 satış kovaları (~1.8×, duvar değil), 49396/49400 tepe. Trader tipi: belirsiz (delta ~1.2× medyan, 2× eşiğinin altında). İlk test 23:25'te reddedilmişti. Sonuç sonraki turda: kabul = 15m kapanış 49275 üstünde, red = 15 dk içinde değerin içine dönüş.\nMekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). OI düşerken gelen tekrar test genelde zayıf alım demektir.\nKanıt: veri birikiyor (n=1 sonuçlanmış 4s VAH testi: 1 red)."
+  },
+  {
+   "id": "LT-VAH4H-49275-red2-1798751756431",
+   "time_ms": 1798751756431,
+   "time_utc3": "2027-01-01T00:15:30+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49260.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49275,
+   "kind": "red",
+   "ref_id": "LT-VAH4H-49275-probe2-1798751141000",
+   "trigger_values": {
+    "level_vah_4h": 49275,
+    "probe_high": 49327.1,
+    "close_15m_0000": 49255.6,
+    "close_5m_0005": 49192.7,
+    "low_after": 49163.7,
+    "fut_delta_5m_0000": 106.5,
+    "fut_delta_5m_0005": -35.7,
+    "fut_delta_5m_0010": 101,
+    "oi_chg_15m_pct": -0.119,
+    "oi_chg_1h_pct": -0.165,
+    "move_after_pct": -0.03,
+    "max_adverse_pct": -0.23
+   },
+   "mechanism": "VAH üstüne çıkışta OI düştü, yeni katılımcı gelmedi; açık artırma fiyatı reddedip değere geri itti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu — 4s VAH 49275 (00:05 2. test, tepe 49327.1): RED. 00:00–00:15 15dk mumu 49255.6'da VAH altında kapandı; 00:05 5dk mumu 49192.7 ile 15 dk içinde değere döndü. Sonrası: dip 49163.7 (VAH'a göre −%0.23), şimdi 49260.4 (−%0.03). Test sırasında fut delta 5dk +106.5 / −35.7 / +101.0 BTC, OI 15dk −%0.12, 1s −%0.17. Trader tipi: belirsiz (delta ~1× medyan, 2× eşik altı). Mekanizma: VAH üstüne çıkışta OI düştü, yeni katılımcı gelmedi; açık artırma fiyatı reddedip değere geri itti. Kanıt: veri birikiyor.\nAçık işlem yok; Grup 1–4 tetikleri yok."
   }
  ],
- "updated_utc3": "2027-01-01T00:06:00+03:00"
+ "updated_utc3": "2027-01-01T00:15:58+03:00"
 }
