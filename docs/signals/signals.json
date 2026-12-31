@@ -439,7 +439,81 @@
    "mechanism": "Değer kenarında açık artırma ya yeni satıcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "(yukarıdaki Akış haberinin parçası)"
+  },
+  {
+   "id": "AGGR-L-1798728217716",
+   "time_ms": 1798728217716,
+   "time_utc3": "2026-12-31T17:44:00+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 51026.6,
+   "entry": null,
+   "stop": null,
+   "target": 51154.2,
+   "trigger_values": {
+    "delta_btc_5m": 433.9,
+    "x_median": 5.04,
+    "median_btc": 86.1,
+    "move_pct": 0.376,
+    "oi_15m_pct": 0.135,
+    "tgt_plus025": 51154.2,
+    "tgt_vp_hvn": 51212.5,
+    "tgt_day_high": 51740
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.",
+   "evidence": {
+    "hit_rate": 0.492,
+    "n": 254,
+    "control": 0.448,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 17:44 UTC+3, fiyat ~51027\n• Agresyon patlaması LONG (17:35 5dk barı, kapandı): vadeli delta +433.9 BTC (~$22.2M), 24s medyanın 5.0× (medyan 86.1 BTC), fiyat +%0.38 (50960→51152); OI 15dk +%0.135; tip: inisiyatif (ask duvarları 50966/51064/51088/51093 crossed_cancelled çekildi). Önde ince profil. Hedefler (aggr_reach_live, 60dk OOS): +%0.25 51154 → %49.2 vs kontrol %44.8 (n=254, zayıf); sıradaki VP/HVN 51212.5 → %31.0 vs %29.2 (n=229, zayıf); gün tepesi 51740 → %33.9 vs %27.7 (n=192, 240dk, zayıf, mesafe uyarısı). Not: canlı 5dk penceresi şu an patlama göstermiyor (fiyat 51027'ye geri çekildi), oranlar yalnızca bilgi. TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta ulaştı (HVN %36.8 vs ters %38.9), tüm gruplar %0.10 fee sonrası net negatif — güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif piyasa emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.\n• Değer kenarı testi — 4s VAH 51100 probu: 17:38 tepe 51239.9 (%0.27 üstü; günlük VAH 51275'e ulaşmadı), prob sırasında delta +433.9 BTC, OI 15dk +%0.135. Şimdi 51027 → değer içine döndü, 'red' adayı (17:45 15dk kapanışıyla kesinleşecek). Kanıt: veri birikiyor. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).\n• Sonuç — 4s VAL 50850 (17:26 probu): 17:15–17:30 15dk kapanışı 50757.9 ile teknik 'kabul', ama 17:31'de geri alındı (başarısız kabul); sonrasında +%0.53 (51027). Günlük VAL 50750: dip 50716.9 sonrası red. 17:26 SHORT agresyon sonucu: 15dk sonra 51092 (+%0.60, ters yön). Kanıt: veri birikiyor.\nAçık işlem yok; grup 1–4 tetiği yok."
+  },
+  {
+   "id": "LT-4hVAH-probe-1798728217716",
+   "time_ms": 1798728217716,
+   "time_utc3": "2026-12-31T17:44:00+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 51026.6,
+   "level": 51100,
+   "kind": "probe",
+   "trigger_values": {
+    "high": 51239.9,
+    "through_pct": 0.27,
+    "delta_btc": 433.9,
+    "oi_15m_pct": 0.135
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur ya da fiyatı reddeder.",
+   "evidence": "veri birikiyor",
+   "text_tr": "• Değer kenarı testi — 4s VAH 51100 probu: 17:38 tepe 51239.9 (%0.27 üstü; günlük VAH 51275'e ulaşmadı), prob sırasında delta +433.9 BTC, OI 15dk +%0.135. Şimdi 51027 → değer içine döndü, 'red' adayı (17:45 15dk kapanışıyla kesinleşecek). Kanıt: veri birikiyor. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red)."
+  },
+  {
+   "id": "LT-4hVAL-kabul-1798728217716",
+   "time_ms": 1798728217716,
+   "time_utc3": "2026-12-31T17:44:00+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "tuzak",
+   "price": 51026.6,
+   "level": 50850,
+   "kind": "kabul",
+   "trigger_values": {
+    "close_15m": 50757.9,
+    "move_after_pct": 0.53
+   },
+   "mechanism": "15dk kapanış altında kalan satıcılar geri alımla sıkıştı.",
+   "evidence": "veri birikiyor",
+   "text_tr": "• Sonuç — 4s VAL 50850 (17:26 probu): 17:15–17:30 15dk kapanışı 50757.9 ile teknik 'kabul', ama 17:31'de geri alındı (başarısız kabul); sonrasında +%0.53 (51027). Günlük VAL 50750: dip 50716.9 sonrası red. 17:26 SHORT agresyon sonucu: 15dk sonra 51092 (+%0.60, ters yön). Kanıt: veri birikiyor."
   }
  ],
- "updated_utc3": "2026-12-31T17:27:12+03:00"
+ "updated_utc3": "2026-12-31T17:43:39+03:00"
 }
