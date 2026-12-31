@@ -1829,7 +1829,36 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi — 4s VAL 49200: 02:29'da 49188.1'e sondalandı (%0.024 altı, eşik ≥%0.02). Sonda sırasında 02:25 5dk fut delta −163 BTC (~$8.0M, ~1.7× medyan, <2×), spot −24.2 BTC; OI 15dk +%0.00, 1s −%0.11 (yeni short birikimi yok). Fiyat şimdi 49214.7, değerin içine geri döndü. Oracle: fut bid 49118 (34 BTC) blöf, spot ask 49246/49257 tutuyor. Trader tipi: belirsiz (delta <2× medyan). Sonuç (kabul: 15m kapanış 49200 altı / red: 15 dk içinde içeride) sonraki turda.\nMekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red); OI düşüşü satışın yeni pozisyondan çok long kapanışı olduğunu gösteriyor.\nKanıt: veri birikiyor (n=9 önceki sonda)."
+  },
+  {
+   "id": "LT-VAL4H-49200-red-1798760895723",
+   "ref_id": "LT-VAL4H-49200-probe-1798759994352",
+   "time_ms": 1798760895723,
+   "time_utc3": "2027-01-01T02:48:00+03:00",
+   "type": "level_test",
+   "kind": "red",
+   "level": "4s VAL 49200",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49297,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "level": 49200,
+    "probe_low": 49188.1,
+    "close_15m_0230": 49293.8,
+    "ref_price_probe": 49214.7,
+    "move_since_probe_pct": 0.17,
+    "fut_delta_5m_last3_btc": 71.5,
+    "oi_chg_15m_pct": 0.015
+   },
+   "mechanism": "VAL altında yeni satıcı bulunamadı; açık artırma fiyatı reddedip değere geri itti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi — SONUÇ: RED · 4s VAL 49200. 02:29 sondası dip 49188.1 (%0.024 altı), 02:30 15dk mumu 49293.8'de değer içinde kapandı (≥49200 → red). Sondadan bu yana fiyat 49214.7 → 49297 (+%0.17), 4s POC 49287.5'e döndü. Delta: 02:30/02:35/02:40 5dk fut +27.3/+14.2/+71.5 BTC; OI 15dk +%0.02. Trader tipi: belirsiz (delta <2× medyan, hareket <%0.15). Mekanizma: VAL altında yeni satıcı bulunamadı, açık artırma fiyatı reddedip değere geri itti. Kanıt: veri birikiyor (n=1).\nİşlem yok: sweep (49125 altı) ya da emilim tetiği oluşmadı; izlenen büyük/orta duvar yok (defter maks 2.5×)."
   }
  ],
- "updated_utc3": "2027-01-01T02:33:16+03:00"
+ "updated_utc3": "2027-01-01T02:48:17+03:00"
 }
