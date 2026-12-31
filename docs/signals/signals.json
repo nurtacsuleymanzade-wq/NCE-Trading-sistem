@@ -1366,7 +1366,48 @@
    "refills": 0,
    "tier": "buyuk",
    "text_tr": "🧱 Büyük duvar sonucu · TUTUYOR · alış 49080 (Oracle 49082.2). 21:43'te ~869 BTC ($42.7M, 19.3× medyan) olarak görüldü. Şimdi ~827 BTC ($40.6M, 17.9×, kalan ~%95), fiyattan −%0.02 (49090.9). Oracle 21:46'da tutuyor etiketledi: tepe 864.9 BTC, işlem gören 0.02 BTC (~%0), refill 0. Fiyat seviyeye dokundu ama vurulmadı; tepki henüz ölçülmedi (ref 49090.9). Son 5 dk fut delta +52.8 BTC, OI 15dk +%0.09.\nMekanizma: dev pasif alış seviyesi duruyor, satıcılar ona saldırmıyor. Ama bu 49030'daki blöfün yukarı taşınmış hâli olabilir; işlem görmedikçe niyet kanıtı değil.\nKanıt: TB-28 tutuyor %57, kontrol %59, n=14, anlamlı değil.\nAçık işlem yok; 49080 altına kabul gelirse 49000/48925 test edilir."
+  },
+  {
+   "id": "WALL-BUYUK-BID-49050-BLOF-1798743392843",
+   "time_ms": 1798743392843,
+   "time_utc3": "2026-12-31T21:56+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Büyük duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49148,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "start_btc": 894,
+    "oracle_peak_btc": 896.4,
+    "traded_btc": 0,
+    "delta_5m_2150_btc": -461.2,
+    "oi_15m_pct": -0.332,
+    "reaction_pct": 0.01
+   },
+   "mechanism": "Vurulmadan çekilip taşınan emir destek değil, yanıltma izidir.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 894,
+   "usd": 43850000,
+   "x_median": 21.5,
+   "dist_pct": -0.17,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "buyuk",
+   "text_tr": "🧱 Büyük duvar sonucu · BLÖF · alış 49050 (Oracle 49053.3). 21:53'te ~894 BTC ($43.9M, 21.5× medyan, fiyattan −%0.17) olarak görüldü. Oracle 21:54'te blöf etiketledi: tepe 896.4 BTC, işlem gören 0 BTC (%0), refill 0; defterde artık yok (49050 kovası $3.2M, 1.5×). Fiyat tepkisi: 49141 → 49148 (+%0.01).\nNot: bu aynı dev alış emrinin üçüncü taşınması (49030 blöf → 49080 tutuyor → 49050 blöf); hiçbir seviyede işlem görmedi. Ayrıca 21:50 5dk barında fut delta −461 BTC olmasına rağmen fiyat düşmedi; OI 15dk −%0.33 (pozisyon kapanıyor).\nMekanizma: vurulmadan çekilip taşınan emir destek değil, yanıltma izidir; gerçek alış pasif limitlerden geliyor.\nKanıt: TB-28 blöf %53, kontrol %34, n=17, anlamlı değil.\nAçık işlem yok; fiyat 4s değer içinde (VAL 48925)."
   }
  ],
- "updated_utc3": "2026-12-31T21:46:57+03:00"
+ "updated_utc3": "2026-12-31T21:56:34+03:00"
 }
