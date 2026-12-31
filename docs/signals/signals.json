@@ -247,7 +247,40 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi — 4s VAH 51050: 1dk tepe 51060.6 (+%0.021, eşik ≥%0.02). Prob sırasında 15:55 5dk vadeli net taker delta +$1.54M (24s medyan $4.72M’nin 0.33×’ı), +30 BTC; OI 15dk −%0.001. Fiyat şimdi 51023, değer içine döndü. Trader tipi: belirsiz (delta ≥2× medyan değil). Sonuç sonraki turda: kabul (15dk kapanış 51050 üstü) ya da red (15 dk içinde içeride kalırsa). Mekanizma: değer kenarında açık artırma ya yeni alıcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor (n=0)."
+  },
+  {
+   "id": "LT-4hVAH-red-1798722747477",
+   "ref_id": "LT-4hVAH probe 16:02",
+   "time_ms": 1798722747477,
+   "time_utc3": "2026-12-31T16:12:09+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 50936,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 51050,
+   "level_name": "4h VAH",
+   "kind": "red",
+   "trigger_values": {
+    "level_4h_vah": 51050,
+    "probe_high": 51060.6,
+    "close_1m_1600": 51029.35,
+    "move_after_pct": -0.27,
+    "fut_delta_5m_musd": -4.45,
+    "delta_x_median": 0.97,
+    "oi_chg_15m_pct": 0.051
+   },
+   "mechanism": "Üst kenarda yeni alıcı yok; açık artırma fiyatı reddedip değere döndürdü.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu — 4s VAH 51050: RED. 16:00’daki prob (tepe 51060.6) aynı dakika içinde değer içine kapandı (16:00 1dk kapanış ≈51029) ve 15 dk boyunca 51050 üstünde kapanış olmadı. Sonrasındaki hareket: 51050 → 50915 (−%0.27, 16:11 dibi 50889). Akış: 16:05 5dk vadeli net taker delta −$4.45M (24s medyan $4.61M’nin 0.97×’ı), taker 5m 1.49/0.99/0.68; OI 15dk +%0.051. Trader tipi: belirsiz (delta 2× medyanın altında). Mekanizma: üst kenarda yeni alıcı bulunamadı, açık artırma fiyatı reddedip değere/POC 50887.5’e geri döndü. Kanıt: veri birikiyor (n=1)."
   }
  ],
- "updated_utc3": "2026-12-31T16:03:01+03:00"
+ "updated_utc3": "2026-12-31T16:12:28+03:00"
 }
