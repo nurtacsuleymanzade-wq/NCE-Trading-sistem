@@ -1560,7 +1560,36 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması · LONG · S3 · inisiyatif: son 5dk fut delta +784.8 BTC (~$38.7M), 24s medyan |delta| 98.3 BTC'nin 7.99×'i, hareket +%0.148, 12 dk aynı yön; kapalı 22:30 barı +498.6 BTC / +%0.17. Önde ince profil (LVN/boşluk), değer alanı dışı. Patlama başlangıcı 49244.9.\n• Hedefler (TB-35 OOS, 60 dk): +%0.25 49441 → %51.5 vs kontrol %47.8 (n=103), ters yön %64.1, ücret sonrası −%0.13, zayıf · +%0.5 49565 → %35.0 vs %27.1 (n=103), zayıf · 24s VAL 49675 → %25.3 vs %26.8 (n=83), kanıt yok · HVN/POC 50887.5 → veri birikiyor (n=29).\n• TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla gitti (tüm patlamalar HVN'e %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesi ölçüyor — kanıt en iyi 'zayıf'.\n• Mekanizma: agresif market emirleri defteri pasif emirlerin dolduramayacağı hızda tüketiyor."
+  },
+  {
+   "id": "LT-VAH4H-49275-probe-1798748744000",
+   "time_ms": 1798748744000,
+   "time_utc3": "2026-12-31T23:25:44+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49295.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49275,
+   "kind": "probe",
+   "trigger_values": {
+    "level_vah_4h": 49275,
+    "price": 49295.4,
+    "beyond_pct": 0.042,
+    "fut_delta_5m_btc": 52.1,
+    "spot_delta_5m_btc": -3.6,
+    "taker_5m": 1.16,
+    "oi_chg_15m_pct": -0.041,
+    "oi_chg_1h_pct": -0.212
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL)\n• Değer kenarı testi — 4s VAH 49275 yukarı probu: fiyat 49295.4 (+%0.04 üstünde, eşik ≥%0.02). Prob sırasında 23:20 5dk vadeli delta +52.1 BTC (~$2.57M), spot −3.6 BTC; taker 1.16; OI 15dk −%0.04, 1s −%0.21 (yeni pozisyon yok, short kapanışı ağırlıklı). Önde: 49322.5/49342.5 satış duvarları Oracle'da blöf (çekildi), dünün LVN bölgesi 49287–49337 (ince), 49396 swing tepe. Trader tipi: belirsiz (delta ~0.6× medyan, eşik 2×). Sonuç (kabul = 15dk kapanış üstte / red = 15dk içinde değer içine dönüş) sonraki turda bildirilecek.\nMekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red); OI düşerken gelen prob genelde short kapanışıdır, yeni alıcı değil.\nKanıt: veri birikiyor (n=0 sonuçlanmış 4s VAH probu)."
   }
  ],
- "updated_utc3": "2026-12-31T22:38:02+03:00"
+ "updated_utc3": "2026-12-31T23:26:38+03:00"
 }
