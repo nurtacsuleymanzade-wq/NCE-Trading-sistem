@@ -376,7 +376,70 @@
    "mechanism": "Değer kenarında satıcılar yeni katılımcı bulamadı; açık artırma fiyatı reddetti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · sonuç RED: 16:32'de 4s VAL 50825 aşağı delinmişti (dip 50794.3, −%0.06). 15 dakika içinde fiyat değerin içine döndü, 15dk kapanışı seviyenin altında olmadı. Şimdi fiyat 50927.9, probdan beri +%0.23. 50800'deki büyük alış duvarı (~$41–43M, ~24×) 16:37'de 'tutuyor' etiketini almıştı. Son 5dk vadeli delta +43.1 BTC, OI 15dk −%0.078. Trader tipi: belirsiz (eşikler sağlanmadı). Mekanizma: değer kenarında satıcılar yeni katılımcı bulamadı, açık artırma fiyatı reddetti ve değerin içine geri itti. Kanıt: veri birikiyor."
+  },
+  {
+   "time_ms": 1798727230941,
+   "time_utc3": "2026-12-31T17:26:00+03:00",
+   "combo_groups": [],
+   "stop": null,
+   "entry": null,
+   "target": null,
+   "price": 50786.2,
+   "id": "AGGR-S-1798727230941",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "trader_type": "inisiyatif",
+   "trigger_values": {
+    "bar": "17:20",
+    "delta_btc": -277.4,
+    "delta_musd": -14.1,
+    "median_abs_delta_btc": 85.1,
+    "x_median": 3.26,
+    "move_pct": -0.39,
+    "next_vp_level": 50587.5,
+    "next_vp_ref_hit_pct": 31,
+    "next_vp_ref_control_pct": 29.2,
+    "next_vp_ref_opposite_pct": 32.8,
+    "next_vp_ref_n": 229
+   },
+   "mechanism": "Agresif piyasa satışları defteri pasif alıcıların doldurabileceğinden hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.31,
+    "n": 229,
+    "control": 0.292,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 17:26\n• Agresyon patlaması · SHORT: 17:20 5dk vadeli barında net taker delta −277.4 BTC (~−$14.1M). Bu, 24s medyanın (85.1 BTC) 3.26×'i. Fiyat aynı barda −%0.39 (50947 → 50747). Eşikler: ≥2× ve ≥%0.15. Trader tipi: inisiyatif (son 5dk'da vadeli bid yenen $31.5M vs ask $20.2M; 50800'deki büyük alış duvarı defterden kalktı). Önü ince (LVN/boşluk); sıradaki VP/LVN seviyesi 50587.5 (−%0.42). Oran: aggr_reach_live şu anki pencereyi ölçtü (−152.5 BTC, 1.79×, eşik altı), bu patlamaya özel oran vermedi. Sadece referans olarak 50587.5 hedefi için: OOS isabet %31.0 vs kontrol %29.2, ters yön %32.8, n=229, kanıt yok. TB-35 notu: patlamalardan sonra fiyat ters yönde aynı mesafeye de yaklaşık aynı sıklıkta ulaştı (tüm patlamalar sıradaki HVN'ye %36.8, ters yön %38.9). Her grup %0.10 ücret sonrası net negatif çıktı. Yani güç yönü değil, aralığın genişlediğini ölçüyor; kanıt en iyi ihtimalle zayıf. Mekanizma: agresif piyasa satışları defteri pasif alıcıların doldurabileceğinden hızlı tüketti.\n• Değer kenarı testi · prob: 4s VAL 50850, −%0.26 delindi; günlük VAL 50750, −%0.07 delindi (dip 50716.9). Fiyat şimdi 50786: günlük VAL'in üstünde, 4s VAL'in altında. OI 15dk −%0.12, yani satış yeni short açılmasından değil, long kapanmasından geliyor. 60dk long likidasyonu $115K (önceki run $26K). Mekanizma: değer kenarında açık artırma ya yeni satıcı bulur (kabul) ya da fiyatı reddeder (red). Sonucu 15dk kapanışlarına göre bildireceğim. Kanıt: veri birikiyor.\n• 16:37'de 'tutuyor' etiketi alan 50800 alış duvarı (~$40M, ~24×) artık defterde yok ve fiyat altına indi. Seviyede işlem gören hacmi ölçemediğim için duvara etiket vermiyorum (yenmiş mi, çekilmiş mi belli değil)."
+  },
+  {
+   "time_ms": 1798727230941,
+   "time_utc3": "2026-12-31T17:26:00+03:00",
+   "combo_groups": [],
+   "stop": null,
+   "entry": null,
+   "target": null,
+   "price": 50786.2,
+   "id": "LT-VAL-probe-1798727230941",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "trader_type": "inisiyatif",
+   "level": "4h VAL 50850 / günlük VAL 50750",
+   "kind": "probe",
+   "trigger_values": {
+    "val_4h": 50850,
+    "val_day": 50750,
+    "low": 50716.9,
+    "through_4h_pct": -0.26,
+    "through_day_pct": -0.067,
+    "oi_chg_15m_pct": -0.123,
+    "long_liq_60m_usd": 115402
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni satıcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "(yukarıdaki Akış haberinin parçası)"
   }
  ],
- "updated_utc3": "2026-12-31T16:49:41+03:00"
+ "updated_utc3": "2026-12-31T17:27:12+03:00"
 }
