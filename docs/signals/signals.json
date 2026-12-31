@@ -1798,7 +1798,38 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması — SHORT (agresif satıcı), S3. 02:00 5dk fut mumu: delta −868 BTC (~$43M), fiyat 49580.9 → 49396.1 (−%0.37). Script (son 5×1dk): −612.8 BTC = 24s medyanın (89.7) 6.8×'i, −%0.18, önde ince profil (LVN/boşluk). Oracle'da yenen bid duvarları: 49417 (44.8 BTC), 49401 (52.3), 49392 (45.1), 49385 (36.1). Footprint 02:05 PLAIN_MOM_5m short (delta z −2.23). Şimdi 49412.\n• Trader tipi: inisiyatif (|delta| ≥2×, −%0.37 ≥%0.15, karşı bid duvarları yendi).\n• Bağlam: 49725'e uzanan VAH üstü hareket OI artışı olmadan başarısız oldu; fiyat 4s değerin içine (VAH 49450 altı) döndü. 49450 altında 15m kapanış → 4s POC 49262.5 mıknatısı.\n• Hedefler (TB-35 OOS, 60dk, S3|ince): −%0.25 = 49304.6 → %51.5, n=103, kontrol %47.8, ters yön %64.1, net −%0.13, zayıf. −%0.5 = 49181.1 → %35.0 (n=103, kontrol %27.1), zayıf. Sıradaki HVN/POC 49162.5 (−%0.54): veri birikiyor (n=29); mesafe uyarısı: bu kovanın medyanı %2.0. Gün dibi 48743.5 (−%1.39): %32.2, n=59, kontrol %26.8, zayıf.\n• TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta ulaştı (HVN'e %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesini ölçüyor — kanıt en iyi ihtimalle zayıf.\n• Mekanizma: agresif piyasa satışları bid tarafını pasif alıcıların yenileyebileceğinden hızlı tüketti.\nAçık işlem yok (grup tetiği yok)."
+  },
+  {
+   "id": "LT-VAL4H-49200-probe-1798759994352",
+   "time_ms": 1798759994352,
+   "time_utc3": "2027-01-01T02:33:00+03:00",
+   "type": "level_test",
+   "kind": "probe",
+   "level": "4s VAL 49200",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49214.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "level": 49200,
+    "probe_low": 49188.1,
+    "beyond_pct": 0.024,
+    "fut_delta_5m_btc": -163,
+    "spot_delta_5m_btc": -24.2,
+    "oi_chg_15m_pct": 0.002,
+    "oi_chg_1h_pct": -0.11
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": {
+    "n": 9,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi — 4s VAL 49200: 02:29'da 49188.1'e sondalandı (%0.024 altı, eşik ≥%0.02). Sonda sırasında 02:25 5dk fut delta −163 BTC (~$8.0M, ~1.7× medyan, <2×), spot −24.2 BTC; OI 15dk +%0.00, 1s −%0.11 (yeni short birikimi yok). Fiyat şimdi 49214.7, değerin içine geri döndü. Oracle: fut bid 49118 (34 BTC) blöf, spot ask 49246/49257 tutuyor. Trader tipi: belirsiz (delta <2× medyan). Sonuç (kabul: 15m kapanış 49200 altı / red: 15 dk içinde içeride) sonraki turda.\nMekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red); OI düşüşü satışın yeni pozisyondan çok long kapanışı olduğunu gösteriyor.\nKanıt: veri birikiyor (n=9 önceki sonda)."
   }
  ],
- "updated_utc3": "2027-01-01T02:06:28+03:00"
+ "updated_utc3": "2027-01-01T02:33:16+03:00"
 }
