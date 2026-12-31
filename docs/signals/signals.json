@@ -280,7 +280,35 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu — 4s VAH 51050: RED. 16:00’daki prob (tepe 51060.6) aynı dakika içinde değer içine kapandı (16:00 1dk kapanış ≈51029) ve 15 dk boyunca 51050 üstünde kapanış olmadı. Sonrasındaki hareket: 51050 → 50915 (−%0.27, 16:11 dibi 50889). Akış: 16:05 5dk vadeli net taker delta −$4.45M (24s medyan $4.61M’nin 0.97×’ı), taker 5m 1.49/0.99/0.68; OI 15dk +%0.051. Trader tipi: belirsiz (delta 2× medyanın altında). Mekanizma: üst kenarda yeni alıcı bulunamadı, açık artırma fiyatı reddedip değere/POC 50887.5’e geri döndü. Kanıt: veri birikiyor (n=1)."
+  },
+  {
+   "id": "LT-4hVAL-1798723963301",
+   "time_ms": 1798723963301,
+   "time_utc3": "2026-12-31T16:32:00+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 50812.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": "4h VAL 50825",
+   "kind": "probe",
+   "trigger_values": {
+    "level": 50825,
+    "price": 50812.4,
+    "through_pct": -0.025,
+    "fut_delta_5m_btc": -18.6,
+    "oi_chg_15m_pct": 0.014,
+    "bid_wall_50800_musd": 40.09,
+    "bid_wall_x_median": 23.7
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · prob: 4s VAL 50825 aşağı delindi, fiyat 50812.4 (−%0.025, eşik ≥%0.02). Son kapanan 5dk vadeli delta −18.6 BTC (~−$0.95M), OI 15dk +%0.014. Trader tipi: belirsiz (eşikler sağlanmadı). Hemen altta 50800'de büyük alış duvarı var: ~789 BTC, $40.1M, medyanın 23.7×'i, %−0.12 uzakta. Yeni izleniyor; henüz bir sonucu/etiketi yok. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red); sonucu bir sonraki kapanışlarda bildireceğim. Kanıt: veri birikiyor."
   }
  ],
- "updated_utc3": "2026-12-31T16:12:28+03:00"
+ "updated_utc3": "2026-12-31T16:32:45+03:00"
 }
