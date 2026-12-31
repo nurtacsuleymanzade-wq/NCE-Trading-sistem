@@ -1328,7 +1328,45 @@
    "refills": 0,
    "tier": "orta",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta duvar · alış 49077: KIRILDI · inisiyatif. 21:32'de 'çekildi' diye bildirdiğim 49080 duvarının kalan kısmı 21:35'te Oracle tarafından kırıldı olarak etiketlendi: tepe 84.3 BTC, yenen 71.6 BTC (%85), refill 0. Fiyat 49029.7'ye kadar indi (−%0.10), şimdi 49126. O sırada 5 dk fut delta −36.8/−41.8 BTC, OI 15dk +%0.10. Mekanizma: agresif satıcılar kalan pasif alışları yiyip geçti, ama düşüş 49030 civarında durdu. Kanıt: TB-28 kırıldı %50, kontrol %39, n=12, anlamlı değil."
+  },
+  {
+   "id": "WALL-BUYUK-BID-49080-TUTUYOR-1798742815494",
+   "time_ms": 1798742815494,
+   "time_utc3": "2026-12-31T21:47+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Büyük duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49090.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "start_btc": 869,
+    "btc_now": 827,
+    "oracle_peak_btc": 864.9,
+    "traded_btc": 0.02
+   },
+   "mechanism": "Dev pasif alış duruyor, satıcılar saldırmıyor; işlem görmedikçe niyet kanıtı değil.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 827,
+   "usd": 40570000,
+   "x_median": 17.9,
+   "dist_pct": -0.017,
+   "traded_pct": 0,
+   "remaining_pct": 95,
+   "refills": 0,
+   "tier": "buyuk",
+   "text_tr": "🧱 Büyük duvar sonucu · TUTUYOR · alış 49080 (Oracle 49082.2). 21:43'te ~869 BTC ($42.7M, 19.3× medyan) olarak görüldü. Şimdi ~827 BTC ($40.6M, 17.9×, kalan ~%95), fiyattan −%0.02 (49090.9). Oracle 21:46'da tutuyor etiketledi: tepe 864.9 BTC, işlem gören 0.02 BTC (~%0), refill 0. Fiyat seviyeye dokundu ama vurulmadı; tepki henüz ölçülmedi (ref 49090.9). Son 5 dk fut delta +52.8 BTC, OI 15dk +%0.09.\nMekanizma: dev pasif alış seviyesi duruyor, satıcılar ona saldırmıyor. Ama bu 49030'daki blöfün yukarı taşınmış hâli olabilir; işlem görmedikçe niyet kanıtı değil.\nKanıt: TB-28 tutuyor %57, kontrol %59, n=14, anlamlı değil.\nAçık işlem yok; 49080 altına kabul gelirse 49000/48925 test edilir."
   }
  ],
- "updated_utc3": "2026-12-31T21:43:16+03:00"
+ "updated_utc3": "2026-12-31T21:46:57+03:00"
 }
