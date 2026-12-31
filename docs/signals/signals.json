@@ -1486,7 +1486,81 @@
    "remaining_pct": 97,
    "refills": 0,
    "tier": "buyuk"
+  },
+  {
+   "time_ms": 1798745879787,
+   "time_utc3": "2026-12-31T22:38:00+03:00",
+   "price": 49310.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "id": "WALL-BUYUK-ASK-49250-KIRILDI-1798745879787",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Duvar sonucu",
+   "trigger_values": {
+    "wall_px": 49250,
+    "peak_btc": 841,
+    "bucket_musd_2229": 42.56,
+    "bucket_musd_2233": 15.27,
+    "fut_delta_5m_2230_btc": 498.6,
+    "median_delta_btc": 98.3
+   },
+   "mechanism": "Agresif alıcılar pasif satış savunmasını yedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "💥 Büyük satış duvarı · KIRILDI · inisiyatif (Oracle wall_forward, 22:33)\n• Seviye: 49250–49257 (vadeli ask), tepe 841–864 BTC (~$41–42.6M), medyanın 18.5–23.5×'i\n• 22:29'da $42.56M → 22:33'te $15.27M (kalan ~%36), sonra geçildi; şimdi defterde yok (kalan ~%0). Seviyede yenen miktar snapshotta yok; Oracle 'broken' dedi. Refill 0\n• Fiyat 49310, duvarın %0.12 üstünde; etiketten beri tepki +%0.16 (49231→49310)\n• Trader tipi: inisiyatif — 22:30 5dk fut delta +498.6 BTC (24s medyan 98.3 BTC'nin 5.1×'i), bar +%0.17; 49292 (287 BTC blöf) ve 49300.6 (143 BTC yenmiş, kırıldı) ask'leri de gitti\n• Mekanizma: agresif alıcılar pasif satış savunmasını yedi; yukarıda ince profil (LVN) var.\n• Kanıt: TB-28 kırıldı %50 vs kontrol %39 (n=12) — anlamlı değil.",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 841,
+   "usd": 41400000,
+   "x_median": 23.5,
+   "dist_pct": -0.12,
+   "traded_pct": null,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "buyuk"
+  },
+  {
+   "time_ms": 1798745879787,
+   "time_utc3": "2026-12-31T22:38:00+03:00",
+   "price": 49310.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "id": "AGGR-LONG-S3-1798745879787",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "trigger_values": {
+    "delta_5m_btc": 784.8,
+    "strength_mult": 7.99,
+    "move_pct": 0.148,
+    "bar2230_delta_btc": 498.6,
+    "bar2230_move_pct": 0.172,
+    "t_p025": 49441.3,
+    "t_p05": 49564.6,
+    "t_val24h": 49675,
+    "t_hvn": 50887.5
+   },
+   "mechanism": "Agresif market emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması · LONG · S3 · inisiyatif: son 5dk fut delta +784.8 BTC (~$38.7M), 24s medyan |delta| 98.3 BTC'nin 7.99×'i, hareket +%0.148, 12 dk aynı yön; kapalı 22:30 barı +498.6 BTC / +%0.17. Önde ince profil (LVN/boşluk), değer alanı dışı. Patlama başlangıcı 49244.9.\n• Hedefler (TB-35 OOS, 60 dk): +%0.25 49441 → %51.5 vs kontrol %47.8 (n=103), ters yön %64.1, ücret sonrası −%0.13, zayıf · +%0.5 49565 → %35.0 vs %27.1 (n=103), zayıf · 24s VAL 49675 → %25.3 vs %26.8 (n=83), kanıt yok · HVN/POC 50887.5 → veri birikiyor (n=29).\n• TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla gitti (tüm patlamalar HVN'e %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesi ölçüyor — kanıt en iyi 'zayıf'.\n• Mekanizma: agresif market emirleri defteri pasif emirlerin dolduramayacağı hızda tüketiyor."
   }
  ],
- "updated_utc3": "2026-12-31T22:25:27+03:00"
+ "updated_utc3": "2026-12-31T22:38:02+03:00"
 }
