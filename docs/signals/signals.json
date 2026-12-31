@@ -653,7 +653,40 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı buluyor ya reddediyor.",
    "evidence": "veri birikiyor",
    "text_tr": "(üstteki Akış haberinde)"
+  },
+  {
+   "id": "LT-VAL-kabul-1798730734344",
+   "time_ms": 1798730734344,
+   "time_utc3": "2026-12-31T18:25:00+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 50390.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 50700,
+   "kind": "kabul",
+   "trigger_values": {
+    "val_today": 50700,
+    "close_15m_1815": 50409.1,
+    "dist_below_pct": 0.57,
+    "val_4h": 50575,
+    "probe_price_1759": 50611.6,
+    "move_since_probe_pct": -0.44,
+    "fut_delta_5m_btc_1805": -294.6,
+    "fut_delta_5m_btc_1810": -271.9,
+    "fut_delta_5m_btc_1815": -76.4,
+    "oi_chg_15m_pct": 0.385,
+    "long_liq_60m_usd": 880681,
+    "new_low": 50281.9
+   },
+   "mechanism": "Değer kenarında yeni satıcılar bulundu; OI artarak fiyat alt değeri kabul ediyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 18:25 UTC+3\n• Değer kenarı testi · KABUL: günlük VAL 50700 altında 15dk kapanış (18:00–18:15 kapanışı 50409.1, seviyenin %0.57 altı; 4s VAL 50575 de altında). Prob fiyatı 17:59 50611.6 → şimdi 50390.3 (−%0.44). Prob sırasında vadeli 5dk delta −$11.6M / −$10.7M / −$4.3M (BTC: −294.6 / −271.9 / −76.4), OI 15dk +%0.39 (yeni short), long liq 60dk $881K. Yeni dip 50281.9 (18:20).\n  Trader tipi: inisiyatif (18:05 5dk delta −294.6 BTC ≈3.4× medyan, −%0.36; OI artıyor).\n  Mekanizma: değer kenarında yeni satıcılar bulundu, açık pozisyon artarak fiyat alt değeri kabul ediyor.\n  Kanıt: veri birikiyor (n=0 kabul/red sonucu ölçülmedi).\nİzleme: 18:30 15dk kapanışı da 50700 altında + OI↑ → \"Kabul + kırılım\" SHORT koşulu oluşur (hedef sonraki HVN 48887.5). 50700 üstüne geri kapanış + long liq spike → \"Likidite süpürme\" LONG.\nDuvar: takip/orta duvar yok (defter maks 2.8× medyan); Akış Lab bid 50200 ~$13.8M (18:24'te doğdu) izleniyor, etiket yok."
   }
  ],
- "updated_utc3": "2026-12-31T18:14:45+03:00"
+ "updated_utc3": "2026-12-31T18:25:36+03:00"
 }
