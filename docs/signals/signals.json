@@ -1030,7 +1030,84 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 19:48 UTC+3\n• Değer kenarı testi (B) · gün dibi: 19:31 dibi 49140.3, 19:45'te 49101.6'ya kadar %0.08 aşıldı (eşik ≥%0.02); fiyat şimdi 49145. Test sırasında OI 15dk −%0.02 (1s −%1.84), son kapanan 5dk fut delta +324.7 BTC ama fiyat yükselmedi, oluşan 5dk −52 BTC; taker 5dk 1.32. Trader tipi: belirsiz (yeni short yok, OI artmıyor). 19:43'teki Balina emilimi için şart 'patlama dibinin altında yeni dip olmaması'ydı; bu dip 49101.6 ile kırıldı, teyit geçersiz. Sonuç (kabul/red) sonraki çalışmalarda: 15dk kapanış 49140 altında olursa kabul, 15 dakika içinde üstüne dönerse red. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor.\nBağlam: fiyat günlük VAL 50550 ve 4s VAL 49625 altında, değer dışında kabul ediyor; squeeze long 53.1 / short 57.8 normal; takip duvarı yok."
+  },
+  {
+   "id": "AGGR-S-1950-1798736655363",
+   "time_ms": 1798736655363,
+   "time_utc3": "2026-12-31T20:04:00+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49055.3,
+   "entry": null,
+   "stop": null,
+   "target": 48872.5,
+   "trigger_values": {
+    "delta_btc": -927.5,
+    "strength_x": 10.46,
+    "move_pct": -0.36,
+    "t_025": 48872.5,
+    "t_05": 48750,
+    "t_vp": 48787.5
+   },
+   "mechanism": "Agresif satış emirleri defteri pasif alıcıların doldurduğundan hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (20:04) — bilgi, işlem değil\n• 🔻 Agresyon patlaması SHORT (19:50 5dk, bekletilen): delta −927.5 BTC (~−$45.5M) = 10.46× medyan, fiyat −%0.36, kova S3, önü ince (LVN). Hedefler (TB-35 OOS, 60dk): 48872.5 (+%0.25) %51.5 vs kontrol %47.8 n=103 zayıf; 48750 (+%0.5) %35.0 vs %27.1 n=103 zayıf; 48787.5 VP %25.3 vs %26.8 n=83 kanıt yok. Sonuç: 19:51'de dip 48743.5 → +%0.25 ve +%0.5 hedeflerine ulaştı. Tip: inisiyatif. Mekanizma: agresif satış emirleri defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• 🔺 Agresyon patlaması LONG (19:55 5dk): delta +695.6 BTC (~+$34.1M) = 7.7× medyan (90.7 BTC), fiyat 49031.7→49139.2 (+%0.22), taker oranı 2.01; aynı barda FP_EXHAUST_5m (satıcı tükenmesi, delta_z −2.37). Tip: tükenme (−%1.3'lük düşüşten sonra satış agresyonu sönüp alıcı döndü). Canlı betik (20:03) şu an patlama görmüyor (5dk 3.37×, −%0.02), bu bar için oran yok → veri birikiyor. Önde: 49312.5 LVN, 49700 (24s VAL), 49762.5 HVN. Mekanizma: satıcılar tükenince agresif alıcılar ince defteri yukarı süpürdü.\n• 📍 Değer kenarı sonucu: gün dibi 49140.3 probu (19:48) → kabul (19:45 15dk kapanış 49139.2, marjinal) ve ardından 48743.5'e −%0.81 indi; şimdi 49055 (4s VAL 48925 üstü, dünün değer alanı içinde). Mekanizma: değer kenarında yeni satıcı bulundu, sonra dipte alıcı döndü. Kanıt: veri birikiyor.\nTB-35 notu: patlamalar ters yönde de benzer sıklıkta aynı mesafeye gidiyor (sonraki HVN %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesi ölçüyor — kanıt en iyi \"zayıf\".\nDurum: açık işlem yok. Likidite süpürme LONG tetikleri tam değil (long liq 60dk yalnız $1.21M, smart money 30dk akışı short), izlemede."
+  },
+  {
+   "id": "AGGR-L-1955-1798736655363",
+   "time_ms": 1798736655363,
+   "time_utc3": "2026-12-31T20:04:00+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "tukenme",
+   "price": 49055.3,
+   "entry": null,
+   "stop": null,
+   "target": 49312.5,
+   "trigger_values": {
+    "delta_btc": 695.6,
+    "strength_x": 7.7,
+    "move_pct": 0.22,
+    "taker_ratio": 2.01
+   },
+   "mechanism": "Satıcılar tükenince agresif alıcılar ince defteri yukarı süpürdü.",
+   "evidence": "veri birikiyor",
+   "text_tr": "(aynı Akış haberi)"
+  },
+  {
+   "id": "LT-DAYLOW-KABUL-1798736655363",
+   "time_ms": 1798736655363,
+   "time_utc3": "2026-12-31T20:04:00+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49055.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49140.3,
+   "kind": "kabul",
+   "trigger_values": {
+    "close_15m": 49139.2,
+    "low_after": 48743.5,
+    "move_after_pct": -0.81
+   },
+   "mechanism": "Değer kenarında yeni satıcı bulundu.",
+   "evidence": "veri birikiyor",
+   "text_tr": "(aynı Akış haberi)"
   }
  ],
- "updated_utc3": "2026-12-31T19:48:34+03:00"
+ "updated_utc3": "2026-12-31T20:04:16+03:00"
 }
