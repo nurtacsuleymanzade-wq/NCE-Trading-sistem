@@ -219,7 +219,35 @@
     "level": "zayif"
    },
    "text_tr": "🐋 Balina emilimi (yalnızca teyit, işlem değil) — 05:45 UTC+3, BTC 50909.9\n• Spot Large 1s net z = −1.77 (eşik ≤ −1.5); spot Large 1s net −16.49M$ (alım 0, satış 16.49M$)\n• Fiyat patlamanın dibi 50808.2'nin (05:36) altında yeni 1s dip yapmadı, şu an +0.20% üstünde\n• Bağlam: bugünkü değer içinde, POC 50887.5 hemen üstü (VAH 51475, VAL 50625); trader tipi belirsiz\n• Kanıt (TB-31, 4s LONG, %0.10 ücret sonrası): OOS n=121, isabet %50.4 vs kontrol %41.7, p=0.09 → zayıf (train n=170: %51.8 vs %44.9)\n• Mekanizma: büyük spot satıcılar alışa vuruyor ama pasif alıcılar emiyor, fiyat düşemiyor.\nTek başına işlem açılmaz; 1–4 gruplarından bir LONG gelirse combo_groups'a eklenecek."
+  },
+  {
+   "id": "LT-4hVAH-1798722179636",
+   "time_ms": 1798722179636,
+   "time_utc3": "2026-12-31T16:02:44+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 51023,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 51050,
+   "level_name": "4h VAH",
+   "kind": "probe",
+   "trigger_values": {
+    "level_4h_vah": 51050,
+    "probe_high": 51060.6,
+    "through_pct": 0.021,
+    "fut_delta_5m_musd": 1.54,
+    "delta_x_median": 0.33,
+    "oi_chg_15m_pct": -0.001
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi — 4s VAH 51050: 1dk tepe 51060.6 (+%0.021, eşik ≥%0.02). Prob sırasında 15:55 5dk vadeli net taker delta +$1.54M (24s medyan $4.72M’nin 0.33×’ı), +30 BTC; OI 15dk −%0.001. Fiyat şimdi 51023, değer içine döndü. Trader tipi: belirsiz (delta ≥2× medyan değil). Sonuç sonraki turda: kabul (15dk kapanış 51050 üstü) ya da red (15 dk içinde içeride kalırsa). Mekanizma: değer kenarında açık artırma ya yeni alıcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor (n=0)."
   }
  ],
- "updated_utc3": "2026-12-31T05:45:33+03:00"
+ "updated_utc3": "2026-12-31T16:03:01+03:00"
 }
