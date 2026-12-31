@@ -1622,7 +1622,39 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL)\n• Değer kenarı testi sonucu — 4s VAH 49275: RED. 23:25'teki yukarı test (49295.4) 15m kapanışla kabul edilmedi; fiyat 23:31'de 49257.4 ile değer içine döndü. Testten sonra dip 49217.7 (−%0.16), şimdi 49274.4 (−%0.04). Test boyunca vadeli 5dk delta pozitifti (+52.1 / +51.5 / +38.7 BTC) ama fiyat ilerlemedi. OI 1s −%0.25, yani yeni alıcı gelmedi. Trader tipi: belirsiz (delta ~0.5× medyan, 2× eşiğinin altında). Not: kayan 4s VAH şimdi 49250'ye indi; fiyat onun hemen üstünde.\nMekanizma: alım agresyonu değer kenarında pasif satıcılara çarptı ve yeni katılımcı bulamadı, açık artırma fiyatı reddetti.\nKanıt: veri birikiyor (n=1 sonuçlanmış 4s VAH testi, ilki bu)."
+  },
+  {
+   "id": "LT-VAH4H-49275-probe2-1798751141000",
+   "time_ms": 1798751141000,
+   "time_utc3": "2027-01-01T00:05:41+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49275.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49275,
+   "kind": "probe",
+   "trigger_values": {
+    "level_vah_4h": 49275,
+    "probe_high": 49327.1,
+    "beyond_pct": 0.106,
+    "fut_delta_5m_last2_btc": 182.2,
+    "spot_delta_5m_btc": -6.1,
+    "oi_chg_15m_pct": -0.129,
+    "oi_chg_1h_pct": -0.163,
+    "long_liq_60m_usd": 124426
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL)\n• Değer kenarı testi — 4s VAH 49275, ikinci yukarı test: son 15 dk tepe 49327.1 (seviyenin +%0.10 üstü, eşik ≥%0.02), fiyat şimdi 49275.4 (tam seviyede). Test sırasında vadeli 5dk delta +75.7 / +106.5 BTC (~$8.98M toplam), spot −6.1 BTC; OI 15dk −%0.13, 1s −%0.16 (yükseliş yine short kapanışından, yeni pozisyon açılmıyor); son 60 dk long liq $124K, short liq $1.9K. Önde 49380–49390 satış kovaları (~1.8×, duvar değil), 49396/49400 tepe. Trader tipi: belirsiz (delta ~1.2× medyan, 2× eşiğinin altında). İlk test 23:25'te reddedilmişti. Sonuç sonraki turda: kabul = 15m kapanış 49275 üstünde, red = 15 dk içinde değerin içine dönüş.\nMekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). OI düşerken gelen tekrar test genelde zayıf alım demektir.\nKanıt: veri birikiyor (n=1 sonuçlanmış 4s VAH testi: 1 red)."
   }
  ],
- "updated_utc3": "2026-12-31T23:40:24+03:00"
+ "updated_utc3": "2027-01-01T00:06:00+03:00"
 }
