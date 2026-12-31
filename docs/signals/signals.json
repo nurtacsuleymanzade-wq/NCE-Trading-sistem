@@ -595,7 +595,65 @@
    "mechanism": "Değer kenarı reddedildi; fiyat değere döndü.",
    "evidence": "veri birikiyor",
    "text_tr": ""
+  },
+  {
+   "id": "AGGR-S-1798730083592",
+   "time_ms": 1798730083592,
+   "time_utc3": "2026-12-31T18:14+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 50497.8,
+   "entry": null,
+   "stop": null,
+   "target": 49924.6,
+   "trigger_values": {
+    "delta_btc_5m": -294.6,
+    "x_median": 3.4,
+    "move_pct": -0.42,
+    "live_strength": 3.23,
+    "target_vp_49924_6_hit": 0.342,
+    "target_vp_n": 73,
+    "target_vp_control": 0.32,
+    "target_025_50367_2_hit": 0.416,
+    "target_025_n": 77,
+    "oi_15m_pct": 0.158
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif dolduruştan hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.342,
+    "n": 73,
+    "control": 0.32,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması SHORT · inisiyatif: 18:05 5dk barı delta −294.6 BTC (~$14.9M, ~3.4× 24s medyan 84.7 BTC), fiyat −%0.42 (50656.8→50446.2); canlı 5dk −273.1 BTC, 3.23× (S2), önü ince (LVN/boşluk); OI 15dk +%0.16 (yeni short), long liq 60dk $733K. Hedefler (TB-35 OOS, 60 dk): VP seviyesi/gün dibi 49924.6 (%1.13) %34.2 vs kontrol %32.0 n=73, zayıf; +%0.25 50367.2 %41.6 vs %44.9 n=77, kanıt yok; HVN 48387.5 veri birikiyor (n=21). Mesafe uyarısı: hedefler bu kovanın geçmiş medyanından uzak. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık o sıklıkta ulaştı (HVN %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif → güç yön değil, aralık genişlemesi ölçer. Mekanizma: agresif piyasa emirleri defteri pasif emirlerin dolduruşundan hızlı tüketiyor.\n• Değer kenarı testi · red→yeniden prob: 17:59 günlük VAL 50725 probu 15 dk içinde değere döndü (17:45–18:00 15dk kapanış 50715.3, 18:06 50784.6), ama 18:10'da 50350'ye yeni dip (17:56 dibi 50417.7 altı) ile tekrar VAL 50700 ve 4s VAL 50675 altına indi; 18:15 15dk kapanışı kabulü belirleyecek. Mekanizma: değer kenarında açık artırma ya yeni katılımcı buluyor ya fiyatı reddediyor. Kanıt: veri birikiyor (n=0).\n• Sonuç: 17:59 SHORT agresyonu 15 dk sonra 50497.8 (yönünde −%0.19)."
+  },
+  {
+   "id": "LT-VAL-red-1798730083592",
+   "time_ms": 1798730083592,
+   "time_utc3": "2026-12-31T18:14+03:00",
+   "type": "level_test",
+   "kind": "red",
+   "level": 50725,
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 50497.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "probe_low": 50417.7,
+    "close_15m": 50715.3,
+    "new_low": 50350
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı buluyor ya reddediyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "(üstteki Akış haberinde)"
   }
  ],
- "updated_utc3": "2026-12-31T17:59:18+03:00"
+ "updated_utc3": "2026-12-31T18:14:45+03:00"
 }
