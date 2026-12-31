@@ -1688,7 +1688,40 @@
    "mechanism": "VAH üstüne çıkışta OI düştü, yeni katılımcı gelmedi; açık artırma fiyatı reddedip değere geri itti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu — 4s VAH 49275 (00:05 2. test, tepe 49327.1): RED. 00:00–00:15 15dk mumu 49255.6'da VAH altında kapandı; 00:05 5dk mumu 49192.7 ile 15 dk içinde değere döndü. Sonrası: dip 49163.7 (VAH'a göre −%0.23), şimdi 49260.4 (−%0.03). Test sırasında fut delta 5dk +106.5 / −35.7 / +101.0 BTC, OI 15dk −%0.12, 1s −%0.17. Trader tipi: belirsiz (delta ~1× medyan, 2× eşik altı). Mekanizma: VAH üstüne çıkışta OI düştü, yeni katılımcı gelmedi; açık artırma fiyatı reddedip değere geri itti. Kanıt: veri birikiyor.\nAçık işlem yok; Grup 1–4 tetikleri yok."
+  },
+  {
+   "id": "LT-VAH4H-49275-kabul3-1798752806121",
+   "time_ms": 1798752806121,
+   "time_utc3": "2027-01-01T00:33:10+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49437.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49275,
+   "kind": "kabul",
+   "trigger_values": {
+    "level_vah_4h": 49275,
+    "close_15m_0015": 49430.3,
+    "beyond_pct": 0.32,
+    "high": 49466.4,
+    "fut_delta_5m_0015": 6,
+    "fut_delta_5m_0020": 155.3,
+    "fut_delta_5m_0025": 108.2,
+    "taker_ratio_5m": 1.402,
+    "short_liq_60m_usd": 110462,
+    "oi_chg_15m_pct": -0.156,
+    "oi_chg_1h_pct": -0.293,
+    "new_vah_4h": 49300
+   },
+   "mechanism": "Fiyat VAH üstünde kabul gördü ama OI düşüyor; yükselişi short kapanışı taşıyor, yeni alıcı henüz gelmedi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu — 4s VAH 49275 (00:20'deki 3. sonda): KABUL. 00:15–00:30 15dk mumu 49430.3'te VAH üstünde kapandı (seviyenin +%0.32 üstü); tepe 49466.4, şimdi 49437.1. Bu süredeki fut 5dk delta: +6.0 / +155.3 / +108.2 BTC, taker alış/satış 1.40; short liq 60dk $110K. Ancak OI 15dk −%0.16, 1s −%0.29 düşüyor: yükselişi yeni long değil short kapanışı taşıyor. 4s değer yukarı kayıyor (yeni VAH 49300). Önceki 00:05 sondasındaki 'red' 15 dk sonra bozuldu (49260 → 49437, +%0.36). Trader tipi: belirsiz (5dk delta 1.1–1.6× medyan, 2× eşik altı). Mekanizma: fiyat VAH üstünde kabul gördü ama OI düşüyor; short'lar kapanırken alım yapıyor, yeni alıcı henüz gelmedi. Kabul + kırılım LONG için ikinci 15m kapanış (00:45) ve OI artışı gerekiyor. Kanıt: veri birikiyor.\nAçık işlem yok."
   }
  ],
- "updated_utc3": "2027-01-01T00:15:58+03:00"
+ "updated_utc3": "2027-01-01T00:33:27+03:00"
 }
