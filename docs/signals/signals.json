@@ -1212,7 +1212,46 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 21:06\n• Orta duvar · alış (bid) 49080: 21:01'de yeni göründü (263 BTC, ~$12.9M, medyan seviyenin 5.5×, fiyattan −%0.11). 21:05'te Oracle wall_forward etiketi: TUTUYOR — tepe 233.2 BTC, yenen 5.65 BTC (işlem görme ~%2), kalan ~234 BTC (~$11.5M, 4.8×, ~%89), dolum 0, fiyattan −%0.03. Fiyat 49096'da, seviyenin hemen üstünde (tepki şimdilik +%0.03). Trader tipi: belirsiz (son 5dk delta −0.16M$, seviyeye karşı 2× agresyon yok).\n  Mekanizma: 49000 dibinden sonra pasif alıcı 49080'de bekliyor; satıcılar zorlamazsa fiyat bu seviyenin üstünde tutunuyor, yenilirse 49000/48925 (4s VAL) açılır.\n  Kanıt: TB-28 duvar çalışması tutuyor %57 vs kontrol %59, n=14 (anlamlı değil); kendi orta duvar ölçümümüz veri birikiyor."
+  },
+  {
+   "id": "WALL-ORTA-BID-49080-GONE-1798741948903",
+   "time_ms": 1798741948903,
+   "time_utc3": "2026-12-31T21:32+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "responsif",
+   "price": 49109.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "start_btc": 263,
+    "start_usd": 12910000,
+    "x_median_start": 5.5,
+    "touch_low": 49077,
+    "oracle_holding_px": 49076.6,
+    "oracle_peak_btc": 146.6,
+    "traded_btc": 3.05,
+    "net_aggr_5m_musd": -9.16,
+    "reaction_pct": 0.07
+   },
+   "mechanism": "Agresif satış pasif alış limitlerine çarptı, fiyat geçemedi; ardından emir çekildi.",
+   "evidence": "veri birikiyor",
+   "label": "tutuyor",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 263,
+   "usd": 12910000,
+   "x_median": 5.5,
+   "dist_pct": -0.06,
+   "traded_pct": 1.2,
+   "remaining_pct": 29,
+   "refills": 0,
+   "tier": "orta",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta duvar · alış 49080 — tutuyor → çekildi · responsif. 21:01'de 263 BTC ($12.9M, 5.5× medyan) olarak görülmüştü. 21:30'da fiyat 49077'ye kadar dokundu (−%0.006, geçmedi), Oracle seviyeyi 'tutuyor' etiketledi (49076.6, tepe 146.6 BTC, işlem gören ~3 BTC ≈ %1, refill 0). Ardından emir defterden büyük ölçüde çekildi: 49080 kovası artık ilk 3'te değil (<$3.8M, <%29 kalan). Fiyat tepkisi: dipten +%0.07 (49109). Son 5 dk: futures agresif satış $15.7M ve alış $6.6M (net −$9.2M ≈ 2× medyan), alış tarafından yenen $13.2M; OI 15dk −%0.02.\n  Mekanizma: agresif satış pasif alış limitlerine çarptı ama fiyat seviyeden geçemedi; savunma yapılıp emir geri çekildi, yani destek artık zayıf.\n  Kanıt: veri birikiyor (TB-28 tutuyor %57, kontrol %59, n=14, anlamlı değil).\nNot: fiyat 4s değer içinde (VAL 48925); açık işlem yok."
   }
  ],
- "updated_utc3": "2026-12-31T21:06:34+03:00"
+ "updated_utc3": "2026-12-31T21:32:31+03:00"
 }
