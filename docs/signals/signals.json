@@ -723,7 +723,74 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 18:42 UTC+3\n• Agresyon patlaması SHORT (S3): son 5dk net taker delta −432.3 BTC (~−$21.7M), 24s medyanın 5.05× (medyan 85.6 BTC; eşik ≥2×), fiyat −%0.34 (eşik ≥%0.15). Önde ince profil (LVN/boşluk, yoğunluk 0.65), patlama başlangıç stop seviyesi 50263.3. Trader tipi: inisiyatif (|delta| 5.05× medyan, fiyat delta yönünde −%0.34, 50168/50161/50100 bid duvarları çekildi — Oracle blöf). OI 15dk −%0.34 (yeni short değil, long kapanışı), long liq 60dk $1.16M.\n  Hedefler (TB-35 OOS, 60 dk): +%0.25 → 49967.2: %51.5 (n=103) vs kontrol %47.8, ters yön %64.1, ücret sonrası −%0.13, kanıt zayıf · +%0.5 → 49841.9: %35.0 (n=103) vs %27.1, zayıf · sıradaki VP/gün dibi 49924.6: %25.3 (n=83) vs %26.8, kanıt yok (mesafe uyarısı: şimdi %0.34, geçmiş medyan %1.10) · HVN 48387.5: veri birikiyor (n=29).\n  Uyarı (TB-35): fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla gitti (tüm patlamalar sıradaki HVN %36.8 vs ters %38.9), her grup ücret sonrası net negatif → güç yön değil, aralık genişlemesi ölçüyor; kanıt en iyi \"zayıf\".\n  Mekanizma: agresif market satışları defteri pasif alıcıların doldurabileceğinden hızlı tüketiyor.\n• Bağlam: fiyat 50097.6, günlük VAL 50675 altında kabul (60dk \"accepting_lower\"), POC 50887.5'in −790 altı; gün dibi 49924.6 %0.35 aşağıda. 18:25 VAL kabul haberinden beri −%0.58."
+  },
+  {
+   "id": "LT-DAYLOW-probe-1798732478862",
+   "time_ms": 1798732478862,
+   "time_utc3": "2026-12-31T18:54:00+03:00",
+   "type": "level_test",
+   "kind": "probe",
+   "level": 49924.6,
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49882.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "level": 49924.6,
+    "probe_low": 49743,
+    "beyond_pct": 0.36,
+    "fut_delta_5m_usd": -127447630,
+    "spot_delta_5m_usd": -24709190,
+    "spot_net_z": -30.23,
+    "oi_chg_15m_pct": -0.353
+   },
+   "mechanism": "Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 18:54 UTC+3\n• Değer kenarı testi: gün dibi 49924.6 kırıldı. Dip 49743 (seviyenin %0.36 altında; eşik ≥%0.02), fiyat şu an 49882.4 (hâlâ %0.08 altında). Prob sırasında 18:48 5dk vadeli delta −$127.4M (~-2549 BTC), spot delta −$24.7M (spot net z −30.2). Son 5dk vadeli agresif satış $199.7M, alış $72.3M; vadeli bid yenen $177.1M. OI: son veri 15dk −%0.35 (18:45 çubuğu, prob sonrası OI henüz gelmedi). Long liq 60dk $1.15M. Trader tipi: inisiyatif (|delta| medyanın çok üstünde, fiyat aynı yönde −%0.75, 50000 bidleri çekildi/yendi). Sonuç (kabul = 15dk kapanış altında, red = 15dk içinde geri dönüş) sonraki turda bildirilecek. Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor.\n  Not: agresyon patlaması SHORT soğuma süresinde (18:42 haberi, 18:57'ye kadar). Ayrı haber verilmedi, rakamlar yukarıda.\n• Orta duvar gitti: vadeli bid 50000. 18:51'de ~178 BTC ($8.9M), medyanın 5.0 katı, fiyatın %0.12 altındaydı. Oracle wall_forward etiketi blöf (crossed_cancelled; tepe 177 BTC, işlem 0 BTC, dolum 0). Yani fiyat gelmeden ya da gelirken emir çekildi. Spot bid 50000 (48.5 BTC) ise kırıldı (63.7 BTC işlem gördü). Trader tipi: inisiyatif. Fiyat tepkisi: 50045.6 → 49882.4 (−%0.33). Mekanizma: savunma emri çekilince satıcılar boşluğa indi. Kanıt (TB-28): blöf %53 vs kontrol %34, n=17, anlamlı değil.\nBağlam: günlük VAL 50650 altında kabul, POC 50887.5. Önde 49787–49862 LVN boşluğu var, dün değerin POC'si 48662.5 (açık/naked). Likidite süpürme LONG için değere geri kapanış ve long liq sıçraması henüz yok, bu yüzden işlem yok."
+  },
+  {
+   "id": "WALL-GONE-bid50000-1798732478862",
+   "time_ms": 1798732478862,
+   "time_utc3": "2026-12-31T18:54:00+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49882.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 178.4,
+   "usd": 8920000,
+   "x_median": 5,
+   "dist_pct": -0.12,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 50000,
+    "peak_btc": 177,
+    "traded_btc": 0,
+    "price_reaction_pct": -0.33
+   },
+   "mechanism": "Savunma emri çekilince satıcılar boşluğa indi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "(yukarıdaki Akış haberinin parçası)"
   }
  ],
- "updated_utc3": "2026-12-31T18:42:51+03:00"
+ "updated_utc3": "2026-12-31T18:54:40+03:00"
 }
