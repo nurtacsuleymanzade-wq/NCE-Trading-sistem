@@ -1140,7 +1140,41 @@
    "mechanism": "Dip bölgesinde pasif alıcılar limit emirlerle destek kurdu.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (20:18) — bilgi, işlem değil\n• 🧱 Orta duvar · yeni (20:08, throttle nedeniyle bekletildi): alış 49000 ≈339 BTC ($16.6M, 7.6× medyan, fiyata −%0.10) ve alış 49010 ≈307 BTC ($15.1M, 6.8× medyan, −%0.08). Eşik: ≥5× medyan ve ≥20 BTC, ±%0.5 içinde. Sonrası: fiyat bu bölgeden 49187.6'ya (+%0.26) yükseldi; duvarlar şu an defter kapsamı (±%0.27) dışında kaldığı için sonuç etiketi ölçülemedi (Oracle yalnız spot alış 48997 'tutuyor', 9.5 BTC, 12 yenileme). Tip: belirsiz. Mekanizma: dip bölgesinde pasif alıcılar limit emirlerle destek kurdu; niyetin izi, garanti değil. Kanıt: veri birikiyor (TB-28 duvar çalışmasında 'yeni' için oran yok).\n• ℹ️ Takipteki büyük satış duvarı 49070 (≈590 BTC, 13.2×) fiyat üstüne geçince defterden kayboldu; işlem gören hacim ölçülemediği için etiketlenmedi (kırıldı/blöf ayrımı yapılamıyor).\nDurum: açık işlem yok. Fiyat 4s POC 49187.5'te, dünün VAH 49175'i test ediyor. Likidite süpürme LONG için 15dk kapanış 49175 üstü + long liq teyidi bekleniyor (long liq 60dk $1.06M, zayıf; smart money akışı short)."
+  },
+  {
+   "id": "AGGR-S-2050-1798739740583",
+   "time_ms": 1798739740583,
+   "time_utc3": "2026-12-31T20:55:00+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49041.9,
+   "entry": null,
+   "stop": null,
+   "target": 48919.3,
+   "trigger_values": {
+    "delta_btc": -247.6,
+    "median_abs_delta_btc": 94.8,
+    "strength_mult": 2.61,
+    "move_5m_pct": -0.132,
+    "move_15m_pct": -0.33,
+    "t_048919_hit": 0.541,
+    "t_048919_n": 74,
+    "t_048919_ctrl": 0.406,
+    "t_048797_hit": 0.284,
+    "t_048743_hit": 0.342
+   },
+   "mechanism": "Agresif satış emirleri defteri pasif alımların doldurmasından hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.541,
+    "n": 74,
+    "control": 0.406,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 20:55\n• Agresyon patlaması SHORT (S1): son 5dk fut delta −247.6 BTC (~−$12.1M) = 24s medyanın 2.61× (medyan 94.8 BTC), 5dk fiyat −%0.13; 15dk −%0.33 (49202→49042), delta aynı yönde (−$5.8M, −$12.1M). Önde ince profil (LVN 48737.5), fiyat 4s POC 49187.5'ten koptu, 4s VAL 48925'e −%0.24. Trader tipi: belirsiz (5dk hareket <%0.15, karşı bid duvarı yenmedi; bid 49000 ~154 BTC 3× izleniyor).\n  Hedefler (TB-35 OOS, 60dk): 48919 (−%0.25) %54.1 vs kontrol %40.6, n=74, zayıf · 48797 (−%0.5) %28.4 vs %23.1, n=74, zayıf · 48743.5 (VP/gün dibi, −%0.61) %34.2 vs %29.1, n=73, zayıf (mesafe uyarısı: bu kovanın medyanı %0.30).\n  Uyarı: TB-35'te fiyat aynı mesafeye ters yönde de benzer sıklıkla gitti (tüm patlamalar sıradaki HVN %36.8 vs ters %38.9); tüm gruplar %0.10 ücret sonrası net negatif — güç yön değil, aralık genişlemesi ölçer.\n  Mekanizma: agresif satış emirleri defteri pasif alımların doldurmasından hızlı tüketiyor."
   }
  ],
- "updated_utc3": "2026-12-31T20:18:23+03:00"
+ "updated_utc3": "2026-12-31T20:55:42+03:00"
 }
