@@ -513,7 +513,89 @@
    "mechanism": "15dk kapanış altında kalan satıcılar geri alımla sıkıştı.",
    "evidence": "veri birikiyor",
    "text_tr": "• Sonuç — 4s VAL 50850 (17:26 probu): 17:15–17:30 15dk kapanışı 50757.9 ile teknik 'kabul', ama 17:31'de geri alındı (başarısız kabul); sonrasında +%0.53 (51027). Günlük VAL 50750: dip 50716.9 sonrası red. 17:26 SHORT agresyon sonucu: 15dk sonra 51092 (+%0.60, ters yön). Kanıt: veri birikiyor."
+  },
+  {
+   "time_ms": 1798729157142,
+   "time_utc3": "2026-12-31T17:59:00+03:00",
+   "combo_groups": [],
+   "price": 50611.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "id": "AGGR-S-1798729157142",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "trader_type": "inisiyatif",
+   "trigger_values": {
+    "delta_btc_5m": -932.3,
+    "median_abs_delta_btc": 85.3,
+    "x_median": 10.9,
+    "move_pct": -0.39,
+    "target_vp_50287_5_hit": 0.412,
+    "target_vp_n": 1096,
+    "target_m025_50461_7_hit": 0.462,
+    "target_hvn_48387_5_hit": 0.368
+   },
+   "mechanism": "Agresif piyasa satışları defteri pasif emirlerin dolumundan hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.412,
+    "n": 1096,
+    "control": 0.385,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 17:59 UTC+3, BTCUSDT 50611.6\n• Agresyon patlaması SHORT · inisiyatif: 17:50 5dk vadeli delta −932.3 BTC (~$47.2M), 24s medyan |delta| 85.3 BTC'nin ~10.9×'i; mum −%0.39 (50859→50661.5). Alış duvarları 50516–50918 çekildi (Oracle: blöf, crossed_cancelled). Önde ince profil (LVN/boşluk). Hedefler (60 dk, TB-35 OOS, sadece güce göre): sıradaki VP 50287.5 → %41.2, kontrol %38.5, n=1096, zayıf; −%0.25 50461.7 → %46.2, kontrol %41.3, n=1125, zayıf; HVN 48387.5 (%4.35 uzak, mesafe uyarısı) → %36.8, kontrol %35.1, n=728, zayıf. Not: script şu anki kayan 5 dakikada patlama görmüyor (−345 BTC, 4.05×, −%0.064), bu oranlar sadece referans. TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (sıradaki HVN 36.8% vs ters 38.9%), tüm gruplar %0.10 komisyon sonrası net negatif; güç yön değil aralık genişlemesi ölçüyor (kanıt en fazla zayıf). Mekanizma: agresif piyasa satışları defteri pasif emirlerin dolumundan hızlı tüketti.\n• Değer kenarı testi — günlük VAL 50725 probu: dip 50417.7 (seviyenin %0.61 altı), 4s VAL 50800 da aşıldı; prob sırasında delta −932 BTC, OI 15dk −%0.524 (long kapanışı), long liq 60dk $521K. Sonuç (kabul/red) bir sonraki 15dk kapanışında. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur ya da fiyatı reddeder. Kanıt: veri birikiyor.\n• Değer kenarı testi sonucu — 4s VAH 51100: RED. 17:38'de 51239.9'a çıktı, 15 dk içinde değere döndü; sonrası −%0.95 (51100→50611.6). Kanıt: veri birikiyor.\n• Önceki LONG agresyonu (17:44, 51026.6) 15dk sonra 50611.6: −%0.81, ters gitti.\nİşlem açılmadı: Kabul+kırılım SHORT için VAL altında 2×15m kapanış yok, Likidite süpürme LONG için fiyat değere geri dönmedi."
+  },
+  {
+   "time_ms": 1798729157142,
+   "time_utc3": "2026-12-31T17:59:00+03:00",
+   "combo_groups": [],
+   "price": 50611.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "id": "LT-VAL-probe-1798729157142",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "trader_type": "inisiyatif",
+   "level": 50725,
+   "kind": "probe",
+   "trigger_values": {
+    "level": 50725,
+    "low": 50417.7,
+    "through_pct": 0.61,
+    "delta_btc": -932.3,
+    "oi_15m_pct": -0.524
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur ya da fiyatı reddeder.",
+   "evidence": "veri birikiyor",
+   "text_tr": ""
+  },
+  {
+   "time_ms": 1798729157142,
+   "time_utc3": "2026-12-31T17:59:00+03:00",
+   "combo_groups": [],
+   "price": 50611.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "id": "LT-4hVAH-red-1798729157142",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "trader_type": "tukenme",
+   "level": 51100,
+   "kind": "red",
+   "trigger_values": {
+    "level": 51100,
+    "high": 51239.9,
+    "move_after_pct": -0.95
+   },
+   "mechanism": "Değer kenarı reddedildi; fiyat değere döndü.",
+   "evidence": "veri birikiyor",
+   "text_tr": ""
   }
  ],
- "updated_utc3": "2026-12-31T17:43:39+03:00"
+ "updated_utc3": "2026-12-31T17:59:18+03:00"
 }
