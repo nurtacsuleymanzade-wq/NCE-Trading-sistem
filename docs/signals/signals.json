@@ -349,7 +349,34 @@
     "level": "zayif"
    },
    "text_tr": "🧱 Duvar sonucu: TUTUYOR — alış (bid) 50800, büyük duvar. Kalınlık: ilk görüldüğünde ~789 BTC / $40.1M (23.7× medyan), şimdi ~839 BTC / $42.6M (24.7×). 16:32'de fiyat duvara geldi (1m dip 50794.3, seviyenin %0.011 altı, kesişme eşiği %0.05'in altında). Duvar küçülmedi, kalan %108, refill 0. Seviyede işlem gören hacmi ölçemiyorum (aggTrades/Oracle etiketi yok), bu yüzden emilim değil tutuyor dedim. 5 dakikadır geçilmedi. Uzaklık −%0.13. Fiyat tepkisi: 50812.4 → 50866.2 (+%0.11). Trader tipi: belirsiz (karşı delta −14.5 BTC, 2× medyan eşiğinin altında). Mekanizma: büyük pasif alıcı seviyeyi savunuyor, satıcılar geçemiyor. Kanıt (TB-28 duvar çalışması): tutuyor %57 vs kontrol %59, n=14, anlamlı değil."
+  },
+  {
+   "id": "LT-4hVAL-red-1798724979533",
+   "time_ms": 1798724979533,
+   "time_utc3": "2026-12-31T16:49:00+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 50927.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": "4h VAL 50825",
+   "kind": "red",
+   "trigger_values": {
+    "level": 50825,
+    "probe_low": 50794.3,
+    "price_now": 50927.9,
+    "move_after_pct": 0.23,
+    "fut_delta_5m_btc": 43.1,
+    "oi_chg_15m_pct": -0.078
+   },
+   "mechanism": "Değer kenarında satıcılar yeni katılımcı bulamadı; açık artırma fiyatı reddetti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · sonuç RED: 16:32'de 4s VAL 50825 aşağı delinmişti (dip 50794.3, −%0.06). 15 dakika içinde fiyat değerin içine döndü, 15dk kapanışı seviyenin altında olmadı. Şimdi fiyat 50927.9, probdan beri +%0.23. 50800'deki büyük alış duvarı (~$41–43M, ~24×) 16:37'de 'tutuyor' etiketini almıştı. Son 5dk vadeli delta +43.1 BTC, OI 15dk −%0.078. Trader tipi: belirsiz (eşikler sağlanmadı). Mekanizma: değer kenarında satıcılar yeni katılımcı bulamadı, açık artırma fiyatı reddetti ve değerin içine geri itti. Kanıt: veri birikiyor."
   }
  ],
- "updated_utc3": "2026-12-31T16:38:06+03:00"
+ "updated_utc3": "2026-12-31T16:49:41+03:00"
 }
