@@ -849,7 +849,130 @@
    "mechanism": "Değer kenarında açık artırma alt fiyatta katılımcı buldu.",
    "evidence": "veri birikiyor",
    "text_tr": "(üstteki Akış haberinin parçası)"
+  },
+  {
+   "time_ms": 1798735031330,
+   "time_utc3": "2026-12-31T19:37+03:00",
+   "price": 49342.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "id": "AGGR-S-1925-1798735031330",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "trader_type": "inisiyatif",
+   "trigger_values": {
+    "delta_btc": -1175,
+    "delta_musd": -57.87,
+    "x_median": 13.2,
+    "move_pct": -0.34,
+    "low": 49140.3
+   },
+   "mechanism": "Agresif satış defteri pasif dolumdan hızlı tüketti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL) — 19:37 UTC+3, BTC 49343\n• Agresyon patlaması SHORT (19:25 5dk mumu, önceki koşu kapanıştan önce baktığı için şimdi raporlanıyor): fut delta −1.175 BTC (−$57.9M) = 13.2× medyan (88.9 BTC), fiyat −%0.34 (49395→49225), gün dibi 49325 fitille 49140'a kadar delindi. Tür: inisiyatif (|delta| ≥2×, hareket ≥%0.15, spot bid 49392 kırıldı). Mekanizma: agresif satış defteri pasif dolumdan hızlı tüketti. Kanıt: veri birikiyor (o an oran betiği çalışmadı).\n• Agresyon patlaması LONG (19:30 5dk mumu): delta +668.5 BTC (≈+$33.1M) = 7.52× medyan, fiyat +%0.27, kova S3, önü ince (LVN/boşluk). Tür: inisiyatif (ask 49361/49331 fut duvarları çekildi, spot ask 49362–49439 kırıldı). Hedefler (TB-35 OOS, 60dk): +%0.25 49428 → %51.5 (n=103, kontrol %47.8, ters yön %64.1, net −%0.13, zayıf); +%0.5 49552 → %35.0 (n=103, kontrol %27.1, zayıf); sıradaki HVN 49762.5 → veri birikiyor (n=29; mesafe %0.93 vs geçmiş medyan %2.0 uyarısı); +%1 49798 → %27.2 (n=103, kontrol %19.8, zayıf). TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta ulaştı (tüm patlamalar sıradaki HVN'ye %36.8, ters yöne %38.9) ve her grup %0.10 ücret sonrası net negatifti; güç yön değil, aralık genişlemesini ölçüyor — kanıt en iyi ihtimalle 'zayıf'. Mekanizma: dip altındaki stoplar alındıktan sonra agresif alıcılar ince defteri yukarı tüketti.\n• Orta duvar — yeni: satış (ask) 49400, ~389 BTC ($19.2M), 9.2× medyan, fiyata +%0.14. Mekanizma: yükselişin önünde pasif satıcı; sonucu (blöf/emilim/tutuyor/kırıldı) izlenecek. Kanıt: veri birikiyor.\n• Orta duvar — blöf (Oracle): fut alış (bid) 49400, tepe 553 BTC, işlem 0 BTC, refill 0 → fiyat üstünden geçtikten sonra çekildi (crossed_cancelled). Mekanizma: emir vurulmadan kaldırıldı, gerçek alıcı savunması değildi. Kanıt (TB-28 blöf): %53 vs kontrol %34, n=17, anlamlı değil.\nBağlam: fiyat günlük VAL 50600 ve 4s VAL 49725 altında (değer kabulü aşağıda), OI 1s −%2.15 (long tasfiyesi), long liq 60dk $1.89M. Likidite süpürme LONG için değere geri kapanış (49725 üstü) yok → işlem yok."
+  },
+  {
+   "time_ms": 1798735031330,
+   "time_utc3": "2026-12-31T19:37+03:00",
+   "price": 49342.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "id": "AGGR-L-1930-1798735031330",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "trader_type": "inisiyatif",
+   "trigger_values": {
+    "delta_btc": 668.5,
+    "x_median": 7.52,
+    "move_pct": 0.269,
+    "t_p025": 49428.4,
+    "t_p05": 49551.6,
+    "t_hvn": 49762.5,
+    "t_p1": 49798.2
+   },
+   "mechanism": "Stoplar alındıktan sonra agresif alıcılar ince defteri yukarı tüketti.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": ""
+  },
+  {
+   "time_ms": 1798735031330,
+   "time_utc3": "2026-12-31T19:37+03:00",
+   "price": 49342.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "id": "WALL-ASK-49400-1798735031330",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "trader_type": "belirsiz",
+   "label": "yeni",
+   "side": "ask",
+   "btc": 389,
+   "usd": 19170000,
+   "x_median": 9.2,
+   "dist_pct": 0.137,
+   "traded_pct": 0,
+   "remaining_pct": 100,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "btc": 389,
+    "x_median": 9.2
+   },
+   "mechanism": "Yükselişin önünde pasif satıcı.",
+   "evidence": "veri birikiyor",
+   "text_tr": ""
+  },
+  {
+   "time_ms": 1798735031330,
+   "time_utc3": "2026-12-31T19:37+03:00",
+   "price": 49342.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "id": "WALL-BID-49400-1798735031330",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "trader_type": "belirsiz",
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 553,
+   "usd": 27280000,
+   "x_median": null,
+   "dist_pct": 0.116,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "peak_btc": 553,
+    "traded_btc": 0
+   },
+   "mechanism": "Emir vurulmadan kaldırıldı.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": ""
   }
  ],
- "updated_utc3": "2026-12-31T19:11:51+03:00"
+ "updated_utc3": "2026-12-31T19:37:13+03:00"
 }
