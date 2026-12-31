@@ -1721,7 +1721,44 @@
    "mechanism": "Fiyat VAH üstünde kabul gördü ama OI düşüyor; yükselişi short kapanışı taşıyor, yeni alıcı henüz gelmedi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu — 4s VAH 49275 (00:20'deki 3. sonda): KABUL. 00:15–00:30 15dk mumu 49430.3'te VAH üstünde kapandı (seviyenin +%0.32 üstü); tepe 49466.4, şimdi 49437.1. Bu süredeki fut 5dk delta: +6.0 / +155.3 / +108.2 BTC, taker alış/satış 1.40; short liq 60dk $110K. Ancak OI 15dk −%0.16, 1s −%0.29 düşüyor: yükselişi yeni long değil short kapanışı taşıyor. 4s değer yukarı kayıyor (yeni VAH 49300). Önceki 00:05 sondasındaki 'red' 15 dk sonra bozuldu (49260 → 49437, +%0.36). Trader tipi: belirsiz (5dk delta 1.1–1.6× medyan, 2× eşik altı). Mekanizma: fiyat VAH üstünde kabul gördü ama OI düşüyor; short'lar kapanırken alım yapıyor, yeni alıcı henüz gelmedi. Kabul + kırılım LONG için ikinci 15m kapanış (00:45) ve OI artışı gerekiyor. Kanıt: veri birikiyor.\nAçık işlem yok."
+  },
+  {
+   "id": "AGGR-L-0105-1798755363681",
+   "time_ms": 1798755363681,
+   "time_utc3": "2027-01-01T01:16:00+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49578.8,
+   "entry": null,
+   "stop": null,
+   "target": 49725,
+   "trigger_values": {
+    "bar_0105_fut_delta_btc": 358,
+    "median_abs_delta_btc": 96,
+    "strength_mult": 3.73,
+    "bar_move_pct": 0.248,
+    "move_15m_pct": 0.37,
+    "delta_15m_btc": 574.7,
+    "oi_chg_15m_pct": -0.084,
+    "oi_chg_1h_pct": -0.191,
+    "target_vp_49725_hit_pct": 41.2,
+    "target_vp_49725_n": 1096,
+    "target_vp_49725_control_pct": 38.5,
+    "target_hvn_50887_hit_pct": 36.8,
+    "target_hvn_50887_n": 728
+   },
+   "mechanism": "Agresif piyasa alımları defteri pasif emirlerin yenileyebileceğinden hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.412,
+    "n": 1096,
+    "control": 0.385,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması — LONG (agresif alıcı). 01:05 5dk fut mumu: delta +358 BTC (~$17.7M) = 24s medyanın (96 BTC) 3.7×'i, fiyat 49439.9 → 49562.7 (+%0.25). Son 15dk: 49403 → 49586 (+%0.37), delta +575 BTC. Kırılan ask duvarları (Oracle): 49470 (65 BTC), 49500 (114 BTC), 49611 (108 BTC, 55 BTC yendi). Şimdi 49579; son kapanan 5dk mum (01:10) 0.97× ile sakinleşti.\n• Trader tipi: inisiyatif (|delta| 3.7× ≥2×, hareket +%0.25 ≥%0.15, karşı duvarlar yendi). Ancak OI 15dk −%0.08, 1s −%0.19: yükselişi yeni long değil short kapanışı taşıyor.\n• Önde: 4s tepe 49650; sıradaki VP seviyesi 24s VAL 49725 (+%0.29) — TB-35 OOS 60dk ulaşma %41.2, n=1096, kontrol %38.5, ters yön %41.1, ücret sonrası net −%0.10, kanıt: zayıf. Sıradaki HVN/POC 50887.5 (+%2.63) — %36.8 (n=728, kontrol %35.1), mesafe uyarısı: bu kovanın medyanı %0.30, oran doğrudan uygulanamaz.\n• TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta ulaştı (HVN'e %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesini ölçüyor — kanıt en iyi ihtimalle zayıf.\n• Mekanizma: agresif piyasa alımları defteri pasif emirlerin yenileyebileceğinden hızlı tüketti.\nNot: Oracle vadeli işlem akışı 00:48'den beri kesik; delta Binance mum verisinden. Kabul + kırılım LONG için OI artışı eksik → açık işlem yok."
   }
  ],
- "updated_utc3": "2027-01-01T00:33:27+03:00"
+ "updated_utc3": "2027-01-01T01:16:05+03:00"
 }
