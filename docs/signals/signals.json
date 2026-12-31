@@ -1589,7 +1589,40 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL)\n• Değer kenarı testi — 4s VAH 49275 yukarı probu: fiyat 49295.4 (+%0.04 üstünde, eşik ≥%0.02). Prob sırasında 23:20 5dk vadeli delta +52.1 BTC (~$2.57M), spot −3.6 BTC; taker 1.16; OI 15dk −%0.04, 1s −%0.21 (yeni pozisyon yok, short kapanışı ağırlıklı). Önde: 49322.5/49342.5 satış duvarları Oracle'da blöf (çekildi), dünün LVN bölgesi 49287–49337 (ince), 49396 swing tepe. Trader tipi: belirsiz (delta ~0.6× medyan, eşik 2×). Sonuç (kabul = 15dk kapanış üstte / red = 15dk içinde değer içine dönüş) sonraki turda bildirilecek.\nMekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red); OI düşerken gelen prob genelde short kapanışıdır, yeni alıcı değil.\nKanıt: veri birikiyor (n=0 sonuçlanmış 4s VAH probu)."
+  },
+  {
+   "id": "LT-VAH4H-49275-red-1798749605000",
+   "ref_id": "LT-VAH4H-49275-probe-1798748744000",
+   "time_ms": 1798749605000,
+   "time_utc3": "2026-12-31T23:40:05+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49274.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49275,
+   "kind": "red",
+   "trigger_values": {
+    "level_vah_4h": 49275,
+    "probe_price": 49295.4,
+    "back_inside_price": 49257.4,
+    "low_after": 49217.7,
+    "move_low_pct": -0.157,
+    "move_now_pct": -0.045,
+    "fut_delta_5m_last3_btc_sum": 142.3,
+    "oi_chg_1h_pct": -0.253
+   },
+   "mechanism": "Alım agresyonu değer kenarında pasif satıcılara çarptı, yeni katılımcı bulamadı; açık artırma fiyatı reddetti.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL)\n• Değer kenarı testi sonucu — 4s VAH 49275: RED. 23:25'teki yukarı test (49295.4) 15m kapanışla kabul edilmedi; fiyat 23:31'de 49257.4 ile değer içine döndü. Testten sonra dip 49217.7 (−%0.16), şimdi 49274.4 (−%0.04). Test boyunca vadeli 5dk delta pozitifti (+52.1 / +51.5 / +38.7 BTC) ama fiyat ilerlemedi. OI 1s −%0.25, yani yeni alıcı gelmedi. Trader tipi: belirsiz (delta ~0.5× medyan, 2× eşiğinin altında). Not: kayan 4s VAH şimdi 49250'ye indi; fiyat onun hemen üstünde.\nMekanizma: alım agresyonu değer kenarında pasif satıcılara çarptı ve yeni katılımcı bulamadı, açık artırma fiyatı reddetti.\nKanıt: veri birikiyor (n=1 sonuçlanmış 4s VAH testi, ilki bu)."
   }
  ],
- "updated_utc3": "2026-12-31T23:26:38+03:00"
+ "updated_utc3": "2026-12-31T23:40:24+03:00"
 }
