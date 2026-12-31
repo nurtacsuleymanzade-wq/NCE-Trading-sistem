@@ -87,7 +87,48 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "LONG KAPANDI – HEDEF (Kabul + kırılım, T20261231-0154-KK-L): giriş 49600 → çıkış 50008 (02:37'de 1dk tepe 50170, aynı mumda stop 49600 görülmedi). Sonuç: brüt +3.14R, %0.10 ücret sonrası net +2.76R. Toplam: +2.76R (1 işlem). Kabul + kırılım kaydı: 1/1 kazanç (n=1, veri birikiyor). Trader tipi: belirsiz. Sonrası: fiyat 49730'a geri döndü; 60 dk'da short likidasyonu $249k. Yakın duvarlar (≥10× medyan yok, Oracle etiketleri): 49844.5 spot alış 30.2 BTC kırıldı; 49824.3 ve 49801.1 vadeli alış kırıldı; 49901 spot alış blöf. Mekanizma: değer üstündeki kabul 50008 tepe likiditesine taşıdı ve shortlar likide oldu."
+  },
+  {
+   "id": "W20261231-0324-50200-ask-kirildi",
+   "time_ms": 1798676640000,
+   "time_utc3": "2026-12-31T03:24:00+03:00",
+   "type": "wall_gone",
+   "gone_how": "yendi",
+   "label": "kirildi",
+   "side": "ask",
+   "direction": null,
+   "setup_name": null,
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 50447,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "btc": 311.8,
+   "usd": 15650000,
+   "x_median": 11,
+   "dist_pct": -0.49,
+   "traded_pct": 113,
+   "remaining_pct": 0,
+   "refills": 0,
+   "trigger_values": {
+    "wall_px": 50200,
+    "start_btc": 311.8,
+    "traded_btc": 351.6,
+    "remaining_btc": 0,
+    "high_after": 50595.2,
+    "fut_aggr_net_5m_musd": 97.6,
+    "price_move_5m_pct": 0.68
+   },
+   "mechanism": "Agresif alıcılar satıcı savunmasını yedi; fiyat LVN boşluğundan 50595'e geçti.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "🧱 Duvar sonucu: KIRILDI · inisiyatif — satış (ask) duvarı 50200 (futures). Başlangıç 311.8 BTC (~$15.65M, 11× medyan). 03:20 dakikasında 50200–50210'da 351.6 BTC işlem gördü → traded %113, kalan %0, refill 0. Fiyat 50595'e kadar geçti; şimdi 50447 (duvar fiyatın %0.49 altında), etiket sonrası tepki +%0.49. Trader tipi ölçümü: son 5 dk futures agresif alım $195.8M vs satım $98.2M (net +$97.6M ≈ +1,936 BTC; son 5m barlar |delta| 100–141 BTC), fiyat aynı yönde +%0.68, üstteki ask'ler yendi/çekildi (50341–50406 blöf). Mekanizma: agresif alıcılar satıcı savunmasını tamamen yedi, fiyat 50387–50462 LVN boşluğundan hızla geçti. Kanıt: TB-28 kırıldı %50 vs kontrol %39 (n=12, anlamlı değil). İşlem açılmadı: Kabul+kırılım için bugünkü VAH 50325 üstünde 2×15m kapanış henüz yok (ilk kapanış 03:30), OI 15dk yalnız +%0.03; diğer grup tetikleri yok."
   }
  ],
- "updated_utc3": "2026-12-31T02:43:01+03:00"
+ "updated_utc3": "2026-12-31T03:24:48+03:00"
 }
