@@ -790,7 +790,66 @@
     "level": "zayif"
    },
    "text_tr": "(yukarıdaki Akış haberinin parçası)"
+  },
+  {
+   "id": "AGGR-S-1798733509839",
+   "time_ms": 1798733509839,
+   "time_utc3": "2026-12-31T19:12+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49462.4,
+   "entry": null,
+   "stop": null,
+   "target": 49276.6,
+   "trigger_values": {
+    "delta_btc": -380.4,
+    "strength_mult": 4.36,
+    "median_abs_delta_btc": 87.3,
+    "move_pct": -0.285,
+    "t_plus025": 49276.6,
+    "t_plus025_hit": 51.5,
+    "t_plus05": 49153.1,
+    "t_plus05_hit": 35,
+    "t_vp": 49262.5,
+    "t_vp_hit": 25.3
+   },
+   "mechanism": "Agresif market emirleri defteri pasif emirlerin doldurduğundan hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 19:12 (UTC+3), BTCUSDT 49462\n• Agresyon patlaması SHORT (S3, inisiyatif): kapanan 5dk fut delta −380.4 BTC (~$18.8M), 24s medyanın 4.36× (medyan 87.3 BTC), fiyat −%0.285; 18:55 barı da −526.9 BTC (6.08×, −%0.52). Önü ince (LVN/boşluk). Hedefler (60 dk, TB-35 OOS): 49276.6 (+%0.25) isabet %51.5, n=103, kontrol %47.8, zayıf; 49153.1 (+%0.5) %35.0, n=103, kontrol %27.1, zayıf; VP 49262.5 %25.3, n=83, kontrol %26.8, kanıt yok (mesafe %0.28, geçmiş medyan %1.10, oran doğrudan uygulanamaz). Not: TB-35'te ters yöne aynı mesafe de neredeyse aynı sıklıkta ulaşıldı (HVN %36.8 vs ters %38.9), tüm gruplar %0.10 komisyon sonrası net negatif → güç yönü değil range genişlemesini ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif market emirleri defteri pasif emirlerin doldurduğundan hızlı tüketiyor.\n• Değer kenarı testi — gün dibi 49924.6: KABUL. 18:45 15dk barı 49620'de kapandı (seviyenin altında); probdan (49882.4) bu yana fiyat 49462.4 (−%0.84), yeni gün dibi 49350. OI 1s −%1.67 (long kapanışı, yeni short değil), long liq 60dk $1.43M. Mekanizma: değer kenarında açık artırma alt fiyatta katılımcı buldu. Kanıt: veri birikiyor.\nAçık işlem yok. Takipteki ask 49640 duvarı (865 BTC, 18.1×) fiyat 49800'e çıkarken geçildi ve defterden kalktı; işlem gören hacim ölçülemediği için kural gereği etiket yok."
+  },
+  {
+   "id": "LT-DAYLOW-kabul-1798733509839",
+   "time_ms": 1798733509839,
+   "time_utc3": "2026-12-31T19:12+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49462.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49924.6,
+   "kind": "kabul",
+   "trigger_values": {
+    "level": 49924.6,
+    "close_15m": 49620,
+    "move_since_probe_pct": -0.84,
+    "oi_chg_1h_pct": -1.671
+   },
+   "mechanism": "Değer kenarında açık artırma alt fiyatta katılımcı buldu.",
+   "evidence": "veri birikiyor",
+   "text_tr": "(üstteki Akış haberinin parçası)"
   }
  ],
- "updated_utc3": "2026-12-31T18:54:40+03:00"
+ "updated_utc3": "2026-12-31T19:11:51+03:00"
 }
