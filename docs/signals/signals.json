@@ -1107,7 +1107,40 @@
    "mechanism": "Değer kenarında yeni satıcı bulundu.",
    "evidence": "veri birikiyor",
    "text_tr": "(aynı Akış haberi)"
+  },
+  {
+   "id": "WALL-ORTA-BID-49000-1798737501501",
+   "time_ms": 1798737501501,
+   "time_utc3": "2026-12-31T20:18:00+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49187.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "yeni",
+   "side": "bid",
+   "btc": 339.4,
+   "usd": 16630000,
+   "x_median": 7.6,
+   "dist_pct": -0.104,
+   "traded_pct": null,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "btc": 339.4,
+    "x_median": 7.6,
+    "btc_49010": 307.3,
+    "x_median_49010": 6.8
+   },
+   "mechanism": "Dip bölgesinde pasif alıcılar limit emirlerle destek kurdu.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (20:18) — bilgi, işlem değil\n• 🧱 Orta duvar · yeni (20:08, throttle nedeniyle bekletildi): alış 49000 ≈339 BTC ($16.6M, 7.6× medyan, fiyata −%0.10) ve alış 49010 ≈307 BTC ($15.1M, 6.8× medyan, −%0.08). Eşik: ≥5× medyan ve ≥20 BTC, ±%0.5 içinde. Sonrası: fiyat bu bölgeden 49187.6'ya (+%0.26) yükseldi; duvarlar şu an defter kapsamı (±%0.27) dışında kaldığı için sonuç etiketi ölçülemedi (Oracle yalnız spot alış 48997 'tutuyor', 9.5 BTC, 12 yenileme). Tip: belirsiz. Mekanizma: dip bölgesinde pasif alıcılar limit emirlerle destek kurdu; niyetin izi, garanti değil. Kanıt: veri birikiyor (TB-28 duvar çalışmasında 'yeni' için oran yok).\n• ℹ️ Takipteki büyük satış duvarı 49070 (≈590 BTC, 13.2×) fiyat üstüne geçince defterden kayboldu; işlem gören hacim ölçülemediği için etiketlenmedi (kırıldı/blöf ayrımı yapılamıyor).\nDurum: açık işlem yok. Fiyat 4s POC 49187.5'te, dünün VAH 49175'i test ediyor. Likidite süpürme LONG için 15dk kapanış 49175 üstü + long liq teyidi bekleniyor (long liq 60dk $1.06M, zayıf; smart money akışı short)."
   }
  ],
- "updated_utc3": "2026-12-31T20:04:16+03:00"
+ "updated_utc3": "2026-12-31T20:18:23+03:00"
 }
