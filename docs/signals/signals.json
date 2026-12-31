@@ -189,7 +189,37 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "LONG kapandı (kağıt) – Kabul + kırılım · STOP. Giriş 51060 → çıkış 50840; sonuç −1.00R brüt / −1.23R net (0.10% fee). Toplam: +1.53R net (2 işlem). Kabul + kırılım kaydı: 1/2 kazanç (n=2, veri birikiyor). Tetik: 1dk dip 50696.9 (04:44) < stop 50840; OI 15dk +0.42%, taker 0.55/0.64/0.62, 04:45 PLAIN_MOM_15m short. Yakın duvarlar: ≥10× duvar yok (bid 50700 2.1×, ask 50820 1.8× izleniyor). Mekanizma: retest'te OI ekleyen satıcılar 4s VAH/HVN desteğini kırdı, değer aşağı göçtü (POC 50787)."
+  },
+  {
+   "id": "W20261231-0545-BE",
+   "time_ms": 1798685131698,
+   "time_utc3": "2026-12-31T05:45:12+03:00",
+   "type": "whale",
+   "direction": "long",
+   "setup_name": "Balina emilimi",
+   "combo_groups": [
+    "Balina emilimi"
+   ],
+   "trader_type": "belirsiz",
+   "price": 50909.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "spot_L_z_1h": -1.77,
+    "spot_large_net_1h_musd": -16.49,
+    "burst_low": 50808.2,
+    "price": 50909.9
+   },
+   "mechanism": "Büyük spot satıcılar alışa vuruyor ama pasif alıcılar emiyor, fiyat düşemiyor.",
+   "evidence": {
+    "hit_rate": 0.504,
+    "n": 121,
+    "control": 0.417,
+    "level": "zayif"
+   },
+   "text_tr": "🐋 Balina emilimi (yalnızca teyit, işlem değil) — 05:45 UTC+3, BTC 50909.9\n• Spot Large 1s net z = −1.77 (eşik ≤ −1.5); spot Large 1s net −16.49M$ (alım 0, satış 16.49M$)\n• Fiyat patlamanın dibi 50808.2'nin (05:36) altında yeni 1s dip yapmadı, şu an +0.20% üstünde\n• Bağlam: bugünkü değer içinde, POC 50887.5 hemen üstü (VAH 51475, VAL 50625); trader tipi belirsiz\n• Kanıt (TB-31, 4s LONG, %0.10 ücret sonrası): OOS n=121, isabet %50.4 vs kontrol %41.7, p=0.09 → zayıf (train n=170: %51.8 vs %44.9)\n• Mekanizma: büyük spot satıcılar alışa vuruyor ama pasif alıcılar emiyor, fiyat düşemiyor.\nTek başına işlem açılmaz; 1–4 gruplarından bir LONG gelirse combo_groups'a eklenecek."
   }
  ],
- "updated_utc3": "2026-12-31T04:48:32+03:00"
+ "updated_utc3": "2026-12-31T05:45:33+03:00"
 }
