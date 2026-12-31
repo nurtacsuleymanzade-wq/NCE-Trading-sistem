@@ -159,7 +159,37 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "LONG sinyali (kağıt) – Kabul + kırılım [combo: Kabul + kırılım] · trader type: inisiyatif (04:04 tetik). Giriş 51060 (limit 04:34 mumunda doldu), stop 50840, hedef 51750 (net ~2.48R). Tetikler: 03:30/03:45 15dk kapanış 50935/51027 > 4s VAH 50900; OI 15dk +0.41%, 1s +1.35%; agresif alım 298.9M$ vs satış 207.4M$; 315/239 BTC ask duvarı çekildi. Yakın duvarlar: bid 51000 69.5 BTC blöf, bid 50950 38.7 BTC blöf, ask 51121/51130 90/94 BTC blöf. Dikkat: dolumda akış satış yönlü (fut delta −45M$, taker 0.55), fiyat 50950. Kanıt: veri birikiyor (n=1; Kabul+kırılım 1/1). Mekanizma: yeni değer kabul edildi; geri çekilmede 4s VAH/HVN 51037–51060 desteği, hedef gün tepesi likiditesi 51750."
+  },
+  {
+   "id": "T20261231-0404-KK-L-close",
+   "ref_id": "T20261231-0404-KK-L",
+   "time_ms": 1798681380000,
+   "time_utc3": "2026-12-31T04:43:00+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 50775.7,
+   "entry": 51060,
+   "stop": 50840,
+   "target": 51750,
+   "result": "loss",
+   "pnl_pct": -0.53,
+   "trigger_values": {
+    "low_1m": 50696.9,
+    "stop": 50840,
+    "oi_chg_15m_pct": 0.421
+   },
+   "mechanism": "Retest'te satış inisiyatifi (OI artışıyla yeni short) 4s VAH/HVN desteğini kırdı; değer aşağı göçtü (POC 51512→50787).",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "LONG kapandı (kağıt) – Kabul + kırılım · STOP. Giriş 51060 → çıkış 50840; sonuç −1.00R brüt / −1.23R net (0.10% fee). Toplam: +1.53R net (2 işlem). Kabul + kırılım kaydı: 1/2 kazanç (n=2, veri birikiyor). Tetik: 1dk dip 50696.9 (04:44) < stop 50840; OI 15dk +0.42%, taker 0.55/0.64/0.62, 04:45 PLAIN_MOM_15m short. Yakın duvarlar: ≥10× duvar yok (bid 50700 2.1×, ask 50820 1.8× izleniyor). Mekanizma: retest'te OI ekleyen satıcılar 4s VAH/HVN desteğini kırdı, değer aşağı göçtü (POC 50787)."
   }
  ],
- "updated_utc3": "2026-12-31T04:40:35+03:00"
+ "updated_utc3": "2026-12-31T04:48:32+03:00"
 }
