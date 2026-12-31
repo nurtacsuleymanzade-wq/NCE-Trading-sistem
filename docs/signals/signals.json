@@ -1407,7 +1407,47 @@
    "refills": 0,
    "tier": "buyuk",
    "text_tr": "🧱 Büyük duvar sonucu · BLÖF · alış 49050 (Oracle 49053.3). 21:53'te ~894 BTC ($43.9M, 21.5× medyan, fiyattan −%0.17) olarak görüldü. Oracle 21:54'te blöf etiketledi: tepe 896.4 BTC, işlem gören 0 BTC (%0), refill 0; defterde artık yok (49050 kovası $3.2M, 1.5×). Fiyat tepkisi: 49141 → 49148 (+%0.01).\nNot: bu aynı dev alış emrinin üçüncü taşınması (49030 blöf → 49080 tutuyor → 49050 blöf); hiçbir seviyede işlem görmedi. Ayrıca 21:50 5dk barında fut delta −461 BTC olmasına rağmen fiyat düşmedi; OI 15dk −%0.33 (pozisyon kapanıyor).\nMekanizma: vurulmadan çekilip taşınan emir destek değil, yanıltma izidir; gerçek alış pasif limitlerden geliyor.\nKanıt: TB-28 blöf %53, kontrol %34, n=17, anlamlı değil.\nAçık işlem yok; fiyat 4s değer içinde (VAL 48925)."
+  },
+  {
+   "id": "WALL-BUYUK-ASK-49200-BLOF-1798744579872",
+   "time_ms": 1798744579872,
+   "time_utc3": "2026-12-31T22:16+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Duvar sonucu",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49129.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "start_btc": 799,
+    "peak_btc": 900.6,
+    "traded_btc": 0,
+    "remaining_pct": 0,
+    "x_median": 19.2
+   },
+   "mechanism": "Emir vurulmadan çekildi; arz izi gerçek değildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "🧱 Duvar sonucu: BLÖF (büyük, satış tarafı)\n• Fiyat 49200 (Oracle 49206.7), başlangıç ~799 BTC (tepe 900.6 BTC), ~$39.3M, 19.2× medyan\n• Yenen %0, kalan %0, refill 0; 22:13'te çekildi\n• Fiyattan uzaklık +%0.143 (fiyat 49129.9); ilk görülmeden beri tepki -0.05%\n• Trader tipi: belirsiz\n• Mekanizma: emir kimse vurmadan kaldırıldı; satış niyeti izi gerçek arz değildi, üstte savunma kalmadı.\n• Kanıt (TB-28): blöf %53 vs kontrol %34 (n=17), anlamlı değil.\n• İşlem yok: Grup 1-4 tetikleri yok (fiyat 4s değer içinde, POC 49112.5 civarı; funding %0.0017 düşük).",
+   "label": "blof",
+   "side": "ask",
+   "btc": 799,
+   "usd": 39300000,
+   "x_median": 19.2,
+   "dist_pct": 0.143,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "buyuk",
+   "gone_how": "cekildi"
   }
  ],
- "updated_utc3": "2026-12-31T21:56:34+03:00"
+ "updated_utc3": "2026-12-31T22:16:22+03:00"
 }
