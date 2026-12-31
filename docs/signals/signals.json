@@ -1174,7 +1174,45 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 20:55\n• Agresyon patlaması SHORT (S1): son 5dk fut delta −247.6 BTC (~−$12.1M) = 24s medyanın 2.61× (medyan 94.8 BTC), 5dk fiyat −%0.13; 15dk −%0.33 (49202→49042), delta aynı yönde (−$5.8M, −$12.1M). Önde ince profil (LVN 48737.5), fiyat 4s POC 49187.5'ten koptu, 4s VAL 48925'e −%0.24. Trader tipi: belirsiz (5dk hareket <%0.15, karşı bid duvarı yenmedi; bid 49000 ~154 BTC 3× izleniyor).\n  Hedefler (TB-35 OOS, 60dk): 48919 (−%0.25) %54.1 vs kontrol %40.6, n=74, zayıf · 48797 (−%0.5) %28.4 vs %23.1, n=74, zayıf · 48743.5 (VP/gün dibi, −%0.61) %34.2 vs %29.1, n=73, zayıf (mesafe uyarısı: bu kovanın medyanı %0.30).\n  Uyarı: TB-35'te fiyat aynı mesafeye ters yönde de benzer sıklıkla gitti (tüm patlamalar sıradaki HVN %36.8 vs ters %38.9); tüm gruplar %0.10 ücret sonrası net negatif — güç yön değil, aralık genişlemesi ölçer.\n  Mekanizma: agresif satış emirleri defteri pasif alımların doldurmasından hızlı tüketiyor."
+  },
+  {
+   "id": "WALL-ORTA-BID-49080-1798740392359",
+   "time_ms": 1798740392359,
+   "time_utc3": "2026-12-31T21:06:00+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49096.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 234,
+   "usd": 11510000,
+   "x_median": 4.8,
+   "dist_pct": -0.026,
+   "traded_pct": 2.1,
+   "remaining_pct": 89,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "start_btc": 263,
+    "peak_btc_oracle": 233.2,
+    "traded_btc": 5.65,
+    "x_median_start": 5.5
+   },
+   "mechanism": "Pasif alıcı 49080'de bekliyor; yenilmezse fiyat üstünde tutunur.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 21:06\n• Orta duvar · alış (bid) 49080: 21:01'de yeni göründü (263 BTC, ~$12.9M, medyan seviyenin 5.5×, fiyattan −%0.11). 21:05'te Oracle wall_forward etiketi: TUTUYOR — tepe 233.2 BTC, yenen 5.65 BTC (işlem görme ~%2), kalan ~234 BTC (~$11.5M, 4.8×, ~%89), dolum 0, fiyattan −%0.03. Fiyat 49096'da, seviyenin hemen üstünde (tepki şimdilik +%0.03). Trader tipi: belirsiz (son 5dk delta −0.16M$, seviyeye karşı 2× agresyon yok).\n  Mekanizma: 49000 dibinden sonra pasif alıcı 49080'de bekliyor; satıcılar zorlamazsa fiyat bu seviyenin üstünde tutunuyor, yenilirse 49000/48925 (4s VAL) açılır.\n  Kanıt: TB-28 duvar çalışması tutuyor %57 vs kontrol %59, n=14 (anlamlı değil); kendi orta duvar ölçümümüz veri birikiyor."
   }
  ],
- "updated_utc3": "2026-12-31T20:55:42+03:00"
+ "updated_utc3": "2026-12-31T21:06:34+03:00"
 }
