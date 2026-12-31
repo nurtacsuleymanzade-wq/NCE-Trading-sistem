@@ -1251,7 +1251,84 @@
    "refills": 0,
    "tier": "orta",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta duvar · alış 49080 — tutuyor → çekildi · responsif. 21:01'de 263 BTC ($12.9M, 5.5× medyan) olarak görülmüştü. 21:30'da fiyat 49077'ye kadar dokundu (−%0.006, geçmedi), Oracle seviyeyi 'tutuyor' etiketledi (49076.6, tepe 146.6 BTC, işlem gören ~3 BTC ≈ %1, refill 0). Ardından emir defterden büyük ölçüde çekildi: 49080 kovası artık ilk 3'te değil (<$3.8M, <%29 kalan). Fiyat tepkisi: dipten +%0.07 (49109). Son 5 dk: futures agresif satış $15.7M ve alış $6.6M (net −$9.2M ≈ 2× medyan), alış tarafından yenen $13.2M; OI 15dk −%0.02.\n  Mekanizma: agresif satış pasif alış limitlerine çarptı ama fiyat seviyeden geçemedi; savunma yapılıp emir geri çekildi, yani destek artık zayıf.\n  Kanıt: veri birikiyor (TB-28 tutuyor %57, kontrol %59, n=14, anlamlı değil).\nNot: fiyat 4s değer içinde (VAL 48925); açık işlem yok."
+  },
+  {
+   "id": "WALL-BUYUK-BID-49030-BLOF-1798742594490",
+   "time_ms": 1798742594490,
+   "time_utc3": "2026-12-31T21:43+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Büyük duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49126.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "start_btc": 938,
+    "oracle_peak_btc": 921.1,
+    "traded_btc": 0,
+    "reaction_pct": 0.14
+   },
+   "mechanism": "Dev alış emri vurulmadan çekildi ve yukarı taşındı; destek değil, niyet izi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 938,
+   "usd": 45990000,
+   "x_median": 22.3,
+   "dist_pct": -0.04,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "buyuk",
+   "text_tr": "🧱 Büyük duvar sonucu · BLÖF · alış 49030 (Oracle 49036.5). 21:36'da 938 BTC ($46.0M, 22.3× medyan, fiyattan −%0.04) olarak görüldü. Oracle 21:39'da blöf etiketledi: tepe 921 BTC, işlem gören 0 BTC (%0), refill 0, kalan ~%0 (o seviyede). Fiyat tepkisi: 49056 → 49126 (+%0.14). Aynı büyüklükte yeni bir alış duvarı şimdi 49080'de duruyor (~869 BTC, $42.7M, 19.3×, −%0.08), izleniyor ve henüz etiketi yok.\nMekanizma: dev alış emri kimse vurmadan çekildi ve yukarı taşındı; bu destek değil, bir niyet izi ya da yanıltma (spoof) olabilir.\nKanıt: TB-28 blöf %53, kontrol %34, n=17, anlamlı değil."
+  },
+  {
+   "id": "WALL-ORTA-BID-49077-KIRILDI-1798742594490",
+   "time_ms": 1798742594490,
+   "time_utc3": "2026-12-31T21:43+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49126.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "peak_btc": 84.3,
+    "traded_btc": 71.56,
+    "low_after": 49029.7
+   },
+   "mechanism": "Agresif satıcılar kalan pasif alışları yiyip geçti.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 84.3,
+   "usd": 4140000,
+   "x_median": null,
+   "dist_pct": -0.1,
+   "traded_pct": 85,
+   "remaining_pct": 15,
+   "refills": 0,
+   "tier": "orta",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta duvar · alış 49077: KIRILDI · inisiyatif. 21:32'de 'çekildi' diye bildirdiğim 49080 duvarının kalan kısmı 21:35'te Oracle tarafından kırıldı olarak etiketlendi: tepe 84.3 BTC, yenen 71.6 BTC (%85), refill 0. Fiyat 49029.7'ye kadar indi (−%0.10), şimdi 49126. O sırada 5 dk fut delta −36.8/−41.8 BTC, OI 15dk +%0.10. Mekanizma: agresif satıcılar kalan pasif alışları yiyip geçti, ama düşüş 49030 civarında durdu. Kanıt: TB-28 kırıldı %50, kontrol %39, n=12, anlamlı değil."
   }
  ],
- "updated_utc3": "2026-12-31T21:32:31+03:00"
+ "updated_utc3": "2026-12-31T21:43:16+03:00"
 }
