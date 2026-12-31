@@ -128,7 +128,38 @@
     "level": "zayif"
    },
    "text_tr": "🧱 Duvar sonucu: KIRILDI · inisiyatif — satış (ask) duvarı 50200 (futures). Başlangıç 311.8 BTC (~$15.65M, 11× medyan). 03:20 dakikasında 50200–50210'da 351.6 BTC işlem gördü → traded %113, kalan %0, refill 0. Fiyat 50595'e kadar geçti; şimdi 50447 (duvar fiyatın %0.49 altında), etiket sonrası tepki +%0.49. Trader tipi ölçümü: son 5 dk futures agresif alım $195.8M vs satım $98.2M (net +$97.6M ≈ +1,936 BTC; son 5m barlar |delta| 100–141 BTC), fiyat aynı yönde +%0.68, üstteki ask'ler yendi/çekildi (50341–50406 blöf). Mekanizma: agresif alıcılar satıcı savunmasını tamamen yedi, fiyat 50387–50462 LVN boşluğundan hızla geçti. Kanıt: TB-28 kırıldı %50 vs kontrol %39 (n=12, anlamlı değil). İşlem açılmadı: Kabul+kırılım için bugünkü VAH 50325 üstünde 2×15m kapanış henüz yok (ilk kapanış 03:30), OI 15dk yalnız +%0.03; diğer grup tetikleri yok."
+  },
+  {
+   "id": "T20261231-0404-KK-L",
+   "time_ms": 1798680900000,
+   "time_utc3": "2026-12-31T04:35:00+03:00",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 50950.1,
+   "entry": 51060,
+   "stop": 50840,
+   "target": 51750,
+   "trigger_values": {
+    "close_15m_0330": 50935.4,
+    "close_15m_0345": 51026.7,
+    "vah_4h_at_close": 50900,
+    "oi_chg_15m_pct": 0.408,
+    "oi_chg_1h_pct": 1.347,
+    "fut_aggr_buy_5m_musd": 298.86,
+    "fut_aggr_sell_5m_musd": 207.44
+   },
+   "mechanism": "Değer üstünde iki 15m kapanış + OI artışı + ask savunmasının çekilmesi: yeni değer kabul ediliyor; geri çekilmede 4s VAH/HVN 51037–51060 desteği, hedef 51750 gün tepesi likiditesi.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "LONG sinyali (kağıt) – Kabul + kırılım [combo: Kabul + kırılım] · trader type: inisiyatif (04:04 tetik). Giriş 51060 (limit 04:34 mumunda doldu), stop 50840, hedef 51750 (net ~2.48R). Tetikler: 03:30/03:45 15dk kapanış 50935/51027 > 4s VAH 50900; OI 15dk +0.41%, 1s +1.35%; agresif alım 298.9M$ vs satış 207.4M$; 315/239 BTC ask duvarı çekildi. Yakın duvarlar: bid 51000 69.5 BTC blöf, bid 50950 38.7 BTC blöf, ask 51121/51130 90/94 BTC blöf. Dikkat: dolumda akış satış yönlü (fut delta −45M$, taker 0.55), fiyat 50950. Kanıt: veri birikiyor (n=1; Kabul+kırılım 1/1). Mekanizma: yeni değer kabul edildi; geri çekilmede 4s VAH/HVN 51037–51060 desteği, hedef gün tepesi likiditesi 51750."
   }
  ],
- "updated_utc3": "2026-12-31T03:24:48+03:00"
+ "updated_utc3": "2026-12-31T04:40:35+03:00"
 }
