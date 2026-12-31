@@ -972,7 +972,38 @@
     "level": "zayif"
    },
    "text_tr": ""
+  },
+  {
+   "id": "WHALE-L-1943-1798735449256",
+   "time_ms": 1798735449256,
+   "time_utc3": "2026-12-31T19:43:27+03:00",
+   "type": "whale",
+   "direction": "long",
+   "setup_name": "Balina emilimi",
+   "combo_groups": [
+    "Balina emilimi"
+   ],
+   "trader_type": "responsif",
+   "price": 49201.0,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "spot_L_z_1h": -3.06,
+    "spot_large_net_1h_musd": -28.253,
+    "burst_low": 49140.3,
+    "price": 49201.0,
+    "dist_from_low_pct": 0.124
+   },
+   "mechanism": "Büyük spot satıcılar bid'e vuruyor ama pasif alıcılar emiyor, fiyat yeni dip yapamıyor.",
+   "evidence": {
+    "hit_rate": 0.504,
+    "n": 121,
+    "control": 0.417,
+    "level": "zayif"
+   },
+   "text_tr": "🐋 Balina emilimi (teyit, işlem değil) — spot 1s Large net z=-3.06 (eşik ≤ −1.5); spot Large 1s net -28.3M$ (alış 10.6M$ / satış 38.8M$). Fiyat 49201.0, satış patlamasının dibi 49140.3'ün %0.12 üstünde — yeni 1s dip yok. Trader tipi: responsif (pasif alıcılar emiyor). Bağlam: fiyat günlük VAL 50575 ve 4s VAL 49675 altında, değer dışında kabul ediyor (60dk kapanışların %0'ı değerde); OI 1s −%2.1, long liq 60dk $1.64M. Ölçüm (TB-31, 4s LONG, %0.10 ücret sonrası): OOS n=121, isabet %50.4 vs kontrol %41.7, p=0.09 → kanıt zayıf. Mekanizma: büyük spot satıcılar bid'e vuruyor ama pasif alıcılar emdiği için fiyat düşemiyor. Tek başına işlem açılmaz; yalnızca grup 1–4 LONG'a teyit olarak eklenir."
   }
  ],
- "updated_utc3": "2026-12-31T19:37:13+03:00"
+ "updated_utc3": "2026-12-31T19:44:09+03:00"
 }
