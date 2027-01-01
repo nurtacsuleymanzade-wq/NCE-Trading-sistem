@@ -3148,7 +3148,35 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (15:23 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı testi · 49425 (4s VAL ve bugünkü VAH aynı seviye): fiyat altına indi. En düşük 49380 (kenarın %0.09 altı), şimdi 49389.8 (%0.07 altı).\n  Prob sırasında: 15:15 5dk vadeli Δ −138 BTC (~2.3× medyan) ama fiyat bu barda sadece −%0.10. OI 15dk −%0.033 (yeni short eklenmiyor). 15:20 footprint FP_STACK_5m short.\n  Önde: 49310'da ~461 BTC alış duvarı (9.5× medyan, 10:37'den beri bu bölgede; 10:46'da \"tutuyor\" almıştı, Oracle 15:17'de bu seviyenin bir önceki halini blöf olarak etiketledi).\n  Tüccar tipi: belirsiz (|Δ| 2.3× ama fiyat hareketi %0.15'in altında, OI düşüyor).\n  Sonraki çalıştırmada sonucu bildireceğim: 15dk kapanış 49425 altında olursa \"kabul\", 15 dk içinde geri içeri dönerse \"red\".\n  Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor (önceki prob sayısı n=7, sonuç oranı henüz ölçülmedi)\nAna ve TEST defterde açık işlem yok."
+  },
+  {
+   "id": "LVL-49425-kabul-20270101-1530",
+   "time_ms": 1798806912087,
+   "time_utc3": "2027-01-01T15:35:00+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49412.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49425,
+   "kind": "kabul",
+   "ref_id": "LVL-49425-probe-20270101-1523",
+   "trigger_values": {
+    "close_15m_1515": 49393.05,
+    "beyond_pct": -0.065,
+    "low": 49380.05,
+    "rebound_high_1526": 49456.95,
+    "fut_delta_5m_1525": 81.3,
+    "oi_chg_15m_pct": 0.018
+   },
+   "mechanism": "Kenarın altında kapanış kabul, ama alıcı tepkisi var; aşağıda yeni katılımcı zayıf.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (15:35 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı sonucu · 49425 (4s VAL = bugünkü VAH, 15:23 probu): KABUL, ama zayıf.\n  15:15–15:30 15dk kapanışı 49393.05, kenarın %0.065 altında. En düşük 49380.\n  Arada 15:26'da fiyat 49456.95'e kadar değerin içine döndü, sonra tekrar aşağı indi. Şimdi 49412.5 (kenarın %0.03 altı).\n  15:25 5dk vadeli Δ +81.3 BTC (alış). Footprint 15:25'te FP_TRAPPED_5m long verdi. OI 15dk +%0.018.\n  Altta 49310'da ~480 BTC alış duvarı duruyor (9.2× medyan, izleniyor, etiket yok).\n  Tüccar tipi: belirsiz.\n  Mekanizma: fiyat değer kenarının altında kapanarak kabul gördü, ama alıcılar tepki veriyor; aşağıda yeni katılımcı zayıf. Kanıt: veri birikiyor\n🧪 TEST T1 SHORT tetiklenmedi: kapanış 49393 < 49425 ✓, OI 15dk ≥ −%0.02 ✓, ama son kapanan 5dk barının deltası (+81.3) ters yönde ✗.\nAna ve TEST defterde açık işlem yok."
   }
  ],
- "updated_utc3": "2027-01-01T15:23:49+03:00"
+ "updated_utc3": "2027-01-01T15:35:13+03:00"
 }
