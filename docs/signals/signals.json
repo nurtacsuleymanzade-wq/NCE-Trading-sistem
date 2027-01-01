@@ -5556,7 +5556,68 @@
     "control": 0.59,
     "level": "zayif"
    }
+  },
+  {
+   "id": "T20270101-2215-LS-L-close",
+   "ref_id": "T20270101-2215-LS-L",
+   "time_ms": 1798835037876,
+   "time_utc3": "2027-01-01T23:23:40+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "Likidite süpürme",
+   "combo_groups": [
+    "Likidite süpürme"
+   ],
+   "trader_type": "belirsiz",
+   "price": 48921.6,
+   "entry": 49006,
+   "stop": 48915,
+   "target": 49212.5,
+   "result": "loss",
+   "pnl_pct": -0.286,
+   "trigger_values": {
+    "low_1m_2323": 48906.2,
+    "high_since_entry": 49149.2,
+    "fut_delta_5m_2320_forming_btc": -138.5,
+    "fut_delta_5m_2315_btc": -71.2,
+    "oi_chg_15m_pct": 0.006
+   },
+   "mechanism": "Süpürme sonrası alıcılar hedef 49212.5'e ulaşamadı (tepe 49149.2); VAL 48975 altına satışla dönüş stopu aldı.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "LONG kapandı (stop): Likidite süpürme\n• Giriş 49006 → çıkış 48915 (stop), 23:23. Sonuç −1R brüt, ücret sonrası −1.54R. En yüksek 49149.2'ye çıktı (hedef 49212.5'e 63 dolar kala döndü).\n• Ana defter toplamı: −4.03R (5 işlem, 1 kazanç). Likidite süpürme: 0/1 kazanç (veri birikiyor, n=1). Kabul + kırılım: 1/4.\n• trader_type: belirsiz. Kırılım 5dk barı henüz kapanmadı (Δ −138.5 BTC, OI 15dk +%0.006).\n• Neden: alıcılar bugünün POC'una ulaşamadı, VAL 48975 ve 4s VAL 48950 altına satış geldi. 48985.4'teki vadeli alış duvarı (32.8 BTC, Oracle 23:22 emilim) aşıldı.\n• Yakın duvarlar: ≥10× takipli duvar yok (defter ≤1.7×).\n\n📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi: fiyat 48921.6, bugünün VAL'i 48975'in %0.11 altında, 4s VAL 48950'nin %0.06 altında (en düşük 48906.2). Son 5dk vadeli Δ −71.2 BTC, oluşan bar −138.5 BTC; OI 15dk +%0.006 (değişmiyor). Sonucu (kabul: 15dk kapanış altında / red: 15dk içinde değere dönüş) sonraki çalıştırmada bildireceğim. Mekanizma: değer kenarında müzayede ya yeni satıcı bulur (kabul) ya fiyatı reddeder (red). Kanıt: veri birikiyor.\n• Squeeze: short 68.8 \"yaklaşıyor\" (değişmedi). Balina: sinyal yok.\nKağıt işlemdir, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270101-2323-B1",
+   "time_ms": 1798835037876,
+   "time_utc3": "2027-01-01T23:23:40+03:00",
+   "type": "level_test",
+   "kind": "probe",
+   "level": 48975,
+   "direction": "short",
+   "setup_name": "Akış haberi · değer kenarı testi",
+   "combo_groups": [
+    "B Değer kenarı testi"
+   ],
+   "trader_type": "belirsiz",
+   "price": 48921.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "val_today": 48975,
+    "val_4h": 48950,
+    "low": 48906.2,
+    "beyond_pct": 0.11,
+    "fut_delta_5m_btc": -71.2,
+    "oi_chg_15m_pct": 0.006
+   },
+   "mechanism": "Değer kenarında müzayede ya yeni satıcı bulur ya fiyatı reddeder.",
+   "evidence": "veri birikiyor",
+   "text_tr": "LONG kapandı (stop): Likidite süpürme\n• Giriş 49006 → çıkış 48915 (stop), 23:23. Sonuç −1R brüt, ücret sonrası −1.54R. En yüksek 49149.2'ye çıktı (hedef 49212.5'e 63 dolar kala döndü).\n• Ana defter toplamı: −4.03R (5 işlem, 1 kazanç). Likidite süpürme: 0/1 kazanç (veri birikiyor, n=1). Kabul + kırılım: 1/4.\n• trader_type: belirsiz. Kırılım 5dk barı henüz kapanmadı (Δ −138.5 BTC, OI 15dk +%0.006).\n• Neden: alıcılar bugünün POC'una ulaşamadı, VAL 48975 ve 4s VAL 48950 altına satış geldi. 48985.4'teki vadeli alış duvarı (32.8 BTC, Oracle 23:22 emilim) aşıldı.\n• Yakın duvarlar: ≥10× takipli duvar yok (defter ≤1.7×).\n\n📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi: fiyat 48921.6, bugünün VAL'i 48975'in %0.11 altında, 4s VAL 48950'nin %0.06 altında (en düşük 48906.2). Son 5dk vadeli Δ −71.2 BTC, oluşan bar −138.5 BTC; OI 15dk +%0.006 (değişmiyor). Sonucu (kabul: 15dk kapanış altında / red: 15dk içinde değere dönüş) sonraki çalıştırmada bildireceğim. Mekanizma: değer kenarında müzayede ya yeni satıcı bulur (kabul) ya fiyatı reddeder (red). Kanıt: veri birikiyor.\n• Squeeze: short 68.8 \"yaklaşıyor\" (değişmedi). Balina: sinyal yok.\nKağıt işlemdir, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-01T22:54:06+03:00"
+ "updated_utc3": "2027-01-01T23:23:59+03:00"
 }
