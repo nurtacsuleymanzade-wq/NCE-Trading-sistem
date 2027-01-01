@@ -3381,7 +3381,68 @@
    "mechanism": "Geç shortlar tuzağa düştü; stop ve kapanışları fiyatı değere taşıdı.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (16:16 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı testi ve sonucu · bugünkü VAH 49425\n  - 16:09 probu: fiyat 49469.1 oldu, kenarın %0.09 üstü. O sırada 5dk Δ +27.4 BTC, OI 15dk +%0.14.\n  - Sonuç: KABUL. 16:00–16:15 15dk barı VAH üstünde kapandı (~49485).\n  - Sonra en yüksek 49526.1; şimdi 49485.6. 4s POC 49512.5 civarında satıcı var.\n  - 5dk Δ +143.1 ve +76.8 BTC (alış), ama OI 15dk −%0.027: yükselişi yeni long değil, short kapanışları taşıyor.\n• Tüccar tipi: TUZAK (short tarafı)\n  - 15:48 satış itişi 4s VAL 49400 altına indi, OI +%0.65 ile.\n  - Fiyat dipten (49241.8) +%0.50 döndü ve 4s değerin içinde kapandı.\n  - 60 dk short likidasyonu $61.3K, önceki ~$0.7K (hafif teyit).\n  - Mekanizma: geç açılan shortlar tuzağa düştü. Stopları ve kapanışları fiyatı değere geri taşıdı.\n• Kanıt: veri birikiyor.\n🧪 TEST T1 LONG açılmadı: 15dk kapanışı VAH üstünde ✓, son 5dk Δ +76.8 ✓, ama OI 15dk −%0.027, eşik ≥ −%0.02 ✗.\nAna defter: Likidite süpürme LONG açılmadı. Hedef VAH 49600 yalnız ~0.5R veriyor, gereken 1.5R."
+  },
+  {
+   "id": "AGGR-short-20270101-1718",
+   "time_ms": 1798813119000,
+   "time_utc3": "2027-01-01T17:18:39+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49339.2,
+   "entry": null,
+   "stop": null,
+   "target": 49212.5,
+   "trigger_values": {
+    "move_15m_pct": -0.35,
+    "delta_15m_btc": -201,
+    "delta_5m_1705_btc": -120.2,
+    "median_abs_delta_btc": 59.9,
+    "strength_x_1705": 2,
+    "move_5m_1705_pct": -0.168,
+    "live_window_delta_btc": -251.8,
+    "live_strength_x": 4.2,
+    "oi_chg_15m_pct": -0.019,
+    "tgt_next_vp": 49212.5,
+    "tgt_plus025": 49226.7,
+    "tgt_day_low": 49045.4
+   },
+   "mechanism": "Agresif satış emirleri defteri pasif alıcıların doldurabileceğinden hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.412,
+    "n": 1096,
+    "control": 0.385,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması · SHORT · inisiyatif: son 15dk 49511.8 → 49339 (−%0.35), vadeli Δ −201 BTC (~−9.9M$; 17:00/17:05/17:10 barları −38.1/−120.2/−42.7). 17:05 barı Δ −120.2 = 2.0× 24s medyan (59.9), hareket −%0.17; alış duvarları kırıldı (49368.2 vadeli 24.1 BTC, 49379.5 spot 12.5 BTC — Oracle). Canlı script şu anki 5dk penceresini eşik altı sayıyor (Δ −251.8 BTC, 4.2×, −%0.09). Önünde: ince bölge (4s LVN 49337.5), sıradaki VP/POC 49212.5 (%0.28): güce göre geçmiş isabet %41.2, n=1096, kontrol %38.5, zayıf; +%0.25 (49226.7): %46.2, n=1125, kontrol %41.3, zayıf; gün dibi 49045.4 (4s): %21.7, n=1019, kontrol %18.9. TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (HVN %36.8 vs ters %38.9), tüm gruplar ücret sonrası negatif — güç yön değil genişleme ölçüyor. Mekanizma: agresif satış emirleri defteri, pasif alıcıların doldurabileceğinden hızlı tüketiyor. OI 15dk −%0.019 (yeni short yok → TEST T3 tetiklenmedi).\n• Değer kenarı testi · 4s VAL 49375: fiyat 49339 (−%0.07 dışarıda); bugünkü VAH 49450'nin de altına dönüldü (üstte kabul başarısız). Prob sırasında 5dk Δ −106.9 BTC (oluşan bar), OI 15dk −%0.019. Sonuç (kabul/red) sonraki turda. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya fiyatı reddeder (red). Kanıt: veri birikiyor.\nYakın duvarlar: ≥10× takipli / orta duvar yok (defter ≤2.4×); Oracle 49322 vadeli alış 58.1 BTC \"tutuyor\" (eşik altı)."
+  },
+  {
+   "id": "LVL-4hVAL-20270101-1718",
+   "time_ms": 1798813119001,
+   "time_utc3": "2027-01-01T17:18:39+03:00",
+   "type": "level_test",
+   "kind": "probe",
+   "level": 49375,
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49339.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "level_4h_val": 49375,
+    "beyond_pct": -0.073,
+    "delta_5m_forming_btc": -106.9,
+    "oi_chg_15m_pct": -0.019
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur ya fiyatı reddeder.",
+   "evidence": "veri birikiyor",
+   "text_tr": "(yukarıdaki Akış haberi ile aynı mesaj)"
   }
  ],
- "updated_utc3": "2027-01-01T16:17:07+03:00"
+ "updated_utc3": "2027-01-01T17:19:29+03:00"
 }
