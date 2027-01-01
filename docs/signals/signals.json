@@ -6718,7 +6718,39 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi\n• C Oracle duvar sonuçları: vadeli satışlar 47681.8 (58.1 BTC), 47685.5 (45.6), 47643.9 (44.5), 47650.1 (35.3) BLÖF — işlem görmeden çekildi/geçilip iptal; 47566.9 vadeli alış 36.6 BTC ve 47532–47559 spot alışlar (~21 BTC) BLÖF. ×medyan kova ölçümünde görünmedi (≤1.8×). İşlemci tipi: belirsiz. Kanıt (TB-28): blöf %53 vs %34, n=17, anlamlı değil."
+  },
+  {
+   "id": "TEST-20270102-0101-T3-L",
+   "time_ms": 1798840890000,
+   "time_utc3": "2027-01-02T01:01:30+03:00",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "TEST Agresyon takibi",
+   "combo_groups": [
+    "TEST Agresyon takibi",
+    "Balina emilimi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47790.8,
+   "entry": 47790.8,
+   "stop": 47647.4,
+   "target": 48029.8,
+   "trigger_values": {
+    "bar_0055_fut_delta_btc": 216.6,
+    "median_abs_delta_btc": 49.3,
+    "delta_mult": 4.39,
+    "bar_0055_move_pct": 0.152,
+    "bar_0055_open": 47742.9,
+    "bar_0055_close": 47815.7,
+    "oi_chg_15m_pct": 0.036,
+    "taker_5m": 1.383,
+    "stop_widened_to_pct": 0.3
+   },
+   "mechanism": "Yeni pozisyonlu agresif alışlar defteri tüketiyor.",
+   "evidence": "veri birikiyor",
+   "book": "test",
+   "text_tr": "🧪 TEST LONG — TEST Agresyon takibi (sadece ölçüm için; ana kurallardan gevşek, öneri değil)\nİşlemci tipi: inisiyatif (Δ 4.4× medyan, +%0.15, 47668–47736 spot satışlar kırıldı).\nGiriş 47790.8, stop 47647.4 (%0.30 asgariye genişletildi; patlama kökeni 47742.9), hedef 48029.8 (+%0.5). Brüt 1.67R, ücret sonrası 1.33R.\nTetik: 00:55 5m barında vadeli Δ +216.6 BTC (medyan 49.3) ve 47742.9→47815.7 (+%0.152); OI 15dk +%0.036 (>0), taker 1.38.\nDuvarlar: ≥10× takipli duvar yok (defter kovaları ≤2.3×); Oracle 00:56–00:58: 47668.1/47704.1/47736.2 spot satışlar kırıldı (alıcı yedi); T2 açık.\nMekanizma: yeni pozisyonlu agresif alışlar defteri tüketiyor. Kanıt: bu grupta veri birikiyor (n=0). TEST toplamı: 7 kapanış, −0.13R; açık: T2 LONG 47757.3."
   }
  ],
- "updated_utc3": "2027-01-02T00:56:04+03:00"
+ "updated_utc3": "2027-01-02T01:01:39+03:00"
 }
