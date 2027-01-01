@@ -6956,7 +6956,67 @@
     "control": 0.39,
     "level": "zayif"
    }
+  },
+  {
+   "id": "TEST-20270102-0101-T3-L-close",
+   "ref_id": "TEST-20270102-0101-T3-L",
+   "time_ms": 1798843500000,
+   "time_utc3": "2027-01-02T01:45+03:00:00",
+   "type": "trade_close",
+   "book": "test",
+   "direction": "long",
+   "setup_name": "TEST Agresyon takibi",
+   "combo_groups": [
+    "TEST Agresyon takibi",
+    "Balina emilimi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47466.8,
+   "entry": 47790.8,
+   "stop": 47647.4,
+   "target": 48029.8,
+   "result": "loss",
+   "pnl_pct": -0.3,
+   "trigger_values": {
+    "low_1m_0143": 47100,
+    "high_since_entry": 47952.6,
+    "bar_0140_fut_delta_btc": -1908.4,
+    "bar_0140_move_pct": -0.652
+   },
+   "mechanism": "Alış agresyonu devam etmedi; 01:40 barında −1908 BTC'lik satış patlaması (37.8× medyan) 4s POC altından stopu aldı.",
+   "evidence": "veri birikiyor (n=5)",
+   "text_tr": "🧪 TEST kapanışlar (yalnız ölçüm, ana kurallardan gevşek, tavsiye değil)\n• TEST LONG \"Agresyon takibi\" (inisiyatif) STOP: giriş 47790.8 → çıkış 47647.4 = −1.33R (ücret sonrası). Grup karnesi 2/5.\n• TEST LONG \"Değer kenarı reddi\" (+Balina emilimi teyidi) STOP: giriş 47757.3 → çıkış 47382.3 = −1.13R. Grup karnesi 0/1.\nSebep: 01:40 5m barında vadeli Δ −1908 BTC (37.8× medyan), −%0.65; gün dibi 47406 kırıldı, 1m dip 47100.\nTEST defteri toplam: 9 kapanış, 3 kazanç, -2.59R. Kanıt: veri birikiyor (n<30).\nYakın duvarlar: ≥10× takipli duvar yok (defter ≤2.9×); Oracle 01:43–01:45: 47400 vadeli alış 70.6 BTC ve 47408 51.9 BTC blöf, spot alışlar 47355.9/47369.5/47391.7 kırıldı, 47485.2 spot alış 11.3 BTC tutuyor, 47460.7/47500 vadeli satış 47.1/41.9 BTC blöf"
+  },
+  {
+   "id": "TEST-20270102-0055-T2-L-close",
+   "ref_id": "TEST-20270102-0055-T2-L",
+   "time_ms": 1798843500000,
+   "time_utc3": "2027-01-02T01:45+03:00:00",
+   "type": "trade_close",
+   "book": "test",
+   "direction": "long",
+   "setup_name": "TEST Değer kenarı reddi",
+   "combo_groups": [
+    "TEST Değer kenarı reddi",
+    "Balina emilimi"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47466.8,
+   "entry": 47757.3,
+   "stop": 47382.3,
+   "target": 49062.5,
+   "result": "loss",
+   "pnl_pct": -0.785,
+   "trigger_values": {
+    "low_1m_0143": 47100,
+    "probe_extreme_prior": 47406,
+    "high_since_entry": 47952.6,
+    "bar_0140_fut_delta_btc": -1908.4
+   },
+   "mechanism": "Red sanılan gün dibi probu kalıcı olmadı: yeni satış dalgası 47406 ucunu kırıp 47100'e indi.",
+   "evidence": "veri birikiyor (n=1)",
+   "text_tr": "🧪 TEST kapanışlar (yalnız ölçüm, ana kurallardan gevşek, tavsiye değil)\n• TEST LONG \"Agresyon takibi\" (inisiyatif) STOP: giriş 47790.8 → çıkış 47647.4 = −1.33R (ücret sonrası). Grup karnesi 2/5.\n• TEST LONG \"Değer kenarı reddi\" (+Balina emilimi teyidi) STOP: giriş 47757.3 → çıkış 47382.3 = −1.13R. Grup karnesi 0/1.\nSebep: 01:40 5m barında vadeli Δ −1908 BTC (37.8× medyan), −%0.65; gün dibi 47406 kırıldı, 1m dip 47100.\nTEST defteri toplam: 9 kapanış, 3 kazanç, -2.59R. Kanıt: veri birikiyor (n<30).\nYakın duvarlar: ≥10× takipli duvar yok (defter ≤2.9×); Oracle 01:43–01:45: 47400 vadeli alış 70.6 BTC ve 47408 51.9 BTC blöf, spot alışlar 47355.9/47369.5/47391.7 kırıldı, 47485.2 spot alış 11.3 BTC tutuyor, 47460.7/47500 vadeli satış 47.1/41.9 BTC blöf"
   }
  ],
- "updated_utc3": "2027-01-02T01:37:48+03:00"
+ "updated_utc3": "2027-01-02T01:46:22+03:00"
 }
