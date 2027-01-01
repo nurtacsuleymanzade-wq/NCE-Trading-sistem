@@ -5246,7 +5246,39 @@
     "level": "zayif"
    },
    "text_tr": "(aynı Akış haberi)"
+  },
+  {
+   "id": "AKIS-20270101-2204",
+   "time_ms": 1798830311387,
+   "time_utc3": "2027-01-01T22:04:46+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "B Değer kenarı testi",
+    "C Orta duvar"
+   ],
+   "trader_type": "belirsiz",
+   "price": 48962.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49025,
+   "kind": "kabul",
+   "trigger_values": {
+    "close_15m_2145": 48988.2,
+    "probe_low": 48926,
+    "probe_pct": -0.2,
+    "delta_5m_2155_btc": -273.7,
+    "oi_chg_15m_pct": -0.076,
+    "long_liq_60m_usd": 194113,
+    "wall_bid_px": 48956.7,
+    "wall_bid_btc": 24.1
+   },
+   "mechanism": "Kenar altında satıcı bulundu; OI düşüşü long kapanışını gösteriyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (22:04, bilgi — işlem değil)\n• B Değer kenarı testi → KABUL: bugünkü VAL 49025 ~21:55'te kırıldı, 21:45 15dk mumu 48988.2'de altında kapandı (kabul). Sonra dip 48926 (−%0.20), şimdi 48962.4 (−%0.13). Probda 5dk Δ −273.7 BTC (~$13.4M, ≈5× medyan), OI 15dk −%0.076 (long çıkışı), long likidasyon 60dk $194k (21:57'de $72k). VAL yeniden hesapta 48975'e indi; 4s VAL 48925'e dokunuldu (48926), geçilmedi. Mekanizma: kenarın altında yeni satıcı bulundu, fakat OI düşüşü bunun yeni short değil long kapanışı olduğunu gösteriyor. Kanıt: veri birikiyor.\n• 21:55 emilim 49043.7 vadeli SATIŞ duvarı (31.6 BTC, %20 işlem) sonucu: fiyat sonrasında −%0.17 (geçilmedi, satıcı kazandı). Kanıt: TB-28 emilim %50, kontrol %37 (n=2, anlamlı değil).\n• Orta duvar · tutuyor (Oracle 22:04): 48956.7 vadeli ALIŞ 24.1 BTC (~$1.18M), 1.04 BTC işlem, fiyata %0.01 mesafede, 4s VAL 48925 üstünde. trader_type: belirsiz. Mekanizma: pasif alıcı 4s değer kenarını savunuyor. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\n• Squeeze: short 67.6 \"yaklaşıyor\" (değişmedi), long 43.2 normal. Balina: sinyal yok.\n🧪 TEST: T1 SHORT tetiklenmedi, çünkü OI 15dk −%0.076 (şart ≥ −%0.02). T5 LONG (48956.7 tutuyor) de atlandı: stop %0.30 (48815.5), hedef 4s POC 49062.5 → net 0.35R (<1R).\nİzleniyor: 48999 swing dibinin altına fitil + long likidasyon artışı var. 15dk değer içinde kapanış ve alıcı dönüşü gelirse \"Likidite süpürme\" LONG koşulları değerlendirilecek (hedef POC, ≥1.5R şartı).\nAna defter: işlem yok, açık işlem yok. Bilgi amaçlıdır, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-01T21:50:59+03:00"
+ "updated_utc3": "2027-01-01T22:05:13+03:00"
 }
