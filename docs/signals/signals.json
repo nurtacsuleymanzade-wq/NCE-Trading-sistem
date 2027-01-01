@@ -4673,7 +4673,85 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (20:27 UTC+3) — bilgi, işlem değil\n• Orta duvar KIRILDI (Oracle wall_forward, 20:24): vadeli ALIŞ 49285.6 (28.0 BTC ≈ $1.38M, 5.71 BTC işlem = %20, fiyat altına geçti) ve vadeli ALIŞ 49259.7 (34.8 BTC ≈ $1.71M, 9.72 BTC işlem = %28, refill yok), fiyata uzaklık +%0.04 / −%0.01. Trader tipi: tükenme (49102→49380 +%0.56 itişten sonra 5m taker oranı 1.59→0.54→0.78, alıcı hacmi düştü). Mekanizma: yükselişin yakıtı bitince satıcılar alış savunmasını yedi. Kanıt (TB-28): kırıldı %50 vs kontrol %39, n=12, anlamlı değil.\n• Orta duvar BLÖF (işlem görmeden çekildi): vadeli alış 49250 (118.5 BTC), 49244.4/49228.7/49226.4/49220.2/49212.8 (30–42 BTC); vadeli satış 49371.6/49303.6/49291.5 (31–45 BTC); spot satış 49294 (20.4 BTC). Kanıt (TB-28): blöf %53 vs %34, n=17, anlamlı değil.\n• Bağlam: fiyat 49264.2, bugünkü değer içinde (POC 49212.5, VAH 49525), 4s VAH 49250 hemen altta. OI 15dk −%0.09, 60dk short likidasyonu $167K / long $7.6K → yükseliş short kapanışıyla geldi, yeni alıcı pozisyonu yok. Short squeeze radarı 66.8 yaklasiyor (değişmedi). Kanıt: veri birikiyor."
+  },
+  {
+   "id": "AKIS-20270101-2039-C1",
+   "time_ms": 1798825154698,
+   "time_utc3": "2027-01-01T20:39+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49244.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 44.3,
+   "usd": 2181000,
+   "x_median": null,
+   "dist_pct": 0.008,
+   "traded_pct": 58,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "px": 49247.9,
+    "peak_btc": 44.3,
+    "traded_btc": 25.76,
+    "delta_5m_btc": -85.2
+   },
+   "mechanism": "Agresif alıcılar seviyeyi yedi, devam gelmedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (20:39, bilgi amaçlı — işlem değil). Fiyat 49244, bugünkü değer içinde, POC 49212.5 ile 4s VAH 49250 arasında.\n• Orta duvar · kırıldı (Oracle): 49247.9'daki vadeli satış duvarı, 44.3 BTC (~$2.18M). 25.8 BTC işlem gördü (%58), yenilenmedi. Fiyattan uzaklık +%0.01, etiketten sonraki tepki −%0.01. Tip: belirsiz (son 5dk Δ −85 BTC, 24s medyanın 2 katının altında). Mekanizma: agresif alıcılar seviyeyi yedi ama devam gelmedi. Kanıt: TB-28 kırıldı %50, kontrol %39 (n=12), anlamlı değil.\n• Orta duvar · blöf (Oracle): 49270'teki vadeli alış duvarı, 141.1 BTC (~$6.95M), fiyat geçtikten sonra iptal edildi. 28.2 BTC işlem gördü (%20). Uzaklık +%0.05. Aynı dakikalarda blöf olarak etiketlenen, hiç işlem görmemiş duvarlar: alış 49213.1 (42.2), 49200.7 (46.6), 49204 (38.9); satış 49279.2 (28.6), 49280.1 (35), 49288.3 (36), 49320.9 (35.8), 49329.8 (44.1), 49355.6 (64 BTC). Mekanizma: duvarlar kimse vurmadan çekiliyor, yani gösteriş amaçlı, savunma değil. Kanıt: TB-28 blöf %53, kontrol %34 (n=17), anlamlı değil.\n• Bağlam: short squeeze radarı \"yaklaşıyor\" seviyesinde (67.6, değişmedi). OI 15dk −%0.085, taker oranı 0.68. Bu tur ana ve TEST defterinde işlem açılmadı."
+  },
+  {
+   "id": "AKIS-20270101-2039-C2",
+   "time_ms": 1798825154698,
+   "time_utc3": "2027-01-01T20:39+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49244.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 141.1,
+   "usd": 6948000,
+   "x_median": null,
+   "dist_pct": 0.052,
+   "traded_pct": 20,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "px": 49270,
+    "peak_btc": 141.1,
+    "traded_btc": 28.15,
+    "other_bluffs": 9
+   },
+   "mechanism": "Duvarlar kimse vurmadan çekiliyor: gösteriş, savunma değil.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "📡 49270 vadeli alış duvarı 141 BTC blöf (Oracle). Ayrıntı önceki mesajda."
   }
  ],
- "updated_utc3": "2027-01-01T20:27:52+03:00"
+ "updated_utc3": "2027-01-01T20:39:16+03:00"
 }
