@@ -2907,7 +2907,38 @@
    "mechanism": "Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi amaçlı, işlem sinyali değil)\n• Değer kenarı testi sonucu: 12:50'deki gün yükseği 49555 testi (tepe 49589.5) RED oldu. 12:45 15dk mumu 49484'te seviyenin altında kapandı. 12:50 5dk vadeli Δ −113.8 BTC (24s medyanın 1.9 katı, patlama eşiği 2× değil), fiyat −%0.20; ardından dip 49435.1. Trader tipi: tükenme (%0.34'lük itişin ardından, 49422.8→49589.5, alış Δ'sı +121.3'ten −2.8'e düştü; ≤%50 koşulu sağlandı). Mekanizma: Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor.\n• 12:45 agresyon patlaması (LONG, S1) 15dk sonrası: 49583.1 → 49491 (−%0.19). +%0.25 hedefi (49707) henüz görülmedi, 13:50'ye kadar izleniyor.\nAçık kağıt işlem: T20270101-1234-KK-L LONG, giriş 49501 / stop 49420 / hedef 49675, hâlâ açık (dip 49435.1, stopa 15 dolar kaldı). Şu an 49491."
+  },
+  {
+   "id": "T20270101-1234-KK-L-close",
+   "ref_id": "T20270101-1234-KK-L",
+   "time_ms": 1798799230290,
+   "time_utc3": "2027-01-01T13:26:00+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49437.1,
+   "entry": 49501,
+   "stop": 49420,
+   "target": 49675,
+   "result": "loss",
+   "pnl_pct": -0.264,
+   "trigger_values": {
+    "low_1m_1326": 49418,
+    "fut_delta_5m_1315": -42.7,
+    "fut_delta_5m_1320": -87.9,
+    "oi_chg_15m_pct": -0.006
+   },
+   "mechanism": "Yeni değer (4s VAH üstü) kabul görmedi: 49589.5 gün yükseği reddedildi, agresif satış (13:15 Δ −42.7, 13:20 Δ −87.9) fiyatı değerin içine geri itti.",
+   "evidence": {
+    "n": 4,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🔴 İşlem kapandı — STOP (kağıt)\nT20270101-1234-KK-L LONG · Kabul + kırılım · trader tipi: belirsiz\nGiriş 49501 → çıkış 49420 (13:26 1m dip 49418 stopu gördü)\nSonuç: −1R brüt, ücret sonrası −1.61R (%0.10 ücret = 0.61R)\nToplam: 4 işlem, net −2.49R\nKabul + kırılım kaydı: 4 işlemde 1 kazanç (veri birikiyor, n=4)\nYakın duvarlar: ≥10× izlenen duvar yok; kitapta ≥5× seviye yok\nMekanizma: Yeni değer (4s VAH üstü) kabul görmedi: 49589.5 gün yükseği reddedildi, agresif satış (13:15 Δ −42.7, 13:20 Δ −87.9) fiyatı değerin içine geri itti."
   }
  ],
- "updated_utc3": "2027-01-01T13:01:19+03:00"
+ "updated_utc3": "2027-01-01T13:27:28+03:00"
 }
