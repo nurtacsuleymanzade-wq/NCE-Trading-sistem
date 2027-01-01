@@ -2498,7 +2498,76 @@
     "level": "zayif"
    },
    "text_tr": ""
+  },
+  {
+   "id": "WALL-B49310-tutuyor-1046",
+   "time_ms": 1798789583903,
+   "time_utc3": "2027-01-01T10:46+03:00",
+   "type": "wall_new",
+   "direction": "long",
+   "setup_name": "Duvar sonucu",
+   "combo_groups": [],
+   "trader_type": "responsif",
+   "price": 49331,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 501.1,
+   "usd": 24710000,
+   "x_median": 11.5,
+   "dist_pct": -0.043,
+   "traded_pct": null,
+   "remaining_pct": 108,
+   "refills": 0,
+   "tier": "buyuk",
+   "trigger_values": {
+    "fut_delta_5m_1040_btc": -161,
+    "delta_x_median": 2.3,
+    "low_1m": 49303.6,
+    "remaining_pct": 108
+   },
+   "mechanism": "Pasif büyük alıcı VAH bölgesinde satışı karşıladı; satıcı fiyatı itemedi.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧱 Duvar sonucu: TUTUYOR (büyük, alış) — 49310 bid, ~501.1 BTC ($24.7M, 11.5× medyan). 10:40 5dk mumunda agresif satış (fut Δ −161 BTC, ~2.3× medyan) duvara vurdu; fiyat 49303.6'ya kadar indi (%0.013 içinden, geçmedi ≥%0.05), duvar kalan %108 (başlangıç ~463 BTC), refill 0, traded % ölçülemedi (Oracle vadeli trade akışı 00:48'den beri kapalı). Fiyat şimdi 49331 (duvara %0.043 yukarıda), tepki +%0.04. Tüccar tipi: responsif (Δ 2.3× medyan duvara karşı, fiyat ≤%0.05 içinden geçti). Mekanizma: pasif büyük alıcı VAH 49300–49325 bölgesinde satışı karşıladı, satıcı fiyatı itemedi. Kanıt: TB-28 tutuyor %57 vs kontrol %59, n=14 — anlamlı değil, veri birikiyor. İşlem sinyali DEĞİL."
+  },
+  {
+   "id": "WALL-B49320-yeni-1046",
+   "time_ms": 1798789583904,
+   "time_utc3": "2027-01-01T10:46+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49331,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "yeni",
+   "side": "bid",
+   "btc": 231.8,
+   "usd": 11430000,
+   "x_median": 5.3,
+   "dist_pct": -0.022,
+   "traded_pct": 0,
+   "remaining_pct": 100,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "x_median": 5.3,
+    "btc": 231.8
+   },
+   "mechanism": "VAH üstünde pasif alıcı katmanı; sonucu ölçülecek.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta duvar — yeni: 49320 bid ~231.8 BTC ($11.4M, 5.3× medyan, ≥5× ve ≥20 BTC eşiği), fiyatın %0.022 altında, 49310 büyük duvarının hemen üstünde. Tüccar tipi: belirsiz. Mekanizma: VAH üstünde pasif alıcılar katman katman dizildi; sonucu (emilim/blöf) sonraki turlarda ölçülecek. Kanıt: veri birikiyor."
   }
  ],
- "updated_utc3": "2027-01-01T09:41:30+03:00"
+ "updated_utc3": "2027-01-01T10:46:25+03:00"
 }
