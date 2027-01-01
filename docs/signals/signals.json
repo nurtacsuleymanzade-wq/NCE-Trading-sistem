@@ -1951,7 +1951,38 @@
    "mechanism": "Satıcılar VAL altında yeni katılımcı bulamadı, fiyat reddedildi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · 4s VAL → RED: 03:47'de fiyat 4s VAL 49175'in %0.024 altına indi (dip 49163). 15 dk içinde değerin içine döndü, şu an 49254 (dipten +%0.18). Yoklama sırasında 5dk delta −382 BTC, OI 15dk −%0.67 (long kapatma, yeni short girişi yok). Şimdi 5dk taker alım/satım 1.08 (önceki 0.57). Trader tipi: belirsiz (tuzak kuralı için OI artışı gerekli, görülmedi). Mekanizma: satıcılar VAL altında yeni katılımcı bulamadı, açık artırma fiyatı reddetti. Kanıt: veri birikiyor.\n• 03:44 agresyon patlaması (AGGR-S-0344) sonucu: 1. hedef 49187.5'e ulaştı (dip 49163). 15 dk sonra fiyat 49254 (ref 49257.4, −%0.01), yani hareket geri alındı.\nAçık işlem yok. Likidite süpürme LONG için takip: 49125 altına fitil + değere geri kapanış (likidasyon verisi şu an geçersiz)."
+  },
+  {
+   "id": "LT-DAYLOW-VAL-49125-probe-1798766454740",
+   "time_ms": 1798766454740,
+   "time_utc3": "2027-01-01T04:20:30+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49175,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49125,
+   "kind": "probe",
+   "trigger_values": {
+    "day_low_prev": 49163,
+    "today_val": 49125,
+    "probe_low": 49045.4,
+    "through_day_low_pct": 0.24,
+    "through_val_pct": 0.16,
+    "delta_15m_btc": -189.2,
+    "delta_5m_btc": -198.5,
+    "strength_x_median": 2.39,
+    "move_5m_pct": -0.145,
+    "oi_chg_15m_pct": 0.216
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni satıcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · gün dibi + bugünkü VAL: 04:16'da fiyat gün dibi 49163'ü %0.24, bugünkü VAL 49125'i %0.16 kırdı (dip 49045.4). Şu an 49170–49185 bandında, değerin içinde. Yoklama boyunca 15dk delta −189 BTC, 5dk delta −198.5 BTC (24s medyanın 2.39×'i, 5dk hareket −%0.145, yani A eşiği %0.15'in hemen altında). OI 15dk +%0.22 (04:15 verisi). Yolda Oracle etiketi: 49139.8 futures alış duvarı kırıldı (87.5 BTC, 90 BTC işlem gördü, yenileme yok). Trader tipi: belirsiz (tuzak için OI ≥%0.3 artış gerekli, görülmedi). Sonuç 15 dk içinde belli olacak: kabul (15dk kapanış 49125 altı) ya da red. Mekanizma: değer kenarında açık artırma ya yeni satıcı bulur (kabul) ya da fiyatı geri iter (red). Kanıt: veri birikiyor.\nNot: Likidite süpürme LONG için fitil ve değere geri dönüş oldu, ama likidasyon verisi geçersiz (Oracle futures akışı 00:48'den beri kapalı) ve alıcılar henüz dönmedi (5dk delta negatif). Bu yüzden işlem açılmadı."
   }
  ],
- "updated_utc3": "2027-01-01T04:00:53+03:00"
+ "updated_utc3": "2027-01-01T04:20:56+03:00"
 }
