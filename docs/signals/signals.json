@@ -5278,7 +5278,46 @@
    "mechanism": "Kenar altında satıcı bulundu; OI düşüşü long kapanışını gösteriyor.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (22:04, bilgi — işlem değil)\n• B Değer kenarı testi → KABUL: bugünkü VAL 49025 ~21:55'te kırıldı, 21:45 15dk mumu 48988.2'de altında kapandı (kabul). Sonra dip 48926 (−%0.20), şimdi 48962.4 (−%0.13). Probda 5dk Δ −273.7 BTC (~$13.4M, ≈5× medyan), OI 15dk −%0.076 (long çıkışı), long likidasyon 60dk $194k (21:57'de $72k). VAL yeniden hesapta 48975'e indi; 4s VAL 48925'e dokunuldu (48926), geçilmedi. Mekanizma: kenarın altında yeni satıcı bulundu, fakat OI düşüşü bunun yeni short değil long kapanışı olduğunu gösteriyor. Kanıt: veri birikiyor.\n• 21:55 emilim 49043.7 vadeli SATIŞ duvarı (31.6 BTC, %20 işlem) sonucu: fiyat sonrasında −%0.17 (geçilmedi, satıcı kazandı). Kanıt: TB-28 emilim %50, kontrol %37 (n=2, anlamlı değil).\n• Orta duvar · tutuyor (Oracle 22:04): 48956.7 vadeli ALIŞ 24.1 BTC (~$1.18M), 1.04 BTC işlem, fiyata %0.01 mesafede, 4s VAL 48925 üstünde. trader_type: belirsiz. Mekanizma: pasif alıcı 4s değer kenarını savunuyor. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\n• Squeeze: short 67.6 \"yaklaşıyor\" (değişmedi), long 43.2 normal. Balina: sinyal yok.\n🧪 TEST: T1 SHORT tetiklenmedi, çünkü OI 15dk −%0.076 (şart ≥ −%0.02). T5 LONG (48956.7 tutuyor) de atlandı: stop %0.30 (48815.5), hedef 4s POC 49062.5 → net 0.35R (<1R).\nİzleniyor: 48999 swing dibinin altına fitil + long likidasyon artışı var. 15dk değer içinde kapanış ve alıcı dönüşü gelirse \"Likidite süpürme\" LONG koşulları değerlendirilecek (hedef POC, ≥1.5R şartı).\nAna defter: işlem yok, açık işlem yok. Bilgi amaçlıdır, tavsiye değildir."
+  },
+  {
+   "id": "T20270101-2215-LS-L",
+   "time_ms": 1798830954922,
+   "time_utc3": "2027-01-01T22:15:22+03:00",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "Likidite süpürme",
+   "combo_groups": [
+    "Likidite süpürme"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49006,
+   "entry": 49006,
+   "stop": 48915,
+   "target": 49212.5,
+   "trigger_values": {
+    "swing_low_prior": 48999.2,
+    "wick_low": 48926,
+    "long_liq_60m_usd_2157": 72065,
+    "long_liq_60m_usd_2204": 194113,
+    "long_liq_60m_usd_now": 175007,
+    "close_15m_2200": 48992.9,
+    "val_today": 48975,
+    "delta_5m_2205_btc": 50.3,
+    "delta_5m_2210_btc": 28.7,
+    "taker_ratio_5m_2205": 1.386,
+    "ask_wall_49001_kirildi_btc": 47.9,
+    "ask_wall_49001_traded_btc": 13.92,
+    "oi_chg_15m_pct": 0.017,
+    "oi_chg_1h_pct": 0.351,
+    "risk_usd": 91,
+    "fee_R": 0.54,
+    "gross_R": 2.27,
+    "net_R": 1.73
+   },
+   "mechanism": "Dip altındaki stoplar ve long likidasyonları toplandı, satıcının yakıtı bitti; fiyat değere geri kabul edildi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📈 LONG sinyali (ana defter, kâğıt üstü) — \"Likidite süpürme\"\nKombinasyon: Likidite süpürme · trader_type: belirsiz (Δ eşik altı: +50.3/+28.7 BTC)\nGiriş 49006 (piyasa) · Stop 48915 (−%0.19) · Hedef POC 49212.5 (sonra VAH 49450)\nR: brüt 2.27R, ücret 0.54R → net 1.73R\nTetikler: 48999.2 swing dibi altına fitil 48926 · long likidasyon 60dk $72k → $194k · 22:00 15dk mumu 48992.9'da VAL 48975 üstünde (değer içinde) kapandı · 5dk Δ +50.3 / +28.7 BTC, taker 1.39 · 49001.3 vadeli satış duvarı 47.9 BTC alıcılarca yendi (13.9 BTC işlem) · OI 15dk +%0.02.\nYakın duvarlar: ≥10× takipli duvar yok; Oracle: 49001.3 satış 47.9 BTC kırıldı · 48956.7 alış 24.1 BTC tutuyor · 49076.9 spot satış 24.5 BTC tutuyor (19 yenileme) · 49100 satış ~$5.2M (2.5× medyan).\nMekanizma: dip altındaki stoplar/long likidasyonları toplandı, satıcının yakıtı bitti, fiyat değere geri kabul edildi.\nKanıt: veri birikiyor (n=0 — bu kurulumun kapanmış işlemi yok). Ana defter toplamı şu an −2.49R (4 işlem, 1 kazanç).\n\n📡 Akış (bilgi): 22:08 49001.5 vadeli satış 70.5 BTC (~$3.5M) blöf, dokunulmadan çekildi (TB-28 blöf %53, kontrol %34, n=17, anlamlı değil) · Squeeze: short 67.7 \"yaklaşıyor\" (değişmedi), long normal.\nKâğıt üstü ölçüm; tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-01T22:05:13+03:00"
+ "updated_utc3": "2027-01-01T22:15:56+03:00"
 }
