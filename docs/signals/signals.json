@@ -3746,7 +3746,49 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🧪 TEST kapandı — LONG · TEST Agresyon takibi (T3) · trader tipi: inisiyatif\nGiriş 49009.9 → stop 48862.9 (18:33 1m dip 48845.3). Sonuç: −1.00R brüt, −1.33R ücret sonrası (%0.10).\nTEST defteri toplam: -1.32R (1/3 kazanç). T3 kaydı: 1/3 kazanç — veri birikiyor (n=3).\nYakın duvarlar: ≥10× takipli duvar yok (defter ≤2.2×); Oracle: 48955 spot alış 10.3 BTC tutuyor, 48931 vadeli satış 45.6 BTC kırıldı, 48902 vadeli alış 48.4 BTC blöf, 49071 vadeli satış 37.1 BTC tutuyor.\nAçık TEST: T1 SHORT 48973.5 / stop 49161.1 / hedef 48522 (fiyat 48931).\nNot: TEST işlemleri yalnızca ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270101-1853",
+   "time_ms": 1798818773410,
+   "time_utc3": "2027-01-01T18:53:00+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [],
+   "trader_type": "responsif",
+   "price": 48988.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "emilim",
+   "side": "ask",
+   "btc": 45,
+   "usd": 2205059,
+   "x_median": null,
+   "dist_pct": 0.027,
+   "traded_pct": 29,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 49001.3,
+    "peak_btc": 45,
+    "traded_btc": 13.07,
+    "broken_ask_48980_btc": 31.1,
+    "broken_ask_48980_traded": 24.45,
+    "held_broken_ask_48931_btc": 45.6,
+    "held_bluff_bid_48902_btc": 48.4,
+    "akis1832_15m_pct": 0.03
+   },
+   "mechanism": "Pasif satıcı agresif alışı emiyor; alt dirençler yenildi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 2,
+    "control": 0.37,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (18:53, bilgi — işlem değil)\n• Orta duvar · emilim · responsif: 49001.3 vadeli satış 45.0 BTC (~2.21M$), 13.07 BTC işlem (%29), yeniden dolum yok, fiyat geçemedi; uzaklık +%0.03 (Oracle; × medyan verilmiyor). Mekanizma: pasif satıcı agresif alışı emiyor. Kanıt: TB-28 emilim %50 vs kontrol %37, n=2 (anlamlı değil).\n• Orta duvar · kırıldı · belirsiz: 48980 vadeli satış 31.1 BTC (~1.52M$), 24.45 BTC yendi (%79), fiyat üstüne geçti; uzaklık −%0.02. Mekanizma: alıcılar satış emrini tüketti. Kanıt: TB-28 kırıldı %50 vs %39, n=12 (anlamlı değil).\n• Bekleyen (18:3x): 48931 vadeli satış 45.6 BTC kırıldı; 48902 vadeli alış 48.4 BTC blöf (dokunulmadan çekildi, TB-28 %53 vs %34 n=17); footprint 18:35 emilim LONG 48886 → fiyat şimdi 48988 (+%0.21).\n• Sonuç: 18:32 SHORT agresyon patlaması (48973.5) 15 dk sonra 48988 (+%0.03) — devam etmedi.\nBağlam: fiyat bugünkü değerin altında (VAL 49100, POC 49212.5), 4s değerin içinde (POC 48912.5); OI 15dk +%0.03, fonlama +%0.0021. 🧪 TEST-1832 T1 SHORT açık (stop 49161.1, hedef 48522)."
   }
  ],
- "updated_utc3": "2027-01-01T18:40:27+03:00"
+ "updated_utc3": "2027-01-01T18:52:55+03:00"
 }
