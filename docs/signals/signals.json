@@ -2665,7 +2665,67 @@
    },
    "mechanism": "Satış baskısı ön sıradaki pasif alımı tüketti.",
    "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798794796430,
+   "time_utc3": "2027-01-01T12:13+03:00",
+   "direction": "long",
+   "price": 49489.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trader_type": "inisiyatif",
+   "id": "AGGR-L-20270101-1212",
+   "type": "aggression",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trigger_values": {
+    "delta_5m_btc": 297.1,
+    "median_abs_delta_btc": 62,
+    "x_median": 4.8,
+    "move_pct": 0.184,
+    "live_strength_mult": 3.05,
+    "t_plus025": 49627.7,
+    "t_plus05": 49751.4,
+    "t_vp": 50425,
+    "t_hvn": 50887.5
+   },
+   "mechanism": "Agresif piyasa alımları defteri pasif emirlerin doldurduğundan hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.442,
+    "n": 342,
+    "control": 0.409,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL) — 12:13 UTC+3, fiyat 49489.5\n• Agresyon patlaması (LONG, S2→güçlü): 12:05 kapanmış 5dk vadeli Δ +297.1 BTC (~$14.7M), 24s medyan |Δ| 62 BTC → 4.8×; mum içinde fiyat 49425.4→49516.4 (+%0.18). Script canlı pencere: Δ +189.4 BTC, 3.05× (S2), önü ince (LVN/boşluk). Tüccar tipi: inisiyatif (Δ ≥2× medyan, fiyat ≥%0.15 aynı yönde, Oracle vadeli satış duvarları 49484.9/49493.6/49500 'kırıldı', ~23 BTC yenildi). Hedefler (TB-35 OOS, 60 dk): +%0.25 49627.7 → S2|ince %41.6 vs kontrol %44.9 (n=77, kanıt yok); yalnız güce göre %44.2 vs %40.9 (n=342, zayıf). +%0.5 49751.4 → %27.3 vs %25.2 (n=77, zayıf). Sonraki VP 50425 → %34.2 vs %32.0 (n=73, zayıf; mesafe uyarısı: %1.86 vs medyan %0.5). Sonraki HVN 50887.5 → veri birikiyor (n=21). Not: TB-35'te fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (tüm patlamalar HVN'e %36.8 vs ters %38.9), tüm gruplar %0.10 ücretten sonra net negatif → güç yön değil aralık genişlemesi ölçüyor, kanıt en iyi 'zayıf'. Mekanizma: agresif piyasa alımları defteri pasif emirlerin doldurduğundan hızlı tüketti. Not: vadeli alım, spot teyit etmiyor (spot 1s Δ −16.5 BTC).\n• Değer kenarı testi (probe): 4s VAH 49450 ve IB/önceki gün yükseği 49476.7 aşıldı; yeni gün yükseği 49544.4 (%0.14 üstünde), fiyat şimdi 49489.5 (4s VAH'ın %0.08 üstü). Prob sırasında 5dk Δ +297.1 BTC, OI 15dk +%0.05 (1s −%0.07 — OI artışı zayıf). Sonuç (kabul = 15dk kapanış üstünde / red = 15 dk içinde geri) sonraki koşuda bildirilecek. Tüccar tipi: inisiyatif. Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya fiyatı reddeder (red). Kanıt: veri birikiyor.\nAçık işlem yok. İzleme: 49450–49477 üstünde iki 15dk kapanış + OI artışı + agresif alım → Kabul+kırılım LONG (hedef sonraki HVN)."
+  },
+  {
+   "time_ms": 1798794796430,
+   "time_utc3": "2027-01-01T12:13+03:00",
+   "direction": "long",
+   "price": 49489.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trader_type": "inisiyatif",
+   "id": "LVL-4hVAH49450-probe-20270101-1212",
+   "type": "level_test",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "level": 49450,
+   "kind": "probe",
+   "trigger_values": {
+    "vah_4h": 49450,
+    "ib_high": 49476.7,
+    "new_high": 49544.4,
+    "through_pct": 0.14,
+    "delta_5m_btc": 297.1,
+    "oi_15m_pct": 0.05
+   },
+   "mechanism": "Değer kenarında müzayede ya yeni katılımcı bulur ya fiyatı reddeder.",
+   "evidence": "veri birikiyor",
+   "text_tr": ""
   }
  ],
- "updated_utc3": "2027-01-01T11:11:51+03:00"
+ "updated_utc3": "2027-01-01T12:13:17+03:00"
 }
