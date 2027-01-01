@@ -6477,7 +6477,95 @@
     "control": 0.59,
     "level": "zayif"
    }
+  },
+  {
+   "id": "AKIS-20270102-0039-A",
+   "time_ms": 1798839570000,
+   "time_utc3": "2027-01-02T00:39:30+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 47939.9,
+   "entry": null,
+   "stop": 47923.3,
+   "target": 48162.5,
+   "trigger_values": {
+    "bar_0030_fut_delta_btc": 516.1,
+    "bar_0030_move_pct": 0.29,
+    "live_delta_5m_btc": 280,
+    "median_abs_delta_btc": 49.3,
+    "strength_mult": 5.68,
+    "target_vp_48162_5_hit_pct": 25.3,
+    "target_vp_n": 83,
+    "target_vp_control_pct": 26.8,
+    "target_hvn_48937_5_n": 29
+   },
+   "mechanism": "Agresif piyasa alışları defteri pasif emirlerin doldurabildiğinden hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.253,
+    "n": 83,
+    "control": 0.268,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "📡 Akış haberi\n• A Agresyon patlaması LONG (00:30 5m barı): vadeli Δ +516.1 BTC (~$24.7M), 47898.7→48038.4 (+%0.29); canlı ölçüm 5dk Δ +280 BTC = 5.68× medyan (49.3 BTC), S3 kovası, +%0.157. Önü ince (LVN 48162.5). İşlemci tipi: inisiyatif (Δ ≥2× medyan, +%0.29, Oracle 48070.6 vadeli satış 33.7 BTC blöf/çekildi). Hedefler (60 dk, TB-35 OOS): 48162.5 sıradaki VP (S3|ince: %25.3, n=83, kontrol %26.8, kanıt yok; yalnız güç: %44.4 n=286 kontrol %39.7 zayıf; mesafe uyarısı: şimdi %0.34, geçmiş medyan %1.10), 48937.5 HVN (S3|ince veri birikiyor n=29; yalnız güç %39.4 n=188 kontrol %34.9 zayıf; mesafe %1.96 vs medyan %0.30). Mekanizma: agresif piyasa alışları defteri pasif emirlerin doldurabildiğinden hızlı tüketti. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık o sıklıkta ulaştı (tüm patlamalar sıradaki HVN %36.8, ters %38.9), %0.10 ücret sonrası tüm gruplar net negatif; güç yön değil aralık genişlemesi ölçüyor, kanıt en iyi ihtimalle zayıf."
+  },
+  {
+   "id": "AKIS-20270102-0039-B",
+   "time_ms": 1798839570000,
+   "time_utc3": "2027-01-02T00:39:30+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 47939.9,
+   "level": 48300,
+   "kind": "kabul",
+   "trigger_values": {
+    "close_15m_0015": 47938.8,
+    "low_after": 47653.2,
+    "move_after_pct": -0.75
+   },
+   "mechanism": "Kenarın altında yeni satıcılar bulundu, açık artırma düşük fiyatı kabul etti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi\n• B Değer kenarı sonucu: 4s VAL 48300 probe → KABUL (00:15 15dk kapanışı 47938.8, seviyenin altında); sonrasında dip 47653.2 (−%1.34), şimdi 47939.9 (−%0.75). Yeni 4s VAL 48050, fiyat hâlâ altında. Mekanizma: kenarın altında yeni satıcılar bulundu, açık artırma düşük fiyatı kabul etti. Kanıt: veri birikiyor."
+  },
+  {
+   "id": "AKIS-20270102-0039-C",
+   "time_ms": 1798839570000,
+   "time_utc3": "2027-01-02T00:39:30+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 47939.9,
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 83.4,
+   "usd": 4000000,
+   "x_median": null,
+   "dist_pct": 0.125,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "px_48000_btc": 83.4,
+    "px_48032_btc": 75.4
+   },
+   "mechanism": "Destek gibi görünen emirler vurulmadan çekildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi\n• C Oracle duvar sonuçları (fiyatın üstündeki alışlar): 48000 vadeli alış 83.4 BTC (~$4.0M) BLÖF (işlem 0, çekildi) ve 48032 vadeli alış 75.4 BTC (~$3.6M) BLÖF (geçilip iptal); ×medyan kova ölçümünde görünmedi (defter en çok 3.4×). İşlemci tipi: belirsiz. Mekanizma: destek gibi görünen emirler vurulmadan çekildi, gerçek alıcı niyeti yoktu. Kanıt (TB-28): blöf %53 vs kontrol %34, n=17, anlamlı değil."
   }
  ],
- "updated_utc3": "2027-01-02T00:26:07+03:00"
+ "updated_utc3": "2027-01-02T00:40:05+03:00"
 }
