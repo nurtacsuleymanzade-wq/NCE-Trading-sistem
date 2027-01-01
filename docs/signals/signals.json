@@ -2725,7 +2725,35 @@
    "mechanism": "Değer kenarında müzayede ya yeni katılımcı bulur ya fiyatı reddeder.",
    "evidence": "veri birikiyor",
    "text_tr": ""
+  },
+  {
+   "id": "LVL-4hVAH49450-kabul-20270101-1226",
+   "time_ms": 1798795566038,
+   "time_utc3": "2027-01-01T12:26+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49484.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49450,
+   "kind": "kabul",
+   "ref_id": "LVL-4hVAH49450-probe-20270101-1212",
+   "trigger_values": {
+    "vah_4h": 49450,
+    "close_15m_1200": 49476.8,
+    "low_after_1m": 49422.8,
+    "move_since_probe_pct": -0.01,
+    "oi_15m_pct": 0.037,
+    "delta_5m_btc": 18.5
+   },
+   "mechanism": "Değer kenarı üstünde 15dk kapanış: müzayede yeni değeri kabul ediyor; zayıf OI/CVD katılımı sınırlı.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL) — 12:26 UTC+3, fiyat 49484.1\n• Değer kenarı testi sonucu: KABUL (4s VAH 49450). 12:00–12:15 15dk mumu 49476.8'de kapandı, yani 49450'nin %0.05 üstünde. IB yükseği 49476.7'nin ise sadece 0.1 $ üstünde, bu yüzden o seviye için kabul sınırda. Kapanıştan sonra 12:20'de fiyat 49422.8'e kadar VAH'ın altına sarktı (probe fiyatından −%0.14), sonra geri döndü. Probe fiyatından (12:13, 49489.5) bu yana değişim −%0.01. OI 15dk +%0.04, 1s +%0.01; 12:20 5dk Δ +18.5 BTC (taker 1.33). 15dk CVD ayı uyumsuzluğu sürüyor (fiyat HH, CVD LH). Tüccar tipi: belirsiz (|Δ| < 2× medyan). Mekanizma: fiyat değer kenarının üstünde kapanınca müzayede yeni değeri kabul ediyor, ama zayıf OI ve CVD katılımın az olduğunu gösteriyor. Kanıt: veri birikiyor.\n• 12:13 agresyon patlamasının 15dk sonucu: 49489.5 → 49484.1 (−%0.01). +%0.25 hedefi (49627.7) henüz görülmedi.\nAçık işlem yok. Kabul+kırılım LONG için 49477 üstünde iki 15dk kapanış ve belirgin OI artışı bekleniyor."
   }
  ],
- "updated_utc3": "2027-01-01T12:13:17+03:00"
+ "updated_utc3": "2027-01-01T12:26:07+03:00"
 }
