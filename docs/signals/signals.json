@@ -6149,7 +6149,140 @@
    },
    "text_tr": "🧪 TEST SHORT kapandı (hedef) — TEST Tek kapanış kabulü (T1)\nGiriş 48907.7 → çıkış 48500 (hedef, 00:06–00:07). Sonuç +2.78R brüt, ücret sonrası +2.45R.\nFiyat 48350'ye kadar indi (gün dibi 48500 süpürüldü); şimdi 48467.4.\nTEST defteri toplamı: +1.20R (6 işlem, 3 kazanç). T1 kaydı: 1/2 kazanç.\nDuvarlar: ≥10× takipli duvar yok; Oracle: 48394.9 spot alış 25.9 BTC tutuyor (3 refill)\nMekanizma: Fiyat VAL altında kabul gördü; long çıkışı ve satış patlaması gün dibine kadar taşıdı.\nKanıt: veri birikiyor (T1 n=2; TEST defteri n=6, kontrol: kazanç oranı 3/6)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.",
    "book": "test"
+  },
+  {
+   "time_ms": 1798838148310,
+   "time_utc3": "2027-01-02T00:15:30+03:00",
+   "price": 48409.4,
+   "text_tr": "🧪 TEST LONG — TEST Tükenme dönüşü (T4)\nTrader tipi: tükenme (−%0.84 itiş sonrası son 5dk net Δ +279.3 BTC: satış yönlü agresyon itiş ortalamasının ≤%50'si; gün dibi 48304.4'te; likidasyon sönümü ayrıca doğrulanamadı)\nGiriş 48409.4 (piyasa) · Stop 48264.2 (%0.30; yapısal 48280.2 = %0.27 genişletildi) · Hedef 49062.5 (4s POC) · Net ≈ +4.16R (ücret 0.33R)\nTetik: itiş 49124.9→48304.4 (−%0.84); 00:05 5m Δ −2054 BTC; son 5m Δ +279.3 BTC (5.8× medyan, alım); long liq 60dk 0.99 M$; OI 15dk −%0.081\nDuvarlar: ≥10× takipli duvar yok (defter ≤3.9×; 48300 alış 7.99 M$ 3.9×); Oracle: 48466.7 vadeli satış 37.9 BTC tutuyor (1 refill), 48394.9 spot alış 25.9 BTC tutuyor\nMekanizma: Satış itişinin yakıtı bitti: son 5dk'da agresif akış alıma döndü, long likidasyonları gün dibinin altında boşaldı.\nKanıt: veri birikiyor (T4 n=0; TEST defteri n=6, +1.20R)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.\n\n📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:05 5m barı, gecikmeli): vadeli Δ −2054 BTC (~99.5 M$), 24s medyanın ≈42×'i (eşik 2×), fiyat 48772→48362 (−%0.84, eşik %0.15). Trader tipi: inisiyatif (alış duvarları yendi), OI 15dk −%0.081 → büyük ölçüde long çıkışı/likidasyon. Hedef oranları: bar geçtiği için ölçülmedi → veri birikiyor. Sonra son 5m'de Δ +279.3 BTC alım, eşik altı (hareket +%0.10). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: gün dibi 48500 (önceki 48522) altı, dip 48304.4 (−%0.40). 00:00–00:15 15dk kapanışı ~48409 ile altında → KABUL (ilk işaret). Long likidasyon 60dk 0.99 M$ (önceki saat 0.32 M$), OI 1s −%0.124. Footprint: 00:10 FP_STACK_5m short (delta_z −7.45, satış yığını 3). Trader tipi: inisiyatif → şimdi tükenme işaretleri. Mekanizma: gün dibindeki stoplar tetiklendi; şimdi ya yeni satıcı kabul ya süpürme dönüşü. Kanıt: veri birikiyor.\n• Orta duvar TUTUYOR: vadeli satış 48466.7 (37.9 BTC ≈1.84 M$, işlem 0, 1 refill), fiyatın +%0.12 üstünde. Trader tipi: responsif. Mekanizma: pasif satıcı tepki yükselişini bu seviyede karşılıyor. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "TEST-20270102-0015-T4-L",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "TEST Tükenme dönüşü",
+   "combo_groups": [
+    "TEST Tükenme dönüşü"
+   ],
+   "trader_type": "tukenme",
+   "entry": 48409.4,
+   "stop": 48264.2,
+   "target": 49062.5,
+   "trigger_values": {
+    "push_from": 49124.9,
+    "push_extreme": 48304.4,
+    "push_pct": -0.84,
+    "fut_delta_5m_0005_btc": -2054.0,
+    "fut_delta_5m_last_btc": 279.3,
+    "median_abs_delta_btc": 48.4,
+    "last_vs_push_pct": -14,
+    "oi_chg_15m_pct": -0.081,
+    "long_liq_60m_usd": 989615,
+    "day_low_prev": 48500,
+    "structural_stop_pct": 0.267,
+    "stop_pct": 0.3,
+    "gross_R": 4.5,
+    "fee_R": 0.33,
+    "net_R": 4.16
+   },
+   "mechanism": "Satış itişinin yakıtı bitti: son 5dk'da agresif akış alıma döndü, long likidasyonları gün dibinin altında boşaldı.",
+   "evidence": {
+    "n": 0,
+    "level": "veri_birikiyor"
+   },
+   "book": "test"
+  },
+  {
+   "time_ms": 1798838148310,
+   "time_utc3": "2027-01-02T00:15:30+03:00",
+   "price": 48409.4,
+   "text_tr": "🧪 TEST LONG — TEST Tükenme dönüşü (T4)\nTrader tipi: tükenme (−%0.84 itiş sonrası son 5dk net Δ +279.3 BTC: satış yönlü agresyon itiş ortalamasının ≤%50'si; gün dibi 48304.4'te; likidasyon sönümü ayrıca doğrulanamadı)\nGiriş 48409.4 (piyasa) · Stop 48264.2 (%0.30; yapısal 48280.2 = %0.27 genişletildi) · Hedef 49062.5 (4s POC) · Net ≈ +4.16R (ücret 0.33R)\nTetik: itiş 49124.9→48304.4 (−%0.84); 00:05 5m Δ −2054 BTC; son 5m Δ +279.3 BTC (5.8× medyan, alım); long liq 60dk 0.99 M$; OI 15dk −%0.081\nDuvarlar: ≥10× takipli duvar yok (defter ≤3.9×; 48300 alış 7.99 M$ 3.9×); Oracle: 48466.7 vadeli satış 37.9 BTC tutuyor (1 refill), 48394.9 spot alış 25.9 BTC tutuyor\nMekanizma: Satış itişinin yakıtı bitti: son 5dk'da agresif akış alıma döndü, long likidasyonları gün dibinin altında boşaldı.\nKanıt: veri birikiyor (T4 n=0; TEST defteri n=6, +1.20R)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.\n\n📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:05 5m barı, gecikmeli): vadeli Δ −2054 BTC (~99.5 M$), 24s medyanın ≈42×'i (eşik 2×), fiyat 48772→48362 (−%0.84, eşik %0.15). Trader tipi: inisiyatif (alış duvarları yendi), OI 15dk −%0.081 → büyük ölçüde long çıkışı/likidasyon. Hedef oranları: bar geçtiği için ölçülmedi → veri birikiyor. Sonra son 5m'de Δ +279.3 BTC alım, eşik altı (hareket +%0.10). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: gün dibi 48500 (önceki 48522) altı, dip 48304.4 (−%0.40). 00:00–00:15 15dk kapanışı ~48409 ile altında → KABUL (ilk işaret). Long likidasyon 60dk 0.99 M$ (önceki saat 0.32 M$), OI 1s −%0.124. Footprint: 00:10 FP_STACK_5m short (delta_z −7.45, satış yığını 3). Trader tipi: inisiyatif → şimdi tükenme işaretleri. Mekanizma: gün dibindeki stoplar tetiklendi; şimdi ya yeni satıcı kabul ya süpürme dönüşü. Kanıt: veri birikiyor.\n• Orta duvar TUTUYOR: vadeli satış 48466.7 (37.9 BTC ≈1.84 M$, işlem 0, 1 refill), fiyatın +%0.12 üstünde. Trader tipi: responsif. Mekanizma: pasif satıcı tepki yükselişini bu seviyede karşılıyor. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "AKIS-20270102-0015-A1",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Akış haberi · agresyon patlaması",
+   "combo_groups": [
+    "A Agresyon patlaması"
+   ],
+   "trader_type": "inisiyatif",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "bar": 5,
+    "delta_btc": -2054.0,
+    "x_median": 42.4,
+    "move_pct": -0.84,
+    "oi_chg_15m_pct": -0.081,
+    "aggr_reach_run": 0
+   },
+   "mechanism": "Agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.",
+   "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798838148310,
+   "time_utc3": "2027-01-02T00:15:30+03:00",
+   "price": 48409.4,
+   "text_tr": "🧪 TEST LONG — TEST Tükenme dönüşü (T4)\nTrader tipi: tükenme (−%0.84 itiş sonrası son 5dk net Δ +279.3 BTC: satış yönlü agresyon itiş ortalamasının ≤%50'si; gün dibi 48304.4'te; likidasyon sönümü ayrıca doğrulanamadı)\nGiriş 48409.4 (piyasa) · Stop 48264.2 (%0.30; yapısal 48280.2 = %0.27 genişletildi) · Hedef 49062.5 (4s POC) · Net ≈ +4.16R (ücret 0.33R)\nTetik: itiş 49124.9→48304.4 (−%0.84); 00:05 5m Δ −2054 BTC; son 5m Δ +279.3 BTC (5.8× medyan, alım); long liq 60dk 0.99 M$; OI 15dk −%0.081\nDuvarlar: ≥10× takipli duvar yok (defter ≤3.9×; 48300 alış 7.99 M$ 3.9×); Oracle: 48466.7 vadeli satış 37.9 BTC tutuyor (1 refill), 48394.9 spot alış 25.9 BTC tutuyor\nMekanizma: Satış itişinin yakıtı bitti: son 5dk'da agresif akış alıma döndü, long likidasyonları gün dibinin altında boşaldı.\nKanıt: veri birikiyor (T4 n=0; TEST defteri n=6, +1.20R)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.\n\n📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:05 5m barı, gecikmeli): vadeli Δ −2054 BTC (~99.5 M$), 24s medyanın ≈42×'i (eşik 2×), fiyat 48772→48362 (−%0.84, eşik %0.15). Trader tipi: inisiyatif (alış duvarları yendi), OI 15dk −%0.081 → büyük ölçüde long çıkışı/likidasyon. Hedef oranları: bar geçtiği için ölçülmedi → veri birikiyor. Sonra son 5m'de Δ +279.3 BTC alım, eşik altı (hareket +%0.10). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: gün dibi 48500 (önceki 48522) altı, dip 48304.4 (−%0.40). 00:00–00:15 15dk kapanışı ~48409 ile altında → KABUL (ilk işaret). Long likidasyon 60dk 0.99 M$ (önceki saat 0.32 M$), OI 1s −%0.124. Footprint: 00:10 FP_STACK_5m short (delta_z −7.45, satış yığını 3). Trader tipi: inisiyatif → şimdi tükenme işaretleri. Mekanizma: gün dibindeki stoplar tetiklendi; şimdi ya yeni satıcı kabul ya süpürme dönüşü. Kanıt: veri birikiyor.\n• Orta duvar TUTUYOR: vadeli satış 48466.7 (37.9 BTC ≈1.84 M$, işlem 0, 1 refill), fiyatın +%0.12 üstünde. Trader tipi: responsif. Mekanizma: pasif satıcı tepki yükselişini bu seviyede karşılıyor. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "AKIS-20270102-0015-B1",
+   "type": "level_test",
+   "kind": "kabul",
+   "level": 48500,
+   "direction": "short",
+   "setup_name": "Akış haberi · değer kenarı testi",
+   "combo_groups": [
+    "B Değer kenarı testi"
+   ],
+   "trader_type": "inisiyatif",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "day_low_prev": 48500,
+    "low": 48304.4,
+    "beyond_pct": 0.4,
+    "close_15m_0000": 48409.4,
+    "long_liq_60m_usd": 989615,
+    "oi_chg_1h_pct": -0.124
+   },
+   "mechanism": "Gün dibindeki stoplar tetiklendi.",
+   "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798838148310,
+   "time_utc3": "2027-01-02T00:15:30+03:00",
+   "price": 48409.4,
+   "text_tr": "🧪 TEST LONG — TEST Tükenme dönüşü (T4)\nTrader tipi: tükenme (−%0.84 itiş sonrası son 5dk net Δ +279.3 BTC: satış yönlü agresyon itiş ortalamasının ≤%50'si; gün dibi 48304.4'te; likidasyon sönümü ayrıca doğrulanamadı)\nGiriş 48409.4 (piyasa) · Stop 48264.2 (%0.30; yapısal 48280.2 = %0.27 genişletildi) · Hedef 49062.5 (4s POC) · Net ≈ +4.16R (ücret 0.33R)\nTetik: itiş 49124.9→48304.4 (−%0.84); 00:05 5m Δ −2054 BTC; son 5m Δ +279.3 BTC (5.8× medyan, alım); long liq 60dk 0.99 M$; OI 15dk −%0.081\nDuvarlar: ≥10× takipli duvar yok (defter ≤3.9×; 48300 alış 7.99 M$ 3.9×); Oracle: 48466.7 vadeli satış 37.9 BTC tutuyor (1 refill), 48394.9 spot alış 25.9 BTC tutuyor\nMekanizma: Satış itişinin yakıtı bitti: son 5dk'da agresif akış alıma döndü, long likidasyonları gün dibinin altında boşaldı.\nKanıt: veri birikiyor (T4 n=0; TEST defteri n=6, +1.20R)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.\n\n📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:05 5m barı, gecikmeli): vadeli Δ −2054 BTC (~99.5 M$), 24s medyanın ≈42×'i (eşik 2×), fiyat 48772→48362 (−%0.84, eşik %0.15). Trader tipi: inisiyatif (alış duvarları yendi), OI 15dk −%0.081 → büyük ölçüde long çıkışı/likidasyon. Hedef oranları: bar geçtiği için ölçülmedi → veri birikiyor. Sonra son 5m'de Δ +279.3 BTC alım, eşik altı (hareket +%0.10). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: gün dibi 48500 (önceki 48522) altı, dip 48304.4 (−%0.40). 00:00–00:15 15dk kapanışı ~48409 ile altında → KABUL (ilk işaret). Long likidasyon 60dk 0.99 M$ (önceki saat 0.32 M$), OI 1s −%0.124. Footprint: 00:10 FP_STACK_5m short (delta_z −7.45, satış yığını 3). Trader tipi: inisiyatif → şimdi tükenme işaretleri. Mekanizma: gün dibindeki stoplar tetiklendi; şimdi ya yeni satıcı kabul ya süpürme dönüşü. Kanıt: veri birikiyor.\n• Orta duvar TUTUYOR: vadeli satış 48466.7 (37.9 BTC ≈1.84 M$, işlem 0, 1 refill), fiyatın +%0.12 üstünde. Trader tipi: responsif. Mekanizma: pasif satıcı tepki yükselişini bu seviyede karşılıyor. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "AKIS-20270102-0015-C1",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "combo_groups": [],
+   "trader_type": "responsif",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "tutuyor",
+   "side": "ask",
+   "btc": 37.9,
+   "usd": 1836887,
+   "x_median": null,
+   "dist_pct": 0.118,
+   "traded_pct": 0,
+   "remaining_pct": null,
+   "refills": 1,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 48466.7,
+    "peak_btc": 37.9,
+    "traded_btc": 0.0
+   },
+   "mechanism": "Pasif satıcı tepki yükselişini karşılıyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   }
   }
  ],
- "updated_utc3": "2027-01-02T00:08:25+03:00"
+ "updated_utc3": "2027-01-02T00:15:48+03:00"
 }
