@@ -3352,7 +3352,36 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🧪 TEST KAPANIŞ · SHORT · T3 \"TEST Agresyon takibi\" · inisiyatif\nStop oldu: giriş 49273.6, çıkış 49426.7 (16:05–16:09 yükselişi, en yüksek 49469.1). Sonuç −1R brüt, ücret sonrası -1.32R (%-0.411).\nNeden: satıcıların 49400 altındaki kabulü tutmadı. Fiyat 4s değerin içine döndü, şimdi 49466.6. Yakında ≥10× takipli duvar yok.\nTEST defteri toplamı: -1.32R (1 kapanış, 0 kazanç). T3 kaydı: 0/1 kazanç.\nKanıt: veri birikiyor (n=1). Test işlemleri sadece ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir. Ana defterde işlem yok."
+  },
+  {
+   "id": "LVL-49425-kabul-20270101-1616",
+   "time_ms": 1798809427203,
+   "time_utc3": "2027-01-01T16:16:00+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "tuzak",
+   "price": 49485.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49425,
+   "kind": "kabul",
+   "trigger_values": {
+    "probe_high": 49469.1,
+    "close_15m_1600_approx": 49485,
+    "high_after": 49526.1,
+    "fut_delta_5m_1605": 143.1,
+    "fut_delta_5m_1610": 76.8,
+    "oi_chg_15m_pct": -0.027,
+    "short_liq_60m_usd": 61274,
+    "low_1548": 49241.8
+   },
+   "mechanism": "Geç shortlar tuzağa düştü; stop ve kapanışları fiyatı değere taşıdı.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (16:16 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı testi ve sonucu · bugünkü VAH 49425\n  - 16:09 probu: fiyat 49469.1 oldu, kenarın %0.09 üstü. O sırada 5dk Δ +27.4 BTC, OI 15dk +%0.14.\n  - Sonuç: KABUL. 16:00–16:15 15dk barı VAH üstünde kapandı (~49485).\n  - Sonra en yüksek 49526.1; şimdi 49485.6. 4s POC 49512.5 civarında satıcı var.\n  - 5dk Δ +143.1 ve +76.8 BTC (alış), ama OI 15dk −%0.027: yükselişi yeni long değil, short kapanışları taşıyor.\n• Tüccar tipi: TUZAK (short tarafı)\n  - 15:48 satış itişi 4s VAL 49400 altına indi, OI +%0.65 ile.\n  - Fiyat dipten (49241.8) +%0.50 döndü ve 4s değerin içinde kapandı.\n  - 60 dk short likidasyonu $61.3K, önceki ~$0.7K (hafif teyit).\n  - Mekanizma: geç açılan shortlar tuzağa düştü. Stopları ve kapanışları fiyatı değere geri taşıdı.\n• Kanıt: veri birikiyor.\n🧪 TEST T1 LONG açılmadı: 15dk kapanışı VAH üstünde ✓, son 5dk Δ +76.8 ✓, ama OI 15dk −%0.027, eşik ≥ −%0.02 ✗.\nAna defter: Likidite süpürme LONG açılmadı. Hedef VAH 49600 yalnız ~0.5R veriyor, gereken 1.5R."
   }
  ],
- "updated_utc3": "2027-01-01T16:09:53+03:00"
+ "updated_utc3": "2027-01-01T16:17:07+03:00"
 }
