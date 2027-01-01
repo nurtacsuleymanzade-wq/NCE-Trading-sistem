@@ -1858,7 +1858,35 @@
    "mechanism": "VAL altında yeni satıcı bulunamadı; açık artırma fiyatı reddedip değere geri itti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi — SONUÇ: RED · 4s VAL 49200. 02:29 sondası dip 49188.1 (%0.024 altı), 02:30 15dk mumu 49293.8'de değer içinde kapandı (≥49200 → red). Sondadan bu yana fiyat 49214.7 → 49297 (+%0.17), 4s POC 49287.5'e döndü. Delta: 02:30/02:35/02:40 5dk fut +27.3/+14.2/+71.5 BTC; OI 15dk +%0.02. Trader tipi: belirsiz (delta <2× medyan, hareket <%0.15). Mekanizma: VAL altında yeni satıcı bulunamadı, açık artırma fiyatı reddedip değere geri itti. Kanıt: veri birikiyor (n=1).\nİşlem yok: sweep (49125 altı) ya da emilim tetiği oluşmadı; izlenen büyük/orta duvar yok (defter maks 2.5×)."
+  },
+  {
+   "id": "AGGR-L-0245-1798761708995",
+   "time_ms": 1798761708995,
+   "time_utc3": "2027-01-01T03:02:00+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49362.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "bar_0245_fut_delta_btc": 546.3,
+    "x_median": 6.1,
+    "median_btc": 89.1,
+    "move_pct": 0.19,
+    "taker_ratio": 3.37,
+    "oi_chg_15m_pct": -0.171,
+    "high_after": 49455.5,
+    "vah_4h": 49475,
+    "val_24h": 49700
+   },
+   "mechanism": "Agresif market emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (tutulmuştu, 10 dk sınırı nedeniyle şimdi) · LONG · 02:45 5dk barı: vadeli net taker delta +546.3 BTC (~$27.0M), 24s medyanın 6.1 katı (medyan 89.1 BTC), fiyat 49293.8 → 49386 (+%0.19), taker oranı 3.37. Trader tipi: inisiyatif (delta ≥2× medyan, aynı yönde +%0.19, Oracle ask 49288.9 kırıldı (15.7 BTC yendi), 49297/49330/49384 ask'ları blöf). Ama OI 15dk −%0.17 düştü, yani alım büyük ölçüde short kapatma. Sonrası: tepe 49455.5 (4s VAH 49475'e ulaşmadı), şimdi 49362.5 (ref'e göre −%0.05). Önde 4s VAH 49475 var, sonra 24s VAL 49700. Hedef oranları: veri birikiyor (aggr_reach_live kayan pencerede patlama görmediği için bu patlamanın oranını vermedi). TB-35 notu: fiyat aynı mesafeye ters yönde de benzer sıklıkta ulaştı (sıradaki HVN'ye %36.8, ters yönde %38.9), tüm gruplar %0.10 ücret sonrası net negatif. Güç yön değil genişleme ölçüyor, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif market emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.\nİşlem yok: VAH üstünde kabul (iki 15dk kapanış + OI artışı) yok, OI düşüyor. Duvar yok (maks 2.4×), squeeze normal/normal."
   }
  ],
- "updated_utc3": "2027-01-01T02:48:17+03:00"
+ "updated_utc3": "2027-01-01T03:01:50+03:00"
 }
