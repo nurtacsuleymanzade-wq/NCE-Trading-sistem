@@ -2595,7 +2595,77 @@
    "mechanism": "Agresif market emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL)\n• Agresyon patlaması · LONG · inisiyatif: 10:50 5dk vadeli mumu net taker Δ +203.7 BTC (~$10.06M), 24s medyan |Δ| 64.1 BTC → 3.2× (eşik ≥2×); fiyat 49359.1→49436.8 (+%0.157, eşik ≥%0.15). Karşı ask duvarları yendi/çekildi (spot ask 49457.9 kırıldı, vadeli ask 49458/49442/49474 blöf). Sonrası: 10:55 mumu Δ −58.6 BTC, fiyat 49406.9; 5dk/15dk CVD ayı uyumsuzluğu (fiyat HH, CVD LH). Önde: gün yükseği 49476.7 (+%0.14), +%0.25 = 49528.9. aggr_reach_live.py şu anki pencerede aktif patlama görmedi (güç 0.31×), bu yüzden bu patlamanın kovası için ölçülmüş hedef oranı yok → veri birikiyor. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık o sıklıkta ulaştı (tüm patlamalar→sonraki HVN %36.8, ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil, aralık genişlemesini ölçer — kanıt en iyi ihtimalle zayıf.\nMekanizma: agresif market emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketti.\nBağlam: fiyat bugünkü VAH 49325 üstünde (kabul ediliyor), 49310 bid duvarı (~$25.7M, 12.1× medyan) izleniyor; Kabul+kırılım LONG için 11:00 15dk kapanışı 49325 üstü + OI artışı bekleniyor (OI 15dk +%0.069)."
+  },
+  {
+   "time_ms": 1798791060000,
+   "time_utc3": "2027-01-01T11:11:00+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "🧱 Duvar sonucu + 📡 Akış haberi (bilgi, işlem DEĞİL)\n• TUTUYOR (2. test) · alış duvarı 49310 · responsif: ~453 BTC ($22.4M, 11.6× medyan), başlangıç ~463 BTC → kalan ~%98, dolum 0. 11:05 5dk vadeli mumunda net taker Δ −799.5 BTC (~$39.5M, 24s medyan 64 BTC → ~12.5×) ama 5dk fiyat sadece 49389.9→49382 (−%0.02); 11:07'de dip tam 49310 (dokundu, geçilmedi, >2 dk). Fiyat şimdi 49371.3 (duvara +%0.12 uzaklık, dipten +%0.12 tepki). traded_pct ölçülemedi (Oracle vadeli işlem akışı 00:48'den beri kapalı). Kanıt: TB-28 tutuyor %57 vs kontrol %59 (n=14, anlamlı değil).\n  Mekanizma: agresif satıcılar bugünkü VAH (49325) üstündeki büyük pasif alıcıya çarptı, fiyatı itemediler.\n• Orta duvar gitti · alış 49320 (~265 BTC, $13.1M, 6.3× medyan): 11:05 satış dalgasında defterden çıktı; seviyede işlem ölçülemedi, −799.5 BTC satış içinden geçtiği için gone_how = yendi (tahmini, etiket yok). Kanıt: veri birikiyor.\n  Mekanizma: satış baskısı ön sıradaki pasif alımı tüketti, asıl savunma 49310'da kaldı.\nBağlam: footprint 11:10 PLAIN_MOM/FP_STACK 5dk short (delta_z −5.51), OI 15dk −%0.125 → yeni short açılmıyor, uzun pozisyon kapanışı ağırlıklı. Grup tetiği yok, açık işlem yok. İzleme: 49310 kırılırsa (≥%0.05 altı) → POC 49212.5; tutmaya devam ederse VAH üstü kabul sürüyor.",
+   "id": "WALL-B49310-tutuyor2-1111",
+   "type": "wall_new",
+   "setup_name": "Duvar sonucu",
+   "trader_type": "responsif",
+   "price": 49371.3,
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 453,
+   "usd": 22370000,
+   "x_median": 11.6,
+   "dist_pct": -0.12,
+   "traded_pct": null,
+   "remaining_pct": 98,
+   "refills": 0,
+   "tier": "buyuk",
+   "trigger_values": {
+    "fut_delta_5m_btc": -799.5,
+    "x_median_delta": 12.5,
+    "move_5m_pct": -0.016,
+    "low_1m": 49310,
+    "start_btc": 463
+   },
+   "mechanism": "Agresif satıcılar VAH üstündeki büyük pasif alıcıya çarptı, fiyatı itemediler.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798791060000,
+   "time_utc3": "2027-01-01T11:11:00+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "🧱 Duvar sonucu + 📡 Akış haberi (bilgi, işlem DEĞİL)\n• TUTUYOR (2. test) · alış duvarı 49310 · responsif: ~453 BTC ($22.4M, 11.6× medyan), başlangıç ~463 BTC → kalan ~%98, dolum 0. 11:05 5dk vadeli mumunda net taker Δ −799.5 BTC (~$39.5M, 24s medyan 64 BTC → ~12.5×) ama 5dk fiyat sadece 49389.9→49382 (−%0.02); 11:07'de dip tam 49310 (dokundu, geçilmedi, >2 dk). Fiyat şimdi 49371.3 (duvara +%0.12 uzaklık, dipten +%0.12 tepki). traded_pct ölçülemedi (Oracle vadeli işlem akışı 00:48'den beri kapalı). Kanıt: TB-28 tutuyor %57 vs kontrol %59 (n=14, anlamlı değil).\n  Mekanizma: agresif satıcılar bugünkü VAH (49325) üstündeki büyük pasif alıcıya çarptı, fiyatı itemediler.\n• Orta duvar gitti · alış 49320 (~265 BTC, $13.1M, 6.3× medyan): 11:05 satış dalgasında defterden çıktı; seviyede işlem ölçülemedi, −799.5 BTC satış içinden geçtiği için gone_how = yendi (tahmini, etiket yok). Kanıt: veri birikiyor.\n  Mekanizma: satış baskısı ön sıradaki pasif alımı tüketti, asıl savunma 49310'da kaldı.\nBağlam: footprint 11:10 PLAIN_MOM/FP_STACK 5dk short (delta_z −5.51), OI 15dk −%0.125 → yeni short açılmıyor, uzun pozisyon kapanışı ağırlıklı. Grup tetiği yok, açık işlem yok. İzleme: 49310 kırılırsa (≥%0.05 altı) → POC 49212.5; tutmaya devam ederse VAH üstü kabul sürüyor.",
+   "id": "ORTA-B49320-gone-1111",
+   "type": "wall_gone",
+   "setup_name": "Orta duvar",
+   "trader_type": "belirsiz",
+   "price": 49371.3,
+   "label": "yeni",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 265,
+   "usd": 13080000,
+   "x_median": 6.3,
+   "dist_pct": -0.1,
+   "traded_pct": null,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "fut_delta_5m_btc": -799.5
+   },
+   "mechanism": "Satış baskısı ön sıradaki pasif alımı tüketti.",
+   "evidence": "veri birikiyor"
   }
  ],
- "updated_utc3": "2027-01-01T10:58:51+03:00"
+ "updated_utc3": "2027-01-01T11:11:51+03:00"
 }
