@@ -2381,7 +2381,33 @@
    "mechanism": "VAL altındaki yeni satıcılar alıcı bulamadı; açık artırma fiyatı reddetti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 08:15\n• Değer kenarı testi · VAL 49125 (günlük + 4s): 08:04–08:05'te fiyat 49098.7'ye indi (seviyenin %0.053 altı; eşik ≥%0.02), 08:06'da değer içine döndü → \"red\". Test sırasında vadeli 5dk delta −455.3 BTC (~5.8× medyan), OI 15dk +%0.50. Sonrası: 08:12'de POC 49212.5'e kadar çıktı (tepe 49213.7), şimdi 49176.4 (dipten +%0.18). Trader tipi: belirsiz (delta ≥2× medyan ama fiyat %0.053 geçti, responsif eşiği ≤%0.05). Mekanizma: yeni satıcılar (OI artışı) VAL altında alıcı bulamadı, açık artırma fiyatı reddetti. Kanıt: veri birikiyor.\n• Not: 49130'daki ~852 BTC'lik bid duvarı defterden kalktı; vadeli akış verisi kesik olduğundan yendi mi çekildi mi ölçülemedi, bu yüzden etiket yok."
+  },
+  {
+   "id": "LT-VAL-49125-red2-1798782566816",
+   "time_ms": 1798782566816,
+   "time_utc3": "2027-01-01T08:49:00+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49135.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49125,
+   "kind": "red",
+   "trigger_values": {
+    "val": 49125,
+    "probe_low": 49106.1,
+    "through_pct": 0.039,
+    "fut_delta_5m_0840_btc": 3.9,
+    "oi_15m_pct": 0.014
+   },
+   "mechanism": "VAL altında satıcı katılımı yok; açık artırma fiyatı değer içine geri itiyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 08:49\n• Değer kenarı testi · VAL 49125 (günlük + 4s), yine: 08:44'te fiyat 49106.1'e indi (seviyenin %0.039 altı; eşik ≥%0.02), şimdi 49135.3 ile değer içine döndü → \"red\" (15 dk içinde). Test sırasında vadeli 5dk delta sadece +3.9 BTC (satıcı baskısı yok), OI 15dk +%0.01. Bugün VAL altına 3. başarısız deneme (dipler 49098.7 → 49117.6 → 49106.1). Trader tipi: belirsiz (eşik yok). Mekanizma: VAL altında satıcı katılımı yok, fiyat değer içine itiliyor; POC 49212.5 mıknatıs. Kanıt: veri birikiyor."
   }
  ],
- "updated_utc3": "2027-01-01T08:15:34+03:00"
+ "updated_utc3": "2027-01-01T08:49:28+03:00"
 }
