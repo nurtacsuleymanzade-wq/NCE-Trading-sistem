@@ -5861,7 +5861,83 @@
     "control": 0.39,
     "level": "zayif"
    }
+  },
+  {
+   "id": "AKIS-20270101-2351-C1",
+   "time_ms": 1798836685189,
+   "time_utc3": "2027-01-01T23:51:10+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 48932.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 32.5,
+   "usd": 1589611,
+   "x_median": null,
+   "dist_pct": -0.043,
+   "traded_pct": 17,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 48911.1,
+    "peak_btc": 32.5,
+    "traded_btc": 5.47
+   },
+   "mechanism": "Alıcılar satış savunmasını yedi/çekti.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta satış duvarları KIRILDI (Oracle wall_forward, vadeli, 23:49, refill 0): satış 48911.1 (32.5 BTC ≈1.59 M$, işlem 5.5 BTC = %17) ve satış 48900.0 (30.7 BTC ≈1.50 M$, işlem 9.5 BTC = %31). × medyan: Oracle vermiyor. Fiyat şimdi 48932.3, iki seviyenin +%0.04–0.07 üstünde; 4s VAL 48875 üzerinde, bugünkü VAL 48975 altında. Trader tipi: belirsiz (son 5dk vadeli Δ −41.7 BTC hâlâ satış yönlü; OI 15dk +%0.005). Mekanizma: alıcılar satış savunmasını yedi/çekti, fiyat VAL 48975'e doğru geri test ediyor. Kanıt (TB-28): kırıldı %50 vs kontrol %39, n=12, anlamlı değil.\nAçık TEST SHORT (T1, 48907.7) stop 49054.4, hedef 48500 — değişiklik yok.\nBu bir bilgi akışıdır, işlem sinyali değildir."
+  },
+  {
+   "id": "AKIS-20270101-2351-C2",
+   "time_ms": 1798836685189,
+   "time_utc3": "2027-01-01T23:51:10+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 48932.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 30.7,
+   "usd": 1501230,
+   "x_median": null,
+   "dist_pct": -0.066,
+   "traded_pct": 31,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 48900.0,
+    "peak_btc": 30.7,
+    "traded_btc": 9.53
+   },
+   "mechanism": "Alıcılar satış savunmasını yedi/çekti.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta satış duvarları KIRILDI (Oracle wall_forward, vadeli, 23:49, refill 0): satış 48911.1 (32.5 BTC ≈1.59 M$, işlem 5.5 BTC = %17) ve satış 48900.0 (30.7 BTC ≈1.50 M$, işlem 9.5 BTC = %31). × medyan: Oracle vermiyor. Fiyat şimdi 48932.3, iki seviyenin +%0.04–0.07 üstünde; 4s VAL 48875 üzerinde, bugünkü VAL 48975 altında. Trader tipi: belirsiz (son 5dk vadeli Δ −41.7 BTC hâlâ satış yönlü; OI 15dk +%0.005). Mekanizma: alıcılar satış savunmasını yedi/çekti, fiyat VAL 48975'e doğru geri test ediyor. Kanıt (TB-28): kırıldı %50 vs kontrol %39, n=12, anlamlı değil.\nAçık TEST SHORT (T1, 48907.7) stop 49054.4, hedef 48500 — değişiklik yok.\nBu bir bilgi akışıdır, işlem sinyali değildir."
   }
  ],
- "updated_utc3": "2027-01-01T23:38:20+03:00"
+ "updated_utc3": "2027-01-01T23:51:25+03:00"
 }
