@@ -3644,7 +3644,79 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• A · Agresyon patlaması LONG · inisiyatif: 18:00–18:05 vadeli 5dk barı Δ +279.8 BTC (~$13.7M), 24s medyanın 4.67 katı (S3 bölgesi), fiyat +%0.21 (48930.7→49034). Eşik: ≥2× medyan ve ≥%0.15 aynı yön. Karşı satış duvarları 49011 (58 BTC) ve 49086 (53 BTC) yendi. Önde: bugünkü VAL 49100, POC/HVN 49212.5 (önü ince profil, 1.72× yoğunluk).\n  aggr_reach_live (18:08, kayan 5dk penceresi 1.23× — şu an patlama sürmüyor, oranlar yalnızca bilgi): POC 49212.5 %4.1 vs kontrol %5.4 (n=73, kanıt yok, mesafe uyarısı); +%0.25 49122 %49.2 vs %44.8 (n=254, zayıf); +%0.5 49245 %30.7 vs %25.4 (n=254, zayıf); gün yükseği 49639 %33.9 vs %27.7 (n=192, zayıf, 4s).\n  TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla ulaştı (sıradaki HVN'e %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesini ölçer, kanıt en iyi ihtimalle zayıf.\n  Mekanizma: agresif piyasa emirleri defteri pasif emirlerin doldurduğundan hızlı tüketiyor.\nBağlam: 48522 gün dibinden +%1.0 tepki, fiyat 4s VAL 48925 üstüne geri döndü, bugünkü VAL 49100 altında."
+  },
+  {
+   "id": "TEST-20270101-1832-T1-S",
+   "time_ms": 1798817574394,
+   "time_utc3": "2027-01-01T18:32:00+03:00",
+   "type": "trade_open",
+   "book": "test",
+   "direction": "short",
+   "setup_name": "TEST Tek kapanış kabulü",
+   "combo_groups": [
+    "TEST Tek kapanış kabulü"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 48973.5,
+   "entry": 48973.5,
+   "stop": 49161.1,
+   "target": 48522,
+   "trigger_values": {
+    "close_15m_1815": 48901.1,
+    "val_4h": 48925,
+    "val_today": 49100,
+    "oi_chg_15m_pct": 0.141,
+    "oi_chg_1h_pct": 0.357,
+    "fut_delta_5m_1825_btc": -218.5,
+    "median_abs_delta_btc": 59.9,
+    "move_5m_1825_pct": -0.311,
+    "taker_5m": 0.532,
+    "stop_pct": 0.383,
+    "gross_R": 2.41,
+    "fee_R": 0.26,
+    "net_R": 2.15
+   },
+   "mechanism": "Müzayede 4s değer kenarının (VAL 48925) altındaki fiyatı kabul etmeye başlıyor.",
+   "evidence": {
+    "n": 0,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST SHORT — TEST Tek kapanış kabulü (T1) · inisiyatif\nGiriş 48973.5 (piyasa), stop 49161.1 (18:21 tepe 49136.5 + %0.05; %0.38), hedef 48522 (gün dibi; altta başka VP seviyesi yok, 48612.5 LVN).\nR: brüt 2.41R, ücret 0.26R, net 2.15R.\nTetik değerleri: 18:15–18:30 15dk kapanışı 48901.1 < 4s VAL 48925 (bugünkü VAL 49100'ün de altında); OI 15dk +%0.141 (≥−%0.02), 1s +%0.36; son kapanan 5dk barı (18:25) Δ −218.5 BTC (medyanın 3.6 katı), −%0.31; taker 0.53. Trader tipi inisiyatif: Δ ≥2× medyan, hareket ≥%0.15 aynı yön, 48899–48944 alış duvarları çekildi.\nNot: fiyat şu an 48973.5 ile 4s VAL'in tekrar üstünde; kabul zayıf olabilir. TEST T3 LONG (49009.9) ayrı kurulum olarak açık kalıyor.\nDuvarlar: ≥10× takipli / orta duvar yok (defter ≤1.7×); Oracle: 48899–48944 vadeli alış 34–51 BTC blöf (çekildi), 49007 spot alış 9.9 BTC kırıldı, 49026 spot satış 9 BTC tutuyor, 49061/49089 vadeli satış 31–36 BTC blöf.\nMekanizma: Müzayede 4s değer kenarının altındaki fiyatı kabul etmeye başlıyor.\nKanıt: veri birikiyor (TEST T1 n=0; TEST defteri kapanan n=2, toplam +0.01R).\nSadece ölçüm için; ana kurallardan gevşek, öneri değil."
+  },
+  {
+   "id": "AKIS-20270101-1832",
+   "time_ms": 1798817574395,
+   "time_utc3": "2027-01-01T18:32:00+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 48973.5,
+   "entry": null,
+   "stop": null,
+   "target": 48842.1,
+   "trigger_values": {
+    "delta_5m_btc": -218.5,
+    "strength_x": 3.65,
+    "move_pct": -0.311,
+    "oi_chg_15m_pct": 0.141,
+    "t_025_48842_hit": 0.492,
+    "t_05_48720_hit": 0.307,
+    "t_vp_48612_hit": 0.31,
+    "t_daylow_48522_hit": 0.339,
+    "probe_val4h_48925_low": 48901,
+    "probe_close_15m": 48901.1
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif emirlerin doldurduğundan hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.492,
+    "n": 254,
+    "control": 0.448,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• A · Agresyon patlaması SHORT · inisiyatif: 18:25–18:30 vadeli 5dk barı Δ −218.5 BTC (~$10.7M), 24s medyan 59.9'un 3.65 katı, fiyat −%0.31 (49053.7→48901.1). Eşik: ≥2× medyan ve ≥%0.15 aynı yön. 48899–48944 alış duvarları (34–51 BTC) yenmeden çekildi. Önde ince profil (LVN 48612.5), gün dibi 48522.\n  aggr_reach_live (18:32; kayan pencerede patlama artık sürmüyor, oranlar yalnızca bilgi): +%0.25 48842 %49.2 vs kontrol %44.8 (n=254, zayıf); +%0.5 48720 %30.7 vs %25.4 (n=254, zayıf); sıradaki VP 48612.5 %31.0 vs %29.2 (n=229, zayıf, mesafe uyarısı: %0.72 vs medyan %0.30); gün dibi 48522 %33.9 vs %27.7 (n=192, zayıf, 4s).\n  TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla ulaştı (sıradaki HVN'e %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesini ölçer, kanıt en iyi ihtimalle zayıf.\n  Mekanizma: agresif piyasa emirleri defteri pasif emirlerin doldurduğundan hızlı tüketiyor.\n• B · Değer kenarı testi · 4s VAL 48925: dip 48901 (−%0.05), 15dk kapanışı 48901.1 seviyenin altında → kabul; ancak fiyat şimdi 48973.5 ile tekrar içeride. Δ −218.5 BTC, OI 15dk +%0.14. Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor.\nSqueeze normal (long 27.4 / short ~52), balina sinyali yok. Ana defterde işlem yok."
   }
  ],
- "updated_utc3": "2027-01-01T18:09:59+03:00"
+ "updated_utc3": "2027-01-01T18:32:56+03:00"
 }
