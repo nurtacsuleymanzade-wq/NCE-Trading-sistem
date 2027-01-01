@@ -2434,7 +2434,71 @@
    "mechanism": "Değer kenarında agresif alım yeni katılımcı bulamadı; OI artışı olmadan sonda reddedildi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · VAH 49300 · red: 09:25 5dk mumunda fiyat VAH'ın %0.064 üstüne çıktı (tepe 49331.5, eşik ≥%0.02), şimdi 49286.7 ile değerin içine döndü. Sonda vadeli 5dk delta +168.3 BTC (09:20, taker alış/satış oranı 2.58), OI 15dk %0.00. Oracle, 49300 (64.8 BTC) ve 49317.9 (43.7 BTC) seviyelerindeki ask'ları \"kırıldı\" diye etiketledi, ama fiyat yukarıda tutunamadı. İşlemci tipi: belirsiz (kural eşikleri karşılanmadı).\nMekanizma: Değer kenarında agresif alıcılar yeni katılımcı bulamadı; OI artmadan yapılan sonda kabul görmedi, fiyat değere geri döndü.\nKanıt: veri birikiyor (n=0 ölçülmüş sonuç). 15dk kapanışı 49300 üstünde olursa sonuç \"kabul\" olarak düzeltilir. Hedefte POC 49212.5 var."
+  },
+  {
+   "id": "LT-VAH-49300-kabul-1798785688902",
+   "ref_id": "LT-VAH-49300-red",
+   "time_ms": 1798785688902,
+   "time_utc3": "2027-01-01T09:41:00+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49387.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49300,
+   "kind": "kabul",
+   "trigger_values": {
+    "vah": 49300,
+    "close_15m_0915": 49323,
+    "high_after": 49436.4,
+    "move_after_pct": 0.21
+   },
+   "mechanism": "Değer kenarında yeni alıcı bulundu; açık artırma yukarıda kabul gördü (09:29 red düzeltmesi).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Düzeltme · Değer kenarı testi VAH 49300 → KABUL: 09:29'da \"red\" diye bildirmiştim. Ancak 09:15 15dk mumu 49323 ile VAH üstünde kapandı, fiyat 49436.4'e kadar çıktı ve şu an 49387.6 (VAH'ın %0.18 üstünde). Sonda anındaki referanstan (49286.7) hareket +%0.21. Mekanizma: değer kenarında yeni alıcı bulundu, açık artırma yukarıda kabul gördü. Kanıt: veri birikiyor.\n• Agresyon patlaması · LONG · inisiyatif: 09:30 5dk mumunda vadeli net Δ +213.2 BTC (~$10.5M). Bu, 24s medyanın (69.1 BTC) 3.1 katı, fiyat aynı mumda +%0.18 (49323→49412). 15dk (09:15–09:30) +%0.30, Δ +313.9 BTC. Ask 49350 kırıldı. Ancak OI 15dk −%0.064: yükselişi yeni long'lardan çok short kapatma taşıyor. aggr_reach_live 09:38'de 0.95× ölçtü, patlama söndü. Hedefler (TB-35 OOS, 60dk): HVN 49412.5 ulaşıldı. Gün tepesi 49476.7 %33.9 (kontrol %27.7, n=192, zayıf). +%0.25 49525.7 %49.2 (kontrol %44.8, ters yön %53.5, n=254, zayıf). +%0.5 49649.2 %30.7 (kontrol %25.4, n=254, zayıf). Önde 49500'de ask var ($5.3M, 2.5×). Mekanizma: agresif piyasa emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.\nTB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla ulaştı (sonraki HVN %36.8 vs ters %38.9). Ücret sonrası bütün gruplar negatif, yani güç yön değil aralık genişlemesi ölçüyor. Kanıt en iyi ihtimalle \"zayıf\"."
+  },
+  {
+   "id": "AGGR-L-0930-1798785688902",
+   "time_ms": 1798785688903,
+   "time_utc3": "2027-01-01T09:41:00+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49387.6,
+   "entry": null,
+   "stop": null,
+   "target": 49476.7,
+   "trigger_values": {
+    "delta_5m_btc": 213.2,
+    "median_abs_delta_btc": 69.1,
+    "strength_x": 3.1,
+    "move_5m_pct": 0.18,
+    "move_15m_pct": 0.3,
+    "oi_chg_15m_pct": -0.064,
+    "t_day_high_49476_7_hit_pct": 33.9,
+    "t_day_high_control_pct": 27.7,
+    "t_day_high_n": 192,
+    "t_025_49525_7_hit_pct": 49.2,
+    "t_025_control_pct": 44.8,
+    "t_025_n": 254,
+    "t_05_49649_2_hit_pct": 30.7,
+    "t_05_control_pct": 25.4
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.339,
+    "n": 192,
+    "control": 0.277,
+    "level": "zayif"
+   },
+   "text_tr": ""
   }
  ],
- "updated_utc3": "2027-01-01T09:29:19+03:00"
+ "updated_utc3": "2027-01-01T09:41:30+03:00"
 }
