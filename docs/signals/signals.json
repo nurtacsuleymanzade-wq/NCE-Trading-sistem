@@ -2107,7 +2107,35 @@
    "mechanism": "VAH üstünde yeni alıcı bulunamadı; açık artırma fiyatı reddetti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (05:18 UTC+3). Bilgi amaçlı, işlem sinyali değil.\n• Değer kenarı testi sonucu: RED. 05:05'te bildirilen yoklamada fiyat bugünkü VAH 49275'in üstüne çıktı ve 05:07'de 49327.3'e kadar yükseldi (%0.11). 05:09'da, 15 dakika dolmadan değerin içine döndü ve VAH üstünde 15 dk kapanış gelmedi. Şu an 49238: tepeden %0.18 aşağıda, 05:05'teki 49262.6'dan %0.05 aşağıda. OI 1 saatte %0.36 düştü, yani yükseliş yeni long açılışından değil short kapanışından geldi. Trader tipi: belirsiz (tükenme için eşikler tam karşılanmadı). Mekanizma: VAH üstünde yeni alıcı bulunamadı ve açık artırma fiyatı reddedip değerin içine geri itti. Kanıt: veri birikiyor.\nAçık işlem yok. ≥10× duvar yok (defterdeki en büyük seviye medyanın 2.5 katı)."
+  },
+  {
+   "id": "LT-VAH-49275-0537",
+   "time_ms": 1798771030000,
+   "time_utc3": "2027-01-01T05:37:10+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49281.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49275,
+   "kind": "probe",
+   "trigger_values": {
+    "level": 49275,
+    "probe_high": 49290.1,
+    "through_pct": 0.031,
+    "delta_5m_btc": 99.8,
+    "strength_mult": 1.28,
+    "move_5m_pct": 0.15,
+    "oi_chg_15m_pct": -0.075
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (05:37 UTC+3). Bilgi amaçlı, işlem sinyali değil.\n• Değer kenarı testi (yoklama): fiyat bugünkü VAH 49275'in üstüne yine çıktı, 1 dk tepesi 49290.1 (%0.03). Bu, 30 dk içindeki ikinci deneme (05:07'deki ilk deneme red ile bitmişti). Yoklama sırasında son 5 dk delta +99.8 BTC (24 saatlik medyanın 1.28 katı, patlama eşiğinin altında), fiyat +%0.15. OI 15 dk'da %0.08 düştü: yeni long girişi yok, yükselişi yine short kapanışı taşıyor. Trader tipi: belirsiz. Önde LVN 49337.5 boşluğu var. Sonucu (kabul/red) sonraki turda bildireceğim. Kabul için VAH üstünde 15 dk kapanış gerekiyor. Mekanizma: fiyat değer kenarında ya yeni katılımcı bulur (kabul) ya da reddedilir (red). Kanıt: veri birikiyor.\nAçık işlem yok. ≥10× duvar yok (defterdeki en büyük seviye medyanın 1.7 katı)."
   }
  ],
- "updated_utc3": "2027-01-01T05:18:58+03:00"
+ "updated_utc3": "2027-01-01T05:37:23+03:00"
 }
