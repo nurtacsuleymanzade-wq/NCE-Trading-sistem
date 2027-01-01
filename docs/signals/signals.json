@@ -4095,7 +4095,120 @@
     "ask_49189_5": 45.4
    },
    "mechanism": "Görüntü emri, taahhüt değil; alış desteği görüntüsü boş."
+  },
+  {
+   "time_ms": 1798821226085,
+   "time_utc3": "2027-01-01T19:33:00+03:00",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49091.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (19:33, bilgi — işlem değil)\n• C · 49100.0 vadeli ALIŞ duvarı KIRILDI (bugünkü VAL savunması): tepe 27.2 BTC (~$1.34M), işlem 26.06 BTC (%96), kalan ~%0, refill 0; fiyat 49091.9 (%0.02 altında). Trader tipi: belirsiz (19:25 5m Δ +59 BTC ~1×, son 5m ≈ −48 BTC). Mekanizma: VAL'deki pasif alıcı agresif satışla tüketildi, fiyat tekrar değer altına sarkıyor. Kanıt: TB-28 kırıldı %50 vs kontrol %39 (n=12, anlamlı değil).\n• C · 49068.6 vadeli ALIŞ TUTUYOR: tepe 27.9 BTC (~$1.37M), 7 refill, işlem 0; fiyatın %0.05 altında. Spot 49096.4 alış da tutuyor (24.1 BTC, 2 refill, 0.55 BTC işlem). Trader tipi: belirsiz. Mekanizma: VAL hemen altında pasif alıcı yeniden emir koyarak seviyeyi savunuyor. Kanıt: TB-28 tutuyor %57 vs kontrol %59 (n=14, anlamlı değil).\n• C · blöf ×6 (çekildi, hiç işlem yok): alış 49060.8 (43.1 BTC), 49047.9 (35.4), 49008.2 (36.2); satış 49123.2 (41.3), 49168.2 (39.6), 49196.8 (48.0). Mekanizma: iki tarafta da büyük emirler dokunulmadan çekiliyor — niyet değil, iz. Kanıt: TB-28 blöf %53 vs %34 (n=17, anlamlı değil).\n• Sonuç: 18:32 agresyon patlaması (48973.5) 1 saat sonra +%0.24.\nBağlam: fiyat bugünkü VAL 49100'ün hemen altında, POC 49212.5 19:18'de reddedildi; OI 1s +%0.32; açık 🧪 TEST T3 LONG (49084.7, stop 48937.4, hedef 49330.1) sürüyor. Ana defterde işlem yok.",
+   "tier": "orta",
+   "x_median": null,
+   "id": "AKIS-20270101-1933-C1",
+   "type": "wall_gone",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 27.2,
+   "usd": 1335520,
+   "dist_pct": -0.02,
+   "traded_pct": 96,
+   "remaining_pct": 0,
+   "refills": 0,
+   "trigger_values": {
+    "wall_px": 49100,
+    "peak_btc": 27.2,
+    "traded_btc": 26.06
+   },
+   "mechanism": "VAL'deki pasif alıcı agresif satışla tüketildi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798821226085,
+   "time_utc3": "2027-01-01T19:33:00+03:00",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49091.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (19:33, bilgi — işlem değil)\n• C · 49100.0 vadeli ALIŞ duvarı KIRILDI (bugünkü VAL savunması): tepe 27.2 BTC (~$1.34M), işlem 26.06 BTC (%96), kalan ~%0, refill 0; fiyat 49091.9 (%0.02 altında). Trader tipi: belirsiz (19:25 5m Δ +59 BTC ~1×, son 5m ≈ −48 BTC). Mekanizma: VAL'deki pasif alıcı agresif satışla tüketildi, fiyat tekrar değer altına sarkıyor. Kanıt: TB-28 kırıldı %50 vs kontrol %39 (n=12, anlamlı değil).\n• C · 49068.6 vadeli ALIŞ TUTUYOR: tepe 27.9 BTC (~$1.37M), 7 refill, işlem 0; fiyatın %0.05 altında. Spot 49096.4 alış da tutuyor (24.1 BTC, 2 refill, 0.55 BTC işlem). Trader tipi: belirsiz. Mekanizma: VAL hemen altında pasif alıcı yeniden emir koyarak seviyeyi savunuyor. Kanıt: TB-28 tutuyor %57 vs kontrol %59 (n=14, anlamlı değil).\n• C · blöf ×6 (çekildi, hiç işlem yok): alış 49060.8 (43.1 BTC), 49047.9 (35.4), 49008.2 (36.2); satış 49123.2 (41.3), 49168.2 (39.6), 49196.8 (48.0). Mekanizma: iki tarafta da büyük emirler dokunulmadan çekiliyor — niyet değil, iz. Kanıt: TB-28 blöf %53 vs %34 (n=17, anlamlı değil).\n• Sonuç: 18:32 agresyon patlaması (48973.5) 1 saat sonra +%0.24.\nBağlam: fiyat bugünkü VAL 49100'ün hemen altında, POC 49212.5 19:18'de reddedildi; OI 1s +%0.32; açık 🧪 TEST T3 LONG (49084.7, stop 48937.4, hedef 49330.1) sürüyor. Ana defterde işlem yok.",
+   "tier": "orta",
+   "x_median": null,
+   "id": "AKIS-20270101-1933-C2",
+   "type": "wall_new",
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 27.9,
+   "usd": 1369013,
+   "dist_pct": -0.048,
+   "traded_pct": 0,
+   "remaining_pct": 100,
+   "refills": 7,
+   "trigger_values": {
+    "wall_px": 49068.6,
+    "peak_btc": 27.9,
+    "refills": 7,
+    "spot_bid_49096_4_btc": 24.1
+   },
+   "mechanism": "Pasif alıcı yeniden emir koyarak seviyeyi savunuyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798821226085,
+   "time_utc3": "2027-01-01T19:33:00+03:00",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49091.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (19:33, bilgi — işlem değil)\n• C · 49100.0 vadeli ALIŞ duvarı KIRILDI (bugünkü VAL savunması): tepe 27.2 BTC (~$1.34M), işlem 26.06 BTC (%96), kalan ~%0, refill 0; fiyat 49091.9 (%0.02 altında). Trader tipi: belirsiz (19:25 5m Δ +59 BTC ~1×, son 5m ≈ −48 BTC). Mekanizma: VAL'deki pasif alıcı agresif satışla tüketildi, fiyat tekrar değer altına sarkıyor. Kanıt: TB-28 kırıldı %50 vs kontrol %39 (n=12, anlamlı değil).\n• C · 49068.6 vadeli ALIŞ TUTUYOR: tepe 27.9 BTC (~$1.37M), 7 refill, işlem 0; fiyatın %0.05 altında. Spot 49096.4 alış da tutuyor (24.1 BTC, 2 refill, 0.55 BTC işlem). Trader tipi: belirsiz. Mekanizma: VAL hemen altında pasif alıcı yeniden emir koyarak seviyeyi savunuyor. Kanıt: TB-28 tutuyor %57 vs kontrol %59 (n=14, anlamlı değil).\n• C · blöf ×6 (çekildi, hiç işlem yok): alış 49060.8 (43.1 BTC), 49047.9 (35.4), 49008.2 (36.2); satış 49123.2 (41.3), 49168.2 (39.6), 49196.8 (48.0). Mekanizma: iki tarafta da büyük emirler dokunulmadan çekiliyor — niyet değil, iz. Kanıt: TB-28 blöf %53 vs %34 (n=17, anlamlı değil).\n• Sonuç: 18:32 agresyon patlaması (48973.5) 1 saat sonra +%0.24.\nBağlam: fiyat bugünkü VAL 49100'ün hemen altında, POC 49212.5 19:18'de reddedildi; OI 1s +%0.32; açık 🧪 TEST T3 LONG (49084.7, stop 48937.4, hedef 49330.1) sürüyor. Ana defterde işlem yok.",
+   "tier": "orta",
+   "x_median": null,
+   "id": "AKIS-20270101-1933-C3",
+   "type": "wall_gone",
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 48,
+   "usd": null,
+   "dist_pct": null,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "trigger_values": {
+    "bluff_count": 6,
+    "max_btc": 48
+   },
+   "mechanism": "Büyük emirler dokunulmadan çekildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   }
   }
  ],
- "updated_utc3": "2027-01-01T19:24:11+03:00"
+ "updated_utc3": "2027-01-01T19:33:47+03:00"
 }
