@@ -6282,7 +6282,37 @@
     "control": 0.59,
     "level": "zayif"
    }
+  },
+  {
+   "id": "TEST-20270102-0015-T4-L-close",
+   "ref_id": "TEST-20270102-0015-T4-L",
+   "time_ms": 1798838404815,
+   "time_utc3": "2027-01-02T00:19:50+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "TEST Tükenme dönüşü",
+   "combo_groups": [
+    "TEST Tükenme dönüşü"
+   ],
+   "trader_type": "tukenme",
+   "price": 47934.5,
+   "entry": 48409.4,
+   "stop": 48264.2,
+   "target": 49062.5,
+   "result": "loss",
+   "pnl_pct": -0.3,
+   "trigger_values": {
+    "low_1m_0018": 47841.4,
+    "high_since_entry": 48475.0
+   },
+   "mechanism": "Tükenme okuması yanlış çıktı: yeni bir satış/likidasyon dalgası 48304 dibini kırdı.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST LONG kapandı (stop) — TEST Tükenme dönüşü (T4)\nGiriş 48409.4 → çıkış 48264.2 (stop, 00:16–00:18). Sonuç −1R brüt, ücret sonrası −1.33R. En yüksek 48475 (hedef 49062.5'e ulaşmadı).\nFiyat 47841.4'e kadar indi; şimdi 47934.5. Long likidasyon 60dk 1.88 M$.\nTEST defteri toplamı: −0.13R (7 işlem, 3 kazanç). T4 kaydı: 0/1 kazanç.\nDuvarlar: ≥10× takipli duvar yok; Oracle: 48785.0 vadeli satış 26.1 BTC tutuyor (6 refill)\nMekanizma: Tükenme okuması yanlış çıktı: yeni bir satış/likidasyon dalgası 48304 dibini kırdı.\nKanıt: veri birikiyor (T4 n=1; TEST defteri n=7, kontrol: kazanç oranı 3/7)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.",
+   "book": "test"
   }
  ],
- "updated_utc3": "2027-01-02T00:15:48+03:00"
+ "updated_utc3": "2027-01-02T00:20:04+03:00"
 }
