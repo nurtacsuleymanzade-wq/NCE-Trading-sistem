@@ -7058,7 +7058,74 @@
    "level": 47406,
    "kind": "red",
    "text_tr": "📡 Akış haberi (01:53 TSİ) — bilgi, işlem değil\n• A Agresyon patlaması SHORT (01:40 5m barı): vadeli Δ −1908 BTC (~−$91M), 24s medyanın 37.8× (eşik ≥2×), fiyat −%0.65 (eşik ≥%0.15), kova S3, önü ince (LVN). Hedef 47406 (sıradaki VP/gün dibi) aynı barda görüldü, dip 47100. Ölçülen (TB-35 OOS, 60 dk): VP hedefi %25.3 vs kontrol %26.8 n=83 'kanıt yok'; yalnız güçle %44.4 vs %39.7 n=286 'zayıf' (mesafe uyarısı: %0.19 vs geçmiş medyan %1.10). TB-35 notu: karşı yöne aynı mesafe de neredeyse aynı sıklıkta (36.8% vs 38.9%), tüm gruplar ücret sonrası net negatif → güç yön değil aralık genişlemesi ölçer. Trader tipi: inisiyatif. Mekanizma: piyasa satışları defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• B Değer kenarı testi — sonuç RED: gün dibi 47406'nın %0.65 altına prob (dip 47100, 01:43), 01:45'te geri üstünde; şimdi 47554 (seviyeden +%0.31). Prob sırasında OI 15dk +%0.43 (yeni short), long liq 60dk $0.58M. Mekanizma: kenar altında yeni satıcı devam etmedi, fiyat değere döndü. Kanıt: veri birikiyor.\n• Şimdiki trader tipi: tükenme (satıcı) — 01:38 barı Δ −$85.3M → 01:43 −$19.7M (%23, eşik ≤%50) → 01:48 +$11.5M; long liq sönüyor. Kanıt: veri birikiyor.\n• C Oracle duvar etiketleri: vadeli alış 47400.1 (27 BTC) ve 47417.3 (31.6 BTC) TUTUYOR (1 dolum), 47550 (22.7 BTC) tutuyor ama fiyat şimdi hemen altında; vadeli satış 47450 (94.2 BTC), 47498.4 (36.6), 47433.8 (35.6), 47426 (30.8) BLÖF (geçilmeden çekildi); spot alış 47446.2 (11.2 BTC, 7.8 işlendi) KIRILDI. ≥10× takipli duvar yok (defter ≤2.3×). Kanıt (TB-28): tutuyor %57 vs %59 n=14, blöf %53 vs %34 n=17, kırıldı %50 vs %39 n=12 — anlamlı değil.\nBağlam: fiyat gün değerinin (VAL 48600) altında, 4s değer içinde (VAL 47175 / POC 47762.5). Short squeeze radarı 71.1 'yaklaşıyor' (değişmedi). Ana defter ve TEST: yeni işlem yok (T2/T4 LONG stop 47076 → 4s POC'a 0.44R; T3 SHORT patlama bayat, fiyat %52 geri aldı)."
+  },
+  {
+   "time_ms": 1798844965936,
+   "time_utc3": "2027-01-02T02:09:00+03:00",
+   "direction": "short",
+   "trader_type": "inisiyatif",
+   "price": 47366.9,
+   "trigger_values": {
+    "bar_0200_fut_delta_btc": -123.7,
+    "median_abs_delta_btc": 51.1,
+    "delta_mult": 2.42,
+    "bar_0200_move_pct": -0.225,
+    "burst_origin": 47473.7,
+    "stop_widened_to_pct": 0.3,
+    "oi_chg_15m_pct": 0.314,
+    "taker_5m": 0.85,
+    "oracle_bid_bluff_47408_btc": 57,
+    "oracle_bid_bluff_47422_btc": 24.7
+   },
+   "mechanism": "Yeni pozisyonlu agresif satışlar (OI artıyor) alış tarafını tüketiyor, önü ince hacim.",
+   "id": "TEST-20270102-0209-T3-S",
+   "type": "trade_open",
+   "book": "test",
+   "setup_name": "TEST Agresyon takibi",
+   "combo_groups": [
+    "TEST Agresyon takibi"
+   ],
+   "entry": 47366.9,
+   "stop": 47509,
+   "target": 47130.1,
+   "evidence": {
+    "n": 5,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST SHORT — TEST Agresyon takibi (T3)\nTrader tipi: inisiyatif (Δ 2.42× ≥2×, −%0.225 ≥%0.15, alış duvarları 47408/47423 çekildi)\nGiriş 47366.9 · Stop 47509.0 (%0.30; köken 47473.7'den genişletildi) · Hedef 47130.1 (+%0.5) · ücret sonrası 1.33R\nTetik: 02:00 5m vadeli Δ −123.7 BTC (medyan 51.1), OI 15dk +%0.31, taker 0.85\nYakın duvarlar: ≥10× takipli duvar yok; Oracle 47408.4 (57 BTC) ve 47422.9 blöf, 47439 tutuyor (üstte)\nMekanizma: Yeni pozisyonlu agresif satışlar (OI artıyor) alış tarafını tüketiyor, önü ince hacim.\nKanıt: veri birikiyor (T3 kapanmış n=5, 2 kazanç). TEST defteri toplam: 9 kapanış, 3 kazanç, −2.59R.\nSadece ölçüm; ana kurallardan gevşek, tavsiye değildir."
+  },
+  {
+   "time_ms": 1798844965936,
+   "time_utc3": "2027-01-02T02:09:00+03:00",
+   "direction": "short",
+   "trader_type": "inisiyatif",
+   "price": 47366.9,
+   "trigger_values": {
+    "delta_btc": -123.7,
+    "strength_mult": 2.42,
+    "move_pct": -0.225,
+    "t_47248_5": 0.541,
+    "t_47130_1": 0.284,
+    "t_47100": 0.342
+   },
+   "mechanism": "Yeni pozisyonlu agresif satışlar (OI artıyor) alış tarafını tüketiyor, önü ince hacim.",
+   "id": "AKIS-20270102-0209",
+   "type": "aggression",
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "A Agresyon patlaması"
+   ],
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "evidence": {
+    "hit_rate": 0.541,
+    "n": 74,
+    "control": 0.406,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (02:09 TSİ) — bilgi, işlem değil\n• A Agresyon patlaması SHORT (02:00 5m barı): vadeli Δ −123.7 BTC (~−$5.9M), 24s medyanın 2.42× (eşik ≥2×), fiyat −%0.225 (eşik ≥%0.15), kova S1, önü ince. Trader tipi: inisiyatif. Hedefler (TB-35 OOS, 60 dk, aggr_reach_live): 47248.5 (+%0.25) %54.1 vs kontrol %40.6 n=74 zayıf; 47130.1 (+%0.5) %28.4 vs %23.1 n=74 zayıf; 47100 (VP/gün dibi) %34.2 vs %29.1 n=73 zayıf; 46893.2 (+%1.0) %17.6 vs %16.0 n=74 zayıf. TB-35 notu: karşı yöne aynı mesafe de neredeyse aynı sıklıkta (36.8% vs 38.9%), tüm gruplar ücret sonrası net negatif → güç yön değil aralık genişlemesi ölçer. Mekanizma: piyasa satışları defteri pasif alıcıların doldurduğundan hızlı tüketti."
   }
  ],
- "updated_utc3": "2027-01-02T01:54:15+03:00"
+ "updated_utc3": "2027-01-02T02:09:27+03:00"
 }
