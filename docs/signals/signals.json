@@ -2788,7 +2788,35 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🟢 LONG sinyali (kağıt) — Kabul + kırılım\nKombinasyon: Kabul + kırılım · trader tipi: belirsiz (5dk Δ +75.7 BTC ≈1.2× medyan, inisiyatif eşiği 2× değil)\nGiriş 49501 (piyasa) · Stop 49420 (12:20 dip 49422.8 altı) · Hedef 49675 (önceki gün VAL; sonraki HVN 50887.5 çok uzak) → ücret sonrası ~1.54R\nTetikler: iki 15dk kapanış 4s VAH 49475 üstü (12:00 49476.8, 12:15 49509.5); OI 15dk +%0.065, 1s +%0.026; taker 5dk 2.07, fut Δ 1s +258.7 BTC; Oracle satış duvarları 49550 (86.3 BTC) ve 49593 (46.6 BTC) blöf/çekildi\nYakın duvarlar: ≥10× izlenen duvar yok; Oracle: 49535 spot satış tutuyor (11.7 BTC), 49528.6 vadeli alış kırıldı\nRiskler: 15dk CVD ayı uyumsuzluğu, smart money 30dk akış net short, funding −%0.0019\nKanıt: veri birikiyor (Kabul + kırılım n=3, 1 kazanç)\nMekanizma: Yeni değer (4s VAH 49475 üstü) kabul görüyor, satış savunması çekildi; geç kalan satıcılar kovalamak zorunda kalır."
+  },
+  {
+   "id": "LVL-dayhigh-probe-49555-20270101-1231",
+   "time_ms": 1798796388617,
+   "time_utc3": "2027-01-01T12:39:30+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49518,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49544.4,
+   "kind": "probe",
+   "trigger_values": {
+    "level_day_high": 49544.4,
+    "probe_high": 49555,
+    "through_pct": 0.021,
+    "fut_delta_5m_1230_btc": -39.3,
+    "spot_delta_5m_1230_btc": 4,
+    "oi_chg_15m_pct": 0.096,
+    "oi_chg_1h_pct": 0.119
+   },
+   "mechanism": "Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi amaçlı, işlem sinyali değil)\n• Değer kenarı testi — gün yükseği 49544.4 (12:09), 12:31'de 49555'e kadar aşıldı (+%0.021, eşik ≥%0.02). Test sırasında: 12:30 5dk vadeli Δ −39.3 BTC (taker 0.87), spot Δ +4.0 BTC; OI 15dk +%0.096, 1s +%0.119. Şu an 49518 (seviyenin %0.05 altında); kabul/red sonucu 12:45 15dk kapanışıyla netleşecek. Trader tipi: belirsiz (Δ 2× medyan eşiğinin altında). Mekanizma: Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor.\nAçık kağıt işlem: T20270101-1234-KK-L LONG 49501 / stop 49420 / hedef 49675, hâlâ açık (12:34'ten beri en yüksek 49555, stop ve hedef görülmedi)."
   }
  ],
- "updated_utc3": "2027-01-01T12:34:53+03:00"
+ "updated_utc3": "2027-01-01T12:39:50+03:00"
 }
