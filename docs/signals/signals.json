@@ -4208,7 +4208,109 @@
     "control": 0.34,
     "level": "zayif"
    }
+  },
+  {
+   "time_ms": 1798821822242,
+   "time_utc3": "2027-01-01T19:43:00+03:00",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49072.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (19:43, bilgi amaçlı, işlem değil)\n• B Değer kenarı testi: fiyat bugünkü VAL 49075'in altına sarktı. Dip 49041,5 (%0,068 altı, eşik ≥%0,02), şu an 49072. Prob sırasında 19:35 5m vadeli Δ −126 BTC (~2,3× medyan) ama fiyat hareketi yalnız −%0,085, yani A eşiği olan %0,15 sağlanmadı. OI 15dk +%0,015, taker 5m 0,41. Trader tipi: belirsiz. Sonuç (kabul ya da red) 19:53'e kadar izlenecek. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı geri iter (red). Kanıt: veri birikiyor.\n• C Orta duvar · kırıldı: Oracle, vadeli alış 49071 (tepe 32,7 BTC, 9,98 BTC işlem, refill yok) duvarını 19:38'de kırıldı olarak etiketledi, fiyat altına indi. Trader tipi: belirsiz (yeterli Δ/fiyat eşiği yok). Mekanizma: VAL'deki pasif alış satışla yendi. Kanıt: TB-28 kırıldı %50 (n=12), kontrol %39, anlamlı değil.\n• C Blöf ×15 (19:36–19:43, hiç işlem görmeden çekildi): vadeli alış 48969–49042 bandında 9 seviye (30–48 BTC), vadeli satış 49076–49177 bandında 7 seviye (31–45 BTC), spot alış 49028 ve 48926. Mekanizma: görünen derinlik niyet değil, fiyat yaklaşınca geri çekiliyor. Kanıt: TB-28 blöf %53 (n=17), kontrol %34, anlamlı değil.\n• Spot alış 49082,4 (16,6 BTC) tutuyor (Oracle).\nBağlam: 4s değerin içindeyiz (POC 49112,5). Squeeze: long 40,7, short 66,2, ikisi de normal. ≥10× takipli duvar yok. Açık TEST işlemi TEST-1859-T3-L: stop 48937,4, hedef 49330,1, şu an açık.",
+   "id": "AKIS-20270101-1943-B",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "level": 49075,
+   "kind": "probe",
+   "trigger_values": {
+    "val_today": 49075,
+    "probe_low": 49041.5,
+    "probe_pct": 0.068,
+    "delta_5m_1935_btc": -126,
+    "oi_chg_15m_pct": 0.015,
+    "taker_5m": 0.412
+   },
+   "mechanism": "Değer kenarında açık artırma yeni katılımcı bulur ya da reddeder.",
+   "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798821822242,
+   "time_utc3": "2027-01-01T19:43:00+03:00",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49072.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (19:43, bilgi amaçlı, işlem değil)\n• B Değer kenarı testi: fiyat bugünkü VAL 49075'in altına sarktı. Dip 49041,5 (%0,068 altı, eşik ≥%0,02), şu an 49072. Prob sırasında 19:35 5m vadeli Δ −126 BTC (~2,3× medyan) ama fiyat hareketi yalnız −%0,085, yani A eşiği olan %0,15 sağlanmadı. OI 15dk +%0,015, taker 5m 0,41. Trader tipi: belirsiz. Sonuç (kabul ya da red) 19:53'e kadar izlenecek. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı geri iter (red). Kanıt: veri birikiyor.\n• C Orta duvar · kırıldı: Oracle, vadeli alış 49071 (tepe 32,7 BTC, 9,98 BTC işlem, refill yok) duvarını 19:38'de kırıldı olarak etiketledi, fiyat altına indi. Trader tipi: belirsiz (yeterli Δ/fiyat eşiği yok). Mekanizma: VAL'deki pasif alış satışla yendi. Kanıt: TB-28 kırıldı %50 (n=12), kontrol %39, anlamlı değil.\n• C Blöf ×15 (19:36–19:43, hiç işlem görmeden çekildi): vadeli alış 48969–49042 bandında 9 seviye (30–48 BTC), vadeli satış 49076–49177 bandında 7 seviye (31–45 BTC), spot alış 49028 ve 48926. Mekanizma: görünen derinlik niyet değil, fiyat yaklaşınca geri çekiliyor. Kanıt: TB-28 blöf %53 (n=17), kontrol %34, anlamlı değil.\n• Spot alış 49082,4 (16,6 BTC) tutuyor (Oracle).\nBağlam: 4s değerin içindeyiz (POC 49112,5). Squeeze: long 40,7, short 66,2, ikisi de normal. ≥10× takipli duvar yok. Açık TEST işlemi TEST-1859-T3-L: stop 48937,4, hedef 49330,1, şu an açık.",
+   "id": "AKIS-20270101-1943-C1",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 32.7,
+   "usd": 1604622,
+   "x_median": null,
+   "dist_pct": 0.002,
+   "traded_pct": 30.5,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "px": 49071,
+    "peak_btc": 32.7,
+    "traded_btc": 9.98
+   },
+   "mechanism": "VAL'deki pasif alış satışla yendi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798821822242,
+   "time_utc3": "2027-01-01T19:43:00+03:00",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49072.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (19:43, bilgi amaçlı, işlem değil)\n• B Değer kenarı testi: fiyat bugünkü VAL 49075'in altına sarktı. Dip 49041,5 (%0,068 altı, eşik ≥%0,02), şu an 49072. Prob sırasında 19:35 5m vadeli Δ −126 BTC (~2,3× medyan) ama fiyat hareketi yalnız −%0,085, yani A eşiği olan %0,15 sağlanmadı. OI 15dk +%0,015, taker 5m 0,41. Trader tipi: belirsiz. Sonuç (kabul ya da red) 19:53'e kadar izlenecek. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı geri iter (red). Kanıt: veri birikiyor.\n• C Orta duvar · kırıldı: Oracle, vadeli alış 49071 (tepe 32,7 BTC, 9,98 BTC işlem, refill yok) duvarını 19:38'de kırıldı olarak etiketledi, fiyat altına indi. Trader tipi: belirsiz (yeterli Δ/fiyat eşiği yok). Mekanizma: VAL'deki pasif alış satışla yendi. Kanıt: TB-28 kırıldı %50 (n=12), kontrol %39, anlamlı değil.\n• C Blöf ×15 (19:36–19:43, hiç işlem görmeden çekildi): vadeli alış 48969–49042 bandında 9 seviye (30–48 BTC), vadeli satış 49076–49177 bandında 7 seviye (31–45 BTC), spot alış 49028 ve 48926. Mekanizma: görünen derinlik niyet değil, fiyat yaklaşınca geri çekiliyor. Kanıt: TB-28 blöf %53 (n=17), kontrol %34, anlamlı değil.\n• Spot alış 49082,4 (16,6 BTC) tutuyor (Oracle).\nBağlam: 4s değerin içindeyiz (POC 49112,5). Squeeze: long 40,7, short 66,2, ikisi de normal. ≥10× takipli duvar yok. Açık TEST işlemi TEST-1859-T3-L: stop 48937,4, hedef 49330,1, şu an açık.",
+   "id": "AKIS-20270101-1943-C2",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 46.2,
+   "usd": 2263754,
+   "x_median": null,
+   "dist_pct": -0.15,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "count": 15,
+    "max_btc": 48.2
+   },
+   "mechanism": "Görünen derinlik işlem görmeden çekildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   }
   }
  ],
- "updated_utc3": "2027-01-01T19:33:47+03:00"
+ "updated_utc3": "2027-01-01T19:43:43+03:00"
 }
