@@ -6874,7 +6874,89 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi\n• C Oracle duvar sonuçları: BLÖF (işlem görmeden çekildi) — vadeli satışlar 47982.4 (59.6 BTC, ~$2.9M), 47871.9 (59.0), 47975.5 (50.2), 47914 (50.2), 47899.1 (49.1); vadeli alış 47760.1 (51.2). Tutuyor: vadeli satış 47939.6 47 BTC, spot alış 47764 19.1 BTC. ×medyan kova ölçümünde görünmedi (≤1.6×). İşlemci tipi: belirsiz. Mekanizma: yukarıdaki satış duvarları vurulmadan çekildi, gerçek satıcı niyeti zayıf; 47939.6 tutuyor satış duvarı tavan. Kanıt (TB-28): blöf %53 vs %34, n=17; tutuyor %57 vs %59, n=14 — anlamlı değil."
+  },
+  {
+   "time_ms": 1798843020000,
+   "time_utc3": "2027-01-02T01:37:00+03:00",
+   "price": 47812.9,
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• C Oracle orta duvar sonuçları — BLÖF (vurulmadan çekildi): vadeli alışlar 47618.5 (79.4 BTC, ~$3.8M), 47827.9 (50.8), 47733.6 (45.9), 47720.4 (40.7), 47762.2 (38.2), 47740.9 (36.1), 47761.7 (34.1); vadeli satışlar 47898.4 (54.5), 47839.1 (44.4), 47883.7 (42.4), 47814.6 (40.0), 47868.7 (33.9). Her iki tarafta da büyük emirler işlem görmeden çekiliyor → defterdeki büyüklük niyet değil. Kanıt (TB-28): blöf %53 vs kontrol %34, n=17, anlamlı değil (zayıf).\n• C KIRILDI: vadeli satış 47821.2 — 37.3 BTC (~$1.8M), 13.7 BTC işlem (%37), refill 0; fiyat üstüne çıktı, şimdi 47812.9 (−%0.02). İşlemci tipi: belirsiz (01:32 5m fut Δ +$3.4M, OI 15dk +%0.14; 5m ≥2× medyan / +%0.15 eşiği yok). Mekanizma: agresif alışlar satış duvarını yedi, yerine emir gelmedi. Kanıt (TB-28): kırıldı %50 vs %39, n=12, anlamlı değil.\n• Not: 01:27'de izlenen A SHORT adayı doğrulanmadı (01:30 5m barı Δ −81.7 BTC ≈1.7× medyan, −%0.15 → eşik altı); fiyat 47701'den 47813'e döndü.\nÇerçeve: fiyat 4s POC 47862.5 altında, gün değeri (VAL 48750) altında; short squeeze radarı 'yaklasiyor' 68.8. Açık TEST: T2 LONG ve T3 LONG (stoplar 47382.3 / 47647.4, değmedi).",
+   "id": "AKIS-20270102-0137-C-blof",
+   "type": "wall_gone",
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 79.4,
+   "usd": 3796000,
+   "x_median": null,
+   "dist_pct": -0.41,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "trigger_values": {
+    "bid_47618_5": 79.4,
+    "bid_47827_9": 50.8,
+    "bid_47733_6": 45.9,
+    "bid_47720_4": 40.7,
+    "bid_47762_2": 38.2,
+    "ask_47898_4": 54.5,
+    "ask_47839_1": 44.4,
+    "ask_47883_7": 42.4
+   },
+   "mechanism": "Büyük emirler vurulmadan çekildi; niyet zayıf.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798843020000,
+   "time_utc3": "2027-01-02T01:37:00+03:00",
+   "price": 47812.9,
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• C Oracle orta duvar sonuçları — BLÖF (vurulmadan çekildi): vadeli alışlar 47618.5 (79.4 BTC, ~$3.8M), 47827.9 (50.8), 47733.6 (45.9), 47720.4 (40.7), 47762.2 (38.2), 47740.9 (36.1), 47761.7 (34.1); vadeli satışlar 47898.4 (54.5), 47839.1 (44.4), 47883.7 (42.4), 47814.6 (40.0), 47868.7 (33.9). Her iki tarafta da büyük emirler işlem görmeden çekiliyor → defterdeki büyüklük niyet değil. Kanıt (TB-28): blöf %53 vs kontrol %34, n=17, anlamlı değil (zayıf).\n• C KIRILDI: vadeli satış 47821.2 — 37.3 BTC (~$1.8M), 13.7 BTC işlem (%37), refill 0; fiyat üstüne çıktı, şimdi 47812.9 (−%0.02). İşlemci tipi: belirsiz (01:32 5m fut Δ +$3.4M, OI 15dk +%0.14; 5m ≥2× medyan / +%0.15 eşiği yok). Mekanizma: agresif alışlar satış duvarını yedi, yerine emir gelmedi. Kanıt (TB-28): kırıldı %50 vs %39, n=12, anlamlı değil.\n• Not: 01:27'de izlenen A SHORT adayı doğrulanmadı (01:30 5m barı Δ −81.7 BTC ≈1.7× medyan, −%0.15 → eşik altı); fiyat 47701'den 47813'e döndü.\nÇerçeve: fiyat 4s POC 47862.5 altında, gün değeri (VAL 48750) altında; short squeeze radarı 'yaklasiyor' 68.8. Açık TEST: T2 LONG ve T3 LONG (stoplar 47382.3 / 47647.4, değmedi).",
+   "id": "AKIS-20270102-0137-C-kirildi",
+   "type": "wall_gone",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 37.3,
+   "usd": 1783000,
+   "x_median": null,
+   "dist_pct": -0.02,
+   "traded_pct": 37,
+   "remaining_pct": 0,
+   "refills": 0,
+   "trigger_values": {
+    "ask_47821_2_btc": 37.3,
+    "traded_btc": 13.7,
+    "fut_delta_5m_0132_usd": 3394709,
+    "oi_chg_15m_pct": 0.144
+   },
+   "mechanism": "Agresif alışlar satış duvarını yedi, yerine emir gelmedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   }
   }
  ],
- "updated_utc3": "2027-01-02T01:24:17+03:00"
+ "updated_utc3": "2027-01-02T01:37:48+03:00"
 }
