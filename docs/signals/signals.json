@@ -1982,7 +1982,37 @@
    "mechanism": "Değer kenarında açık artırma ya yeni satıcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · gün dibi + bugünkü VAL: 04:16'da fiyat gün dibi 49163'ü %0.24, bugünkü VAL 49125'i %0.16 kırdı (dip 49045.4). Şu an 49170–49185 bandında, değerin içinde. Yoklama boyunca 15dk delta −189 BTC, 5dk delta −198.5 BTC (24s medyanın 2.39×'i, 5dk hareket −%0.145, yani A eşiği %0.15'in hemen altında). OI 15dk +%0.22 (04:15 verisi). Yolda Oracle etiketi: 49139.8 futures alış duvarı kırıldı (87.5 BTC, 90 BTC işlem gördü, yenileme yok). Trader tipi: belirsiz (tuzak için OI ≥%0.3 artış gerekli, görülmedi). Sonuç 15 dk içinde belli olacak: kabul (15dk kapanış 49125 altı) ya da red. Mekanizma: değer kenarında açık artırma ya yeni satıcı bulur (kabul) ya da fiyatı geri iter (red). Kanıt: veri birikiyor.\nNot: Likidite süpürme LONG için fitil ve değere geri dönüş oldu, ama likidasyon verisi geçersiz (Oracle futures akışı 00:48'den beri kapalı) ve alıcılar henüz dönmedi (5dk delta negatif). Bu yüzden işlem açılmadı."
+  },
+  {
+   "id": "LT-DAYLOW-VAL-49125-red-1798767150413",
+   "time_ms": 1798767150413,
+   "time_utc3": "2027-01-01T04:32:16+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "tukenme",
+   "price": 49143.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49125,
+   "kind": "red",
+   "trigger_values": {
+    "probe_low": 49045.4,
+    "close_5m_0420": 49199.9,
+    "fp_exhaust_px": 49168.6,
+    "fp_delta_z": -1.04,
+    "price_now": 49143.6,
+    "move_from_low_pct": 0.2,
+    "move_since_alert_pct": -0.06,
+    "oi_chg_15m_pct": 0.008,
+    "taker_ratio_5m": 0.73
+   },
+   "mechanism": "VAL altında yeni satıcı bulunamadı, açık artırma fiyatı geri itti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu · bugünkü VAL 49125 → RED: 04:16'daki yoklama (dip 49045.4) değere geri döndü. 04:20 5dk bar 49199.9'dan kapandı, 04:15–04:30 15dk bar da VAL üstünde kapandı. Dönüş barında footprint satıcı tükenmesi görüldü (FP_EXHAUST_5m long @49168.6, delta z −1.04). Şu an 49143.6: dipten +%0.20, uyarı anına (49175) göre −%0.06. OI 15dk yatay (+%0.01), son 5dk taker alım/satım 0.73, yani satış baskısı tamamen bitmedi. Trader tipi: tükenme (push −%0.40 sonrası satış hacmi düştü, FP tükenme izi). Mekanizma: VAL altında yeni satıcı bulunamadı, açık artırma fiyatı geri itti. Kanıt: veri birikiyor.\nAçık işlem yok. Fiyat VAL 49125'e yakın; iki 15dk kapanış altında + OI artışı olursa Kabul + kırılım SHORT izlenecek."
   }
  ],
- "updated_utc3": "2027-01-01T04:20:56+03:00"
+ "updated_utc3": "2027-01-01T04:32:31+03:00"
 }
