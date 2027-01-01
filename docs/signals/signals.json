@@ -2816,7 +2816,70 @@
    "mechanism": "Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi amaçlı, işlem sinyali değil)\n• Değer kenarı testi — gün yükseği 49544.4 (12:09), 12:31'de 49555'e kadar aşıldı (+%0.021, eşik ≥%0.02). Test sırasında: 12:30 5dk vadeli Δ −39.3 BTC (taker 0.87), spot Δ +4.0 BTC; OI 15dk +%0.096, 1s +%0.119. Şu an 49518 (seviyenin %0.05 altında); kabul/red sonucu 12:45 15dk kapanışıyla netleşecek. Trader tipi: belirsiz (Δ 2× medyan eşiğinin altında). Mekanizma: Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor.\nAçık kağıt işlem: T20270101-1234-KK-L LONG 49501 / stop 49420 / hedef 49675, hâlâ açık (12:34'ten beri en yüksek 49555, stop ve hedef görülmedi)."
+  },
+  {
+   "id": "AGGR-L-20270101-1245",
+   "time_ms": 1798797065518,
+   "time_utc3": "2027-01-01T12:50:30+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49567.8,
+   "entry": null,
+   "stop": null,
+   "target": 49707.1,
+   "trigger_values": {
+    "delta_btc": 121.3,
+    "median_abs_delta_btc": 59.5,
+    "strength_mult": 2.04,
+    "move_pct": 0.175,
+    "sıradaki HVN/POC 50987.5": -1,
+    "sıradaki VP seviyesi 50200": 34.2,
+    "+0.25% yönünde 49707.1": 54.1,
+    "+0.5% yönünde 49831": 28.4,
+    "+1.0% yönünde 50078.9": 17.6
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif emirlerin yenileyebildiğinden hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.541,
+    "n": 74,
+    "control": 0.406,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi amaçlı, işlem sinyali değil)\n• Agresyon patlaması LONG: 12:45 5dk vadeli Δ +121.3 BTC (~$6.0M) = 24s medyanın (59.5 BTC) 2.04 katı, fiyat +%0.175 (49496.5→49583.1), kova S1, önü ince (LVN/boşluk). Trader tipi: inisiyatif (Δ 2.04×, +%0.175, Oracle spot satış 49565.9 kırıldı, vadeli satış 49586 blöf/çekildi). Önümüzdeki hedefler (TB-35, 60 dk, Kas–Ara OOS): +%0.25 49707 → isabet %54.1, n=74, kontrol %40.6, ücret sonrası −%0.056, zayıf · +%0.5 49831 → %28.4, n=74, kontrol %23.1, zayıf · VP seviyesi 50200 → %34.2, n=73, kontrol %29.1, zayıf (mesafe uyarısı: %1.24, geçmiş medyan %0.40) · sonraki HVN 50987.5 → veri birikiyor (n=23). TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta ulaştı (tüm patlamalar için sonraki HVN %36.8, ters yön %38.9) ve ücret sonrası her grup net negatifti; güç yön değil aralık genişlemesi ölçüyor, kanıt en fazla zayıf. Mekanizma: Agresif piyasa emirleri defteri pasif emirlerin yenileyebildiğinden hızlı tüketiyor.\n• Değer kenarı testi sonucu: 12:31'deki gün yükseği 49544.4 testi RED (12:30 15dk mumu 49496.5'te seviyenin altında kapandı). Fiyat sonra 49488.8'e kadar indi, ardından yeniden yukarı döndü.\n• Yeni değer kenarı testi: gün yükseği 49555 bu kez 49589.5'e kadar aşıldı (+%0.07). Test sırasında vadeli Δ +121.3 BTC, OI 15dk +%0.169, 1s +%0.226. Kabul/red sonucu 15dk kapanışlarıyla belli olacak. Trader tipi: inisiyatif. Mekanizma: Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor.\nAçık kağıt işlem: T20270101-1234-KK-L LONG 49501 / stop 49420 / hedef 49675 hâlâ açık, şu an 49568 (en yüksek 49589.5)."
+  },
+  {
+   "id": "LVL-dayhigh-probe-49555-20270101-1250",
+   "time_ms": 1798797065518,
+   "time_utc3": "2027-01-01T12:50:30+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49567.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49555,
+   "kind": "probe",
+   "prior_result": {
+    "level": 49544.4,
+    "kind": "red"
+   },
+   "trigger_values": {
+    "level": 49555,
+    "probe_high": 49589.5,
+    "through_pct": 0.07,
+    "fut_delta_5m_btc": 121.3,
+    "oi_chg_15m_pct": 0.169
+   },
+   "mechanism": "Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": ""
   }
  ],
- "updated_utc3": "2027-01-01T12:39:50+03:00"
+ "updated_utc3": "2027-01-01T12:51:06+03:00"
 }
