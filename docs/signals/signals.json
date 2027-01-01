@@ -3544,7 +3544,36 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması · SHORT · inisiyatif: 17:30 5dk barı 49149.6 → 48763.4 (−%0.79), vadeli Δ −2231.6 BTC (~−109M$). Canlı script: 5dk pencere Δ −2475.6 BTC = 41.2× 24s medyan (60.0), −%0.71, kova S3, önü ince (LVN 48787.5), patlama kökeni 49140. Gün dibi 48522 (−%1.0 gün dibi 49025 altı), alış duvarları blöf/kırıldı (Oracle: 48850 77.2, 48888 58.8, 48800 67.8 BTC vadeli alış çekildi; 48703.7 spot alış kırıldı). OI 15dk +%0.19, 1s +%0.34 (yeni short). Son 60dk long likidasyon 1.12M$ vs short 0.04M$.\n Hedefler (60dk, S3|ince OOS): +%0.25 48667: %51.5, n=103, kontrol %47.8, zayıf; +%0.5 48545.1: %35.0, n=103, kontrol %27.1, zayıf; +%1.0 48301.1 (240dk): %27.2, n=103, kontrol %19.8, zayıf. Sıradaki VP 48787.5 fiyata çok yakın (%0.00; kanıt yok, mesafe uyarısı). TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (HVN %36.8 vs ters %38.9), tüm gruplar ücret sonrası negatif — güç yön değil genişleme ölçüyor. Mekanizma: agresif satış emirleri defteri pasif alıcıların doldurabileceğinden hızlı tüketiyor.\n• Değer kenarı testi sonucu · 4s VAL 49375 (17:18 probu): KABUL — 17:15 15dk kapanışı 49149.6 seviyenin altında; sonrası −%1.2 (48810). 17:18 agresyon haberi sonrası hareket: −%1.07.\n• Değer kenarı testi · bugünkü VAL 49100 ve gün dibi 49025: fiyat 48522'ye kadar indi (gün dibinin −%1.0 altı), şu an 48810 (bugünkü VAL'in −%0.59 altı). Prob sırasında 15dk Δ −2233.9 BTC, OI 15dk +%0.19. Dipten +%0.6 geri dönüş var; 17:30 15dk barının kapanışı (17:45) kabul/red gösterecek. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya fiyatı reddeder (red). Kanıt: veri birikiyor.\n• Orta duvar · kırıldı · inisiyatif: 49300 vadeli satış 296.8 BTC (~14.6M$, ~6× medyan), 161.8 BTC işlem gördü (~%55), kalan ~0, fiyat üstüne çıktı (Oracle 17:26; 17:28'de bekletilmişti). Mekanizma: agresif alıcılar satış duvarını yedi ama sonra satış baskısı döndü (fiyat şimdi −%1.0 aşağıda). Kanıt (TB-28): kırıldı %50 vs kontrol %39, n=12, anlamlı değil.\n• Orta duvar · blöf: 49150 vadeli satış 462.1 BTC (Oracle 17:29, işlem görmeden çekildi, refill 0); × medyan ölçülmedi. Mekanizma: emir vurulmadan kaldırıldı. Kanıt (TB-28): blöf %53 vs kontrol %34, n=17, anlamlı değil.\nSqueeze radar: long 27.1 / short 52.9, ikisi de normal. Balina: sinyal yok."
+  },
+  {
+   "id": "LVL-dayLow-VAL-20270101-1752-kabul",
+   "ref_id": "LVL-dayLow-VAL-20270101-1738",
+   "time_ms": 1798815200640,
+   "time_utc3": "2027-01-01T17:52:43+03:00",
+   "type": "level_test",
+   "kind": "kabul",
+   "level": 49025,
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 48930.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "level_val_today": 49100,
+    "level_day_low": 49025,
+    "close_15m_1730": 48954.2,
+    "probe_price": 48810,
+    "move_since_probe_pct": 0.25,
+    "oi_chg_15m_pct": 0.354,
+    "fut_delta_5m_1745_btc": -167.4
+   },
+   "mechanism": "Değer kenarında açık artırma aşağıda yeni katılımcı buldu, fiyat değer altında kabul görüyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu: KABUL — bugünkü VAL 49100 / eski gün dibi 49025 (17:38'de prob). 17:30 15dk barı 48954.2'de kapandı, yani iki seviyenin de altında. Şimdiki fiyat 48930.3. Probdan (48810) bu yana +%0.25 tepki var ama kapanış değerin dışında kaldı. Prob sırasında OI 15dk +%0.19 arttı, son 5m Δ −167.4 BTC, OI 15dk +%0.354 (yeni pozisyon girişi sürüyor). Trader tipi: belirsiz. Mekanizma: değer kenarında açık artırma aşağıda yeni katılımcı buldu, yani fiyat değerin altında kabul görüyor. Kanıt: veri birikiyor.\n• 17:38 S3 SHORT patlaması, 15 dk sonrası: 48810 → 48930 (+%0.25, patlamanın tersi yönünde). 1 saatlik ölçüm 18:38'de.\nNot: TEST T1 SHORT tetiklendi ama atlandı. Sıradaki VP seviyesi olan HVN 48862.5 yalnızca ~0.1R veriyor (yeterli stop %0.30 = 49077); test kuralında en az 1.0R net gerekiyor."
   }
  ],
- "updated_utc3": "2027-01-01T17:38:27+03:00"
+ "updated_utc3": "2027-01-01T17:53:22+03:00"
 }
