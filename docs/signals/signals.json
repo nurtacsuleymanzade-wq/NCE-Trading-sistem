@@ -2294,7 +2294,35 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "Stop (kağıt) · Kabul + kırılım LONG 49290 → 49255, 06:32 (1m dip 49251.4)\nSonuç: −1R brüt, ücret sonrası −2.41R (stop 35$ dardı, %0.10 ücret tek başına 1.41R). Toplam: −0.88R (3 işlem). Kabul + kırılım kaydı: 1/3 kazanç.\nNeden: fiyat VAH 49300 altına döndü, OI 15dk −%0.04, taker 0.58 → kabul tutmadı. Ders: bundan sonra stop mesafesi ücretin en az 3 katı olacak."
+  },
+  {
+   "id": "LT-VAL-49150-1798778758244",
+   "time_ms": 1798778758244,
+   "time_utc3": "2027-01-01T07:45:30+03:00",
+   "type": "level_test",
+   "level": 49150,
+   "kind": "probe",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49133.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "val": 49150,
+    "probe_low": 49080,
+    "probe_depth_pct": 0.142,
+    "fut_delta_0735_btc": -102,
+    "fut_delta_0740_btc": -46.3,
+    "fut_delta_1h_btc": -225.2,
+    "oi_chg_15m_pct": 0.04
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi — VAL 49150 (bugün + 4s VAL) aşağı denendi: dip 49080, seviyenin %0.14 altı (eşik ≥%0.02). Deneme sırasında fut delta 07:35 −102 BTC, 07:40 −46.3 BTC (1s −225 BTC); spot delta zayıf (−17/−20.4/−4.1); OI 15dk +%0.04. Fiyat şu an 49133, VAL altında. Trader tipi: belirsiz (delta ~1.3× medyan, 2× eşiği altı). Sonucu sonra bildireceğim: VAL altında 15dk kapanış → kabul, 15 dk içinde değer içine dönüş → red. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor."
   }
  ],
- "updated_utc3": "2027-01-01T06:35:07+03:00"
+ "updated_utc3": "2027-01-01T07:45:59+03:00"
 }
