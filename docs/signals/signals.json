@@ -5086,7 +5086,86 @@
    "mechanism": "Kenarın altında yeni satıcı bulunmadı; pasif alıcılar agresif satışı emdi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (21:28, bilgi — işlem değil)\n• B Değer kenarı testi SONUÇ: bugünkü VAL 49075 probu (21:16–21:21, dip 48999.2 = −%0.15) → \"red\": 15 dk içinde değere döndü, fiyat 49087.8 (dipten +%0.18). Mekanizma: kenarın altında yeni satıcı bulunmadı, açık artırma fiyatı reddetti. Kanıt: veri birikiyor. (Not: bugünkü VAL yeniden hesapta 49025'e indi.)\n• Emilim · responsif: 21:20 5dk vadeli net taker Δ −426.7 BTC (~$20.9M, ≈7.7× 24s medyan ~55 BTC) ama bar içi fiyat +%0.01 (49019.8→49025.2), VAL bölgesinde; OI 15dk +%0.35 (yeni short girdi, fiyatı itemedi). Mekanizma: pasif alıcılar agresif satışı emdi; fiyat yukarı giderse bu shortlar tuzağa düşebilir (tuzak eşiği %0.20 geri dönüş henüz yok: %0.18). Kanıt: veri birikiyor (n=0).\n• 21:14 emilim 49111.8 satış duvarı sonucu: sonrasında fiyat −%0.18 (geçilmedi). Kanıt: TB-28 emilim %50 vs kontrol %37 (n=2, anlamsız).\n• Orta duvar kırıldı (Oracle 21:19–21:21): 49037.9 vadeli alış 40.6 BTC (~$2.0M), 26.1 BTC işlem görüp yendi · trader_type belirsiz. Mekanizma: agresif satış pasif alışı tüketti. Kanıt: TB-28 kırıldı %50 vs %39 (n=12, anlamsız).\n• Blöfler 21:22–21:28: en büyüğü 21:24 49053.8 vadeli alış 101 BTC (~$5.0M) hiç dokunulmadan çekildi; ayrıca 49140.5 satış 51.8, 48944.5 alış 48.5, 48980.4 alış 46.9, 49075.6 satış 44.5 BTC. Kanıt: TB-28 blöf %53 vs %34 (n=17, anlamsız).\n• Squeeze: short 67.8 \"yaklasiyor\" (değişmedi), long 42.7 normal. Balina: none.\n🧪 TEST: T2 LONG (VAL reddi) atlandı — stop %0.30'a genişletilince (48940.5) en yakın POC 49112.5 hedefi <1R.\nAna defter: işlem yok. Bilgi amaçlıdır, tavsiye değildir."
+  },
+  {
+   "time_ms": 1798828718030,
+   "time_utc3": "2027-01-01T21:38:12+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C Orta duvar"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49070.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (21:38, bilgi — işlem değil)\n• Orta duvar · tutuyor (Oracle 21:33): 49107.1 vadeli SATIŞ 42.5 BTC (~$2.09M), 1.12 BTC işlem görüp (%3) geçilmedi, fiyattan +%0.07 yukarıda; sonrasında fiyat 49109 → 49070.5 (−%0.08). trader_type: belirsiz. Mekanizma: pasif satıcı 49100 üstünü savunuyor. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\n• Orta duvar · tutuyor (Oracle 21:37): 49008.7 vadeli ALIŞ 42 BTC (~$2.06M), 8 kez yenilendi, işlem yok, fiyattan −%0.13 aşağıda. trader_type: belirsiz. Mekanizma: pasif alıcı 49000 bölgesini (21:22 dibi 48999.2) savunuyor. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\n• Sıkışmış short (tuzak) okuması (21:31): VAL altına OI 15dk +%0.41 ile itildi, fiyat dipten +%0.216 döndü (48999.2→49105.1) ve 15dk değer içinde kapandı. Şimdi zayıfladı: fiyat 49070.5 (dipten +%0.146), short likidasyonu 0 (teyit yok), OI 15dk +%0.36. Mekanizma: geç girenler fiyat yukarı giderse stoplarıyla yakıt olur. Kanıt: veri birikiyor (n=0).\n• Agresyon (A eşiğine yakın, tetiklenmedi): 21:25 5dk Δ +231.1 BTC (≈4.2× medyan) ama hareket +%0.14 (eşik %0.15). Kanıt: veri birikiyor.\n• Blöf: 21:30 49173.6 vadeli satış 71.7 BTC (~$3.5M), dokunulmadan çekildi. Kanıt: TB-28 blöf %53, kontrol %34 (n=17, anlamlı değil).\n• Squeeze: short 66.7 \"yaklaşıyor\" (değişmedi), long 44.0 normal. Balina: sinyal yok.\n🧪 TEST: T5 SHORT (49107.1 tutuyor satış duvarı, %0.07 uzakta) atlandı. Stop %0.30'a genişletilince (49217.7) sıradaki VP seviyesi (4s POC 49062.5 / VAL 49025) 1R'nin altında kalıyor.\nAna defter: işlem yok, açık işlem yok. Bilgi amaçlıdır, tavsiye değildir.",
+   "tier": "orta",
+   "label": "tutuyor",
+   "refills": 0,
+   "id": "AKIS-20270101-2138-C1",
+   "type": "wall_new",
+   "setup_name": "Akış haberi · orta duvar tutuyor",
+   "side": "ask",
+   "btc": 42.5,
+   "usd": 2090000,
+   "x_median": null,
+   "dist_pct": 0.075,
+   "traded_pct": 2.6,
+   "remaining_pct": null,
+   "trigger_values": {
+    "px": 49107.1,
+    "peak_btc": 42.5,
+    "traded_btc": 1.12
+   },
+   "mechanism": "Pasif satıcı 49100 üstünü savunuyor."
+  },
+  {
+   "time_ms": 1798828718030,
+   "time_utc3": "2027-01-01T21:38:12+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C Orta duvar"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49070.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "(aynı Akış haberi — yukarıdaki mesaj)",
+   "tier": "orta",
+   "label": "tutuyor",
+   "refills": 8,
+   "id": "AKIS-20270101-2138-C2",
+   "type": "wall_new",
+   "setup_name": "Akış haberi · orta duvar tutuyor",
+   "side": "bid",
+   "btc": 42,
+   "usd": 2060000,
+   "x_median": null,
+   "dist_pct": -0.126,
+   "traded_pct": 0,
+   "remaining_pct": null,
+   "trigger_values": {
+    "px": 49008.7,
+    "peak_btc": 42,
+    "traded_btc": 0,
+    "refills": 8
+   },
+   "mechanism": "Pasif alıcı 49000 bölgesini savunuyor."
   }
  ],
- "updated_utc3": "2027-01-01T21:29:31+03:00"
+ "updated_utc3": "2027-01-01T21:38:41+03:00"
 }
