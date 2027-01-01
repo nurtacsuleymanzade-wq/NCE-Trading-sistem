@@ -2567,7 +2567,35 @@
    "mechanism": "VAH üstünde pasif alıcı katmanı; sonucu ölçülecek.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta duvar — yeni: 49320 bid ~231.8 BTC ($11.4M, 5.3× medyan, ≥5× ve ≥20 BTC eşiği), fiyatın %0.022 altında, 49310 büyük duvarının hemen üstünde. Tüccar tipi: belirsiz. Mekanizma: VAH üstünde pasif alıcılar katman katman dizildi; sonucu (emilim/blöf) sonraki turlarda ölçülecek. Kanıt: veri birikiyor."
+  },
+  {
+   "id": "AGGR-L-20270101-1050",
+   "time_ms": 1798790280000,
+   "time_utc3": "2027-01-01T10:58:00+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49406.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "fut_delta_5m_btc": 203.7,
+    "median_abs_delta_btc": 64.1,
+    "x_median": 3.18,
+    "move_pct": 0.157,
+    "bar_open": 49359.1,
+    "bar_close": 49436.8,
+    "next_vp_level": 49476.7,
+    "plus_025": 49528.9,
+    "live_script_strength": 0.31
+   },
+   "mechanism": "Agresif market emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL)\n• Agresyon patlaması · LONG · inisiyatif: 10:50 5dk vadeli mumu net taker Δ +203.7 BTC (~$10.06M), 24s medyan |Δ| 64.1 BTC → 3.2× (eşik ≥2×); fiyat 49359.1→49436.8 (+%0.157, eşik ≥%0.15). Karşı ask duvarları yendi/çekildi (spot ask 49457.9 kırıldı, vadeli ask 49458/49442/49474 blöf). Sonrası: 10:55 mumu Δ −58.6 BTC, fiyat 49406.9; 5dk/15dk CVD ayı uyumsuzluğu (fiyat HH, CVD LH). Önde: gün yükseği 49476.7 (+%0.14), +%0.25 = 49528.9. aggr_reach_live.py şu anki pencerede aktif patlama görmedi (güç 0.31×), bu yüzden bu patlamanın kovası için ölçülmüş hedef oranı yok → veri birikiyor. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık o sıklıkta ulaştı (tüm patlamalar→sonraki HVN %36.8, ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil, aralık genişlemesini ölçer — kanıt en iyi ihtimalle zayıf.\nMekanizma: agresif market emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketti.\nBağlam: fiyat bugünkü VAH 49325 üstünde (kabul ediliyor), 49310 bid duvarı (~$25.7M, 12.1× medyan) izleniyor; Kabul+kırılım LONG için 11:00 15dk kapanışı 49325 üstü + OI artışı bekleniyor (OI 15dk +%0.069)."
   }
  ],
- "updated_utc3": "2027-01-01T10:46:25+03:00"
+ "updated_utc3": "2027-01-01T10:58:51+03:00"
 }
