@@ -3295,7 +3295,34 @@
    "mechanism": "Yeni pozisyon açan agresif satıcılar defteri tüketiyor.",
    "evidence": "veri birikiyor",
    "text_tr": "🧪 TEST SHORT · T3 \"TEST Agresyon takibi\" · inisiyatif\nGiriş 49273.6 (piyasa), stop 49426.7 (patlama başlangıcı, %0.311), hedef 49027.2 (−%0.5). Hedefte 1.61R brüt, ücret sonrası 1.29R.\nTetikler: 5dk Δ −1107.6 BTC (20.2× medyan), hareket −%0.291, OI 15dk +%0.196.\nYakın duvarlar: 49310 alış 463 BTC (~9–10×) KIRILDI 15:47 (Oracle); yakında ≥10× takipli duvar yok; Oracle 49300 satış 145 BTC blöf, 49264/49275.8 satış kırıldı.\nMekanizma: yeni pozisyon açan agresif satıcılar defteri tüketiyor.\nKanıt: veri birikiyor (n=0). Test işlemi sadece ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
+  },
+  {
+   "id": "LVL-49400-kabul-20270101-1601",
+   "time_ms": 1798808523841,
+   "time_utc3": "2027-01-01T16:01:00+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49392.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49400,
+   "kind": "kabul",
+   "ref_id": "LVL-49400-probe-20270101-1550",
+   "trigger_values": {
+    "close_15m_1545": 49361.8,
+    "beyond_pct": -0.078,
+    "low": 49241.8,
+    "fut_delta_5m_1555": 36.7,
+    "oi_chg_15m_pct": 0.652
+   },
+   "mechanism": "Kenar altında kapanış kabul, ama devam yok; 49400 üstü kapanış tuzağa çevirir.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (16:01 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı sonucu · 4s VAL 49400 (15:50 probu): KABUL, ama zayıf. 15:45–16:00 15dk kapanışı ~49361.8, kenarın %0.08 altında. Dip 49241.8. Şimdi 49392.5; fiyat kenarın hemen altına geri geldi (kapanıştan +%0.06, dipten +%0.31).\n  Son 5dk vadeli Δ +36.7 BTC (alış), OI 15dk +%0.65 (yeni pozisyon). Footprint 16:00 PLAIN_MOM_15m short verdi.\n  Tüccar tipi: belirsiz. Tuzak ölçütüne yakın (OI ≥%0.3 ve dönüş ≥%0.2 ✓), ama fiyat 49400 üstüne, değerin içine dönmedi.\n  Mekanizma: kenarın altında kapanış kabul sayılır, ama devam gelmedi. 49400 üstünde kapanış olursa aşağı itenler tuzağa düşmüş olur. Kanıt: veri birikiyor"
   }
  ],
- "updated_utc3": "2027-01-01T15:51:01+03:00"
+ "updated_utc3": "2027-01-01T16:02:03+03:00"
 }
