@@ -2938,7 +2938,93 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🔴 İşlem kapandı — STOP (kağıt)\nT20270101-1234-KK-L LONG · Kabul + kırılım · trader tipi: belirsiz\nGiriş 49501 → çıkış 49420 (13:26 1m dip 49418 stopu gördü)\nSonuç: −1R brüt, ücret sonrası −1.61R (%0.10 ücret = 0.61R)\nToplam: 4 işlem, net −2.49R\nKabul + kırılım kaydı: 4 işlemde 1 kazanç (veri birikiyor, n=4)\nYakın duvarlar: ≥10× izlenen duvar yok; kitapta ≥5× seviye yok\nMekanizma: Yeni değer (4s VAH üstü) kabul görmedi: 49589.5 gün yükseği reddedildi, agresif satış (13:15 Δ −42.7, 13:20 Δ −87.9) fiyatı değerin içine geri itti."
+  },
+  {
+   "time_ms": 1798801301293,
+   "time_utc3": "2027-01-01T14:01:00+03:00",
+   "direction": "long",
+   "combo_groups": [],
+   "price": 49562.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (14:01 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı testi · gün yükseği 49589.5: 49627.7'ye uzandı (+%0.077). Prob sırasında 13:55 5m vadeli Δ +155.7 BTC (~2.6× medyan), 14:00 barı +88.5 BTC, OI 15dk +%0.10. Sonuç (kabul/red) sonraki turda verilecek. Tüccar tipi: inisiyatif (5 bar net Δ +202.7 BTC, 13:35'ten beri +%0.21, Oracle spot satış duvarı 49591.6 kırıldı, 8.6 BTC'nin 7.3'ü işlem gördü). Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor\n• Değer kenarı testi · 4s VAH 49525: 13:45–14:00 15dk kapanışı 49560 (+%0.07) seviyenin üstünde, yani kabul. Fiyat 49562.5. Mekanizma: yeni katılımcılar fiyatı değer alanının üstünde kabul ediyor. Kanıt: veri birikiyor\n• Orta duvar (yeni) · vadeli alış 49550: defterde ~254 BTC (10 USD kova, $12.58M, 7.4× medyan; Oracle tepe 113.5 BTC), fiyata −%0.015 uzaklıkta. Oracle etiketi \"tutuyor\": işlem gören 0 BTC, refill 0. Tüccar tipi: belirsiz. Mekanizma: geri çekilmede büyük pasif alıcı seviyeyi savunuyor. Kanıt (TB-28 tutuyor): %57, kontrol %59, n=14, anlamlı değil\n• Agresyon patlaması yok: 13:55 barında Δ 2.6× medyan ama bar içi hareket +%0.11 (eşik %0.15).\n🧪 TEST: T1 (4s VAH üstünde 15dk kapanış, OI +%0.10, Δ +155.7) ve T5 (49550 tutuyor duvarı) tetiklendi, ikisi de açılmadı. Sıradaki VP seviyesi önceki gün VAL 49675 (+%0.23). Min %0.30 stop ile hedefin ≥49761 olması gerekiyor, yani 1.0R net sağlanmıyor. Ana defterde işlem yok.",
+   "id": "LVL-dayhigh-probe-49589-20270101-1401",
+   "type": "level_test",
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "trader_type": "inisiyatif",
+   "level": 49589.5,
+   "kind": "probe",
+   "trigger_values": {
+    "probe_high": 49627.7,
+    "through_pct": 0.077,
+    "fut_delta_5m_1355_btc": 155.7,
+    "fut_delta_5m_1400_forming": 88.5,
+    "oi_chg_15m_pct": 0.1
+   },
+   "mechanism": "Değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798801301293,
+   "time_utc3": "2027-01-01T14:01:00+03:00",
+   "direction": "long",
+   "combo_groups": [],
+   "price": 49562.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (14:01 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı testi · gün yükseği 49589.5: 49627.7'ye uzandı (+%0.077). Prob sırasında 13:55 5m vadeli Δ +155.7 BTC (~2.6× medyan), 14:00 barı +88.5 BTC, OI 15dk +%0.10. Sonuç (kabul/red) sonraki turda verilecek. Tüccar tipi: inisiyatif (5 bar net Δ +202.7 BTC, 13:35'ten beri +%0.21, Oracle spot satış duvarı 49591.6 kırıldı, 8.6 BTC'nin 7.3'ü işlem gördü). Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor\n• Değer kenarı testi · 4s VAH 49525: 13:45–14:00 15dk kapanışı 49560 (+%0.07) seviyenin üstünde, yani kabul. Fiyat 49562.5. Mekanizma: yeni katılımcılar fiyatı değer alanının üstünde kabul ediyor. Kanıt: veri birikiyor\n• Orta duvar (yeni) · vadeli alış 49550: defterde ~254 BTC (10 USD kova, $12.58M, 7.4× medyan; Oracle tepe 113.5 BTC), fiyata −%0.015 uzaklıkta. Oracle etiketi \"tutuyor\": işlem gören 0 BTC, refill 0. Tüccar tipi: belirsiz. Mekanizma: geri çekilmede büyük pasif alıcı seviyeyi savunuyor. Kanıt (TB-28 tutuyor): %57, kontrol %59, n=14, anlamlı değil\n• Agresyon patlaması yok: 13:55 barında Δ 2.6× medyan ama bar içi hareket +%0.11 (eşik %0.15).\n🧪 TEST: T1 (4s VAH üstünde 15dk kapanış, OI +%0.10, Δ +155.7) ve T5 (49550 tutuyor duvarı) tetiklendi, ikisi de açılmadı. Sıradaki VP seviyesi önceki gün VAL 49675 (+%0.23). Min %0.30 stop ile hedefin ≥49761 olması gerekiyor, yani 1.0R net sağlanmıyor. Ana defterde işlem yok.",
+   "id": "LVL-4hVAH-kabul-49525-20270101-1401",
+   "type": "level_test",
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "trader_type": "inisiyatif",
+   "level": 49525,
+   "kind": "kabul",
+   "trigger_values": {
+    "close_15m_1345": 49560,
+    "through_pct": 0.07,
+    "oi_chg_15m_pct": 0.1
+   },
+   "mechanism": "Yeni katılımcılar fiyatı değer alanının üstünde kabul ediyor.",
+   "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798801301293,
+   "time_utc3": "2027-01-01T14:01:00+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "price": 49562.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (14:01 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı testi · gün yükseği 49589.5: 49627.7'ye uzandı (+%0.077). Prob sırasında 13:55 5m vadeli Δ +155.7 BTC (~2.6× medyan), 14:00 barı +88.5 BTC, OI 15dk +%0.10. Sonuç (kabul/red) sonraki turda verilecek. Tüccar tipi: inisiyatif (5 bar net Δ +202.7 BTC, 13:35'ten beri +%0.21, Oracle spot satış duvarı 49591.6 kırıldı, 8.6 BTC'nin 7.3'ü işlem gördü). Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor\n• Değer kenarı testi · 4s VAH 49525: 13:45–14:00 15dk kapanışı 49560 (+%0.07) seviyenin üstünde, yani kabul. Fiyat 49562.5. Mekanizma: yeni katılımcılar fiyatı değer alanının üstünde kabul ediyor. Kanıt: veri birikiyor\n• Orta duvar (yeni) · vadeli alış 49550: defterde ~254 BTC (10 USD kova, $12.58M, 7.4× medyan; Oracle tepe 113.5 BTC), fiyata −%0.015 uzaklıkta. Oracle etiketi \"tutuyor\": işlem gören 0 BTC, refill 0. Tüccar tipi: belirsiz. Mekanizma: geri çekilmede büyük pasif alıcı seviyeyi savunuyor. Kanıt (TB-28 tutuyor): %57, kontrol %59, n=14, anlamlı değil\n• Agresyon patlaması yok: 13:55 barında Δ 2.6× medyan ama bar içi hareket +%0.11 (eşik %0.15).\n🧪 TEST: T1 (4s VAH üstünde 15dk kapanış, OI +%0.10, Δ +155.7) ve T5 (49550 tutuyor duvarı) tetiklendi, ikisi de açılmadı. Sıradaki VP seviyesi önceki gün VAL 49675 (+%0.23). Min %0.30 stop ile hedefin ≥49761 olması gerekiyor, yani 1.0R net sağlanmıyor. Ana defterde işlem yok.",
+   "id": "WALL-orta-bid-49550-20270101-1401",
+   "type": "wall_new",
+   "setup_name": "Akış haberi C: Orta duvar",
+   "trader_type": "belirsiz",
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 254,
+   "usd": 12580000,
+   "x_median": 7.4,
+   "dist_pct": -0.015,
+   "traded_pct": 0,
+   "remaining_pct": 100,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "oracle_peak_btc": 113.5,
+    "oracle_traded_btc": 0
+   },
+   "mechanism": "Geri çekilmede büyük pasif alıcı seviyeyi savunuyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   }
   }
  ],
- "updated_utc3": "2027-01-01T13:27:28+03:00"
+ "updated_utc3": "2027-01-01T14:01:42+03:00"
 }
