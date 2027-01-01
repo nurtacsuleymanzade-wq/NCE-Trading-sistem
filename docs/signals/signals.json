@@ -6750,7 +6750,69 @@
    "evidence": "veri birikiyor",
    "book": "test",
    "text_tr": "🧪 TEST LONG — TEST Agresyon takibi (sadece ölçüm için; ana kurallardan gevşek, öneri değil)\nİşlemci tipi: inisiyatif (Δ 4.4× medyan, +%0.15, 47668–47736 spot satışlar kırıldı).\nGiriş 47790.8, stop 47647.4 (%0.30 asgariye genişletildi; patlama kökeni 47742.9), hedef 48029.8 (+%0.5). Brüt 1.67R, ücret sonrası 1.33R.\nTetik: 00:55 5m barında vadeli Δ +216.6 BTC (medyan 49.3) ve 47742.9→47815.7 (+%0.152); OI 15dk +%0.036 (>0), taker 1.38.\nDuvarlar: ≥10× takipli duvar yok (defter kovaları ≤2.3×); Oracle 00:56–00:58: 47668.1/47704.1/47736.2 spot satışlar kırıldı (alıcı yedi); T2 açık.\nMekanizma: yeni pozisyonlu agresif alışlar defteri tüketiyor. Kanıt: bu grupta veri birikiyor (n=0). TEST toplamı: 7 kapanış, −0.13R; açık: T2 LONG 47757.3."
+  },
+  {
+   "time_ms": 1798841580000,
+   "time_utc3": "2027-01-02T01:13:00+03:00",
+   "price": 47694.3,
+   "id": "AKIS-20270102-0113-A",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "bar_0100_fut_delta_btc": -109.1,
+    "median_abs_delta_btc": 49.3,
+    "delta_mult": 2.2,
+    "bar_0100_move_pct": -0.18,
+    "live_strength_mult": 0.74
+   },
+   "mechanism": "Agresif satışlar defteri pasif alıştan hızlı tüketti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi\n• A Agresyon patlaması SHORT (01:00 5m barı): vadeli Δ −109.1 BTC (~$5.2M) = 2.2× medyan (49.3), 47815.7→47731.1 (−%0.18). Sonrası: şimdi 47694.3 (−%0.08 daha). İşlemci tipi: belirsiz (karşı alış duvarları yenmedi, blöf ile çekildi). 01:13 canlı ölçüm: patlama yok (0.74×, −%0.154 zayıf deltayla) → hedef oranları bu bara uygulanmıyor: veri birikiyor. Mekanizma: agresif satışlar defteri pasif alıştan hızlı tüketti. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık o sıklıkta ulaştı (tüm patlamalar sıradaki HVN %36.8, ters %38.9), %0.10 ücret sonrası tüm gruplar net negatif; güç yön değil aralık genişlemesi ölçüyor, kanıt en iyi ihtimalle zayıf."
+  },
+  {
+   "time_ms": 1798841580000,
+   "time_utc3": "2027-01-02T01:13:00+03:00",
+   "price": 47694.3,
+   "id": "AKIS-20270102-0113-C",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 71.9,
+   "usd": 3440000,
+   "x_median": null,
+   "dist_pct": 0.13,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "bid_47755_7": 71.9,
+    "bid_47701_3": 45.7,
+    "bid_47670_1": 44.5,
+    "bid_47721_1": 42.1,
+    "ask_spot_47769": 53.2,
+    "ask_47841_1": 44.4
+   },
+   "mechanism": "Görünen duvarlar vurulmadan çekildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi\n• C Oracle duvar sonuçları (hepsi BLÖF, işlem görmeden çekildi): vadeli alışlar 47755.7 (71.9 BTC, ~$3.4M), 47701.3 (45.7), 47670.1 (44.5), 47721.1 (42.1), 47751.9 (41.8), 47749.5 (41.6); satışlar: spot 47769 (53.2 BTC), vadeli 47841.1 (44.4). ×medyan kova ölçümünde görünmedi (defter ≤1.9×). Tutuyor: vadeli alış 47704.6 27.5 BTC (1 refill), vadeli satış 47812.8 30.6 BTC (1 refill). İşlemci tipi: belirsiz. Mekanizma: görünen duvarlar vurulmadan çekiliyor, gerçek niyet yok; fiyat 47705–47813 tutuyor duvarları arasında sıkışık. Kanıt (TB-28): blöf %53 vs %34, n=17; tutuyor %57 vs %59, n=14 — anlamlı değil."
   }
  ],
- "updated_utc3": "2027-01-02T01:01:39+03:00"
+ "updated_utc3": "2027-01-02T01:13:11+03:00"
 }
