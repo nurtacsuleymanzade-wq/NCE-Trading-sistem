@@ -6312,7 +6312,172 @@
    },
    "text_tr": "🧪 TEST LONG kapandı (stop) — TEST Tükenme dönüşü (T4)\nGiriş 48409.4 → çıkış 48264.2 (stop, 00:16–00:18). Sonuç −1R brüt, ücret sonrası −1.33R. En yüksek 48475 (hedef 49062.5'e ulaşmadı).\nFiyat 47841.4'e kadar indi; şimdi 47934.5. Long likidasyon 60dk 1.88 M$.\nTEST defteri toplamı: −0.13R (7 işlem, 3 kazanç). T4 kaydı: 0/1 kazanç.\nDuvarlar: ≥10× takipli duvar yok; Oracle: 48785.0 vadeli satış 26.1 BTC tutuyor (6 refill)\nMekanizma: Tükenme okuması yanlış çıktı: yeni bir satış/likidasyon dalgası 48304 dibini kırdı.\nKanıt: veri birikiyor (T4 n=1; TEST defteri n=7, kontrol: kazanç oranı 3/7)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.",
    "book": "test"
+  },
+  {
+   "time_ms": 1798838767046,
+   "time_utc3": "2027-01-02T00:25:45+03:00",
+   "price": 47792.3,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:15 5m barı): vadeli Δ −1986.1 BTC (~95 M$), 24s medyanın ≈41×'i (eşik 2×), fiyat 48410→47938.8 (−%0.97, eşik %0.15); ardından 00:20 barı Δ −384.5 BTC (≈8×). OI 15dk −%0.79, long likidasyon 60dk 2.12 M$ → zorunlu long kapanışı (likidasyon kaskadı). Trader tipi: inisiyatif. aggr_reach_live hata verdi (UnboundLocalError) → hedef oranları: veri birikiyor. TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: likidasyon ve stop emirleri piyasa satışına dönüşüp defteri boşalttı.\n• Değer kenarı testi: gün dibi 48304.4 ve 4s VAL 48300 altı; yeni dip 47653.2 (−%1.35). 00:15–00:30 15dk kapanışı bekleniyor (kabul/red sonraki haberde). OI düşüşü ve likidasyonlar sürüyor. Trader tipi: inisiyatif. Mekanizma: dipteki stoplar zincirleme tetiklendi. Kanıt: veri birikiyor.\n• Orta duvarlar (Oracle, vadeli) TUTUYOR: alış 47894.9 (44.4 BTC ≈2.13 M$, işlem 0) ve alış 47916.5 (32.4 BTC ≈1.55 M$, 1 refill) — fiyat şimdi %0.21–0.26 altlarında (etiket 00:21–00:24); satış 47982.4 (30.9 BTC ≈1.48 M$) fiyatın +%0.40 üstünde. Ayrıca 48618.0'da büyük vadeli satış 373.3 BTC (≈18.1 M$) tutuyor, +%1.7 (±%1 takip bandı dışı). Trader tipi: responsif. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [
+    "A Agresyon patlaması"
+   ],
+   "id": "AKIS-20270102-0025-A1",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Akış haberi · agresyon patlaması",
+   "trader_type": "inisiyatif",
+   "trigger_values": {
+    "bar": 15,
+    "delta_btc": -1986.1,
+    "x_median": 41.0,
+    "move_pct": -0.97,
+    "next_bar_delta_btc": -384.5,
+    "oi_chg_15m_pct": -0.794,
+    "long_liq_60m_usd": 2116474,
+    "aggr_reach_error": 1
+   },
+   "mechanism": "Likidasyon ve stoplar piyasa satışına dönüşüp defteri boşalttı.",
+   "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798838767046,
+   "time_utc3": "2027-01-02T00:25:45+03:00",
+   "price": 47792.3,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:15 5m barı): vadeli Δ −1986.1 BTC (~95 M$), 24s medyanın ≈41×'i (eşik 2×), fiyat 48410→47938.8 (−%0.97, eşik %0.15); ardından 00:20 barı Δ −384.5 BTC (≈8×). OI 15dk −%0.79, long likidasyon 60dk 2.12 M$ → zorunlu long kapanışı (likidasyon kaskadı). Trader tipi: inisiyatif. aggr_reach_live hata verdi (UnboundLocalError) → hedef oranları: veri birikiyor. TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: likidasyon ve stop emirleri piyasa satışına dönüşüp defteri boşalttı.\n• Değer kenarı testi: gün dibi 48304.4 ve 4s VAL 48300 altı; yeni dip 47653.2 (−%1.35). 00:15–00:30 15dk kapanışı bekleniyor (kabul/red sonraki haberde). OI düşüşü ve likidasyonlar sürüyor. Trader tipi: inisiyatif. Mekanizma: dipteki stoplar zincirleme tetiklendi. Kanıt: veri birikiyor.\n• Orta duvarlar (Oracle, vadeli) TUTUYOR: alış 47894.9 (44.4 BTC ≈2.13 M$, işlem 0) ve alış 47916.5 (32.4 BTC ≈1.55 M$, 1 refill) — fiyat şimdi %0.21–0.26 altlarında (etiket 00:21–00:24); satış 47982.4 (30.9 BTC ≈1.48 M$) fiyatın +%0.40 üstünde. Ayrıca 48618.0'da büyük vadeli satış 373.3 BTC (≈18.1 M$) tutuyor, +%1.7 (±%1 takip bandı dışı). Trader tipi: responsif. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [
+    "B Değer kenarı testi"
+   ],
+   "id": "AKIS-20270102-0025-B1",
+   "type": "level_test",
+   "kind": "probe",
+   "level": 48300,
+   "direction": "short",
+   "setup_name": "Akış haberi · değer kenarı testi",
+   "trader_type": "inisiyatif",
+   "trigger_values": {
+    "day_low_prev": 48304.4,
+    "val_4h": 48300,
+    "low": 47653.2,
+    "beyond_pct": 1.35,
+    "oi_chg_15m_pct": -0.794
+   },
+   "mechanism": "Dipteki stoplar zincirleme tetiklendi.",
+   "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798838767046,
+   "time_utc3": "2027-01-02T00:25:45+03:00",
+   "price": 47792.3,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:15 5m barı): vadeli Δ −1986.1 BTC (~95 M$), 24s medyanın ≈41×'i (eşik 2×), fiyat 48410→47938.8 (−%0.97, eşik %0.15); ardından 00:20 barı Δ −384.5 BTC (≈8×). OI 15dk −%0.79, long likidasyon 60dk 2.12 M$ → zorunlu long kapanışı (likidasyon kaskadı). Trader tipi: inisiyatif. aggr_reach_live hata verdi (UnboundLocalError) → hedef oranları: veri birikiyor. TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: likidasyon ve stop emirleri piyasa satışına dönüşüp defteri boşalttı.\n• Değer kenarı testi: gün dibi 48304.4 ve 4s VAL 48300 altı; yeni dip 47653.2 (−%1.35). 00:15–00:30 15dk kapanışı bekleniyor (kabul/red sonraki haberde). OI düşüşü ve likidasyonlar sürüyor. Trader tipi: inisiyatif. Mekanizma: dipteki stoplar zincirleme tetiklendi. Kanıt: veri birikiyor.\n• Orta duvarlar (Oracle, vadeli) TUTUYOR: alış 47894.9 (44.4 BTC ≈2.13 M$, işlem 0) ve alış 47916.5 (32.4 BTC ≈1.55 M$, 1 refill) — fiyat şimdi %0.21–0.26 altlarında (etiket 00:21–00:24); satış 47982.4 (30.9 BTC ≈1.48 M$) fiyatın +%0.40 üstünde. Ayrıca 48618.0'da büyük vadeli satış 373.3 BTC (≈18.1 M$) tutuyor, +%1.7 (±%1 takip bandı dışı). Trader tipi: responsif. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "id": "AKIS-20270102-0025-C1",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "trader_type": "responsif",
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 44.4,
+   "usd": 2126534,
+   "x_median": null,
+   "dist_pct": 0.215,
+   "traded_pct": 0,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 47894.9,
+    "peak_btc": 44.4
+   },
+   "mechanism": "Pasif emir seviyeyi savunuyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798838767046,
+   "time_utc3": "2027-01-02T00:25:45+03:00",
+   "price": 47792.3,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:15 5m barı): vadeli Δ −1986.1 BTC (~95 M$), 24s medyanın ≈41×'i (eşik 2×), fiyat 48410→47938.8 (−%0.97, eşik %0.15); ardından 00:20 barı Δ −384.5 BTC (≈8×). OI 15dk −%0.79, long likidasyon 60dk 2.12 M$ → zorunlu long kapanışı (likidasyon kaskadı). Trader tipi: inisiyatif. aggr_reach_live hata verdi (UnboundLocalError) → hedef oranları: veri birikiyor. TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: likidasyon ve stop emirleri piyasa satışına dönüşüp defteri boşalttı.\n• Değer kenarı testi: gün dibi 48304.4 ve 4s VAL 48300 altı; yeni dip 47653.2 (−%1.35). 00:15–00:30 15dk kapanışı bekleniyor (kabul/red sonraki haberde). OI düşüşü ve likidasyonlar sürüyor. Trader tipi: inisiyatif. Mekanizma: dipteki stoplar zincirleme tetiklendi. Kanıt: veri birikiyor.\n• Orta duvarlar (Oracle, vadeli) TUTUYOR: alış 47894.9 (44.4 BTC ≈2.13 M$, işlem 0) ve alış 47916.5 (32.4 BTC ≈1.55 M$, 1 refill) — fiyat şimdi %0.21–0.26 altlarında (etiket 00:21–00:24); satış 47982.4 (30.9 BTC ≈1.48 M$) fiyatın +%0.40 üstünde. Ayrıca 48618.0'da büyük vadeli satış 373.3 BTC (≈18.1 M$) tutuyor, +%1.7 (±%1 takip bandı dışı). Trader tipi: responsif. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "id": "AKIS-20270102-0025-C2",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "trader_type": "responsif",
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 32.4,
+   "usd": 1552495,
+   "x_median": null,
+   "dist_pct": 0.26,
+   "traded_pct": 0,
+   "remaining_pct": null,
+   "refills": 1,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 47916.5,
+    "peak_btc": 32.4
+   },
+   "mechanism": "Pasif emir seviyeyi savunuyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798838767046,
+   "time_utc3": "2027-01-02T00:25:45+03:00",
+   "price": 47792.3,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (00:15 5m barı): vadeli Δ −1986.1 BTC (~95 M$), 24s medyanın ≈41×'i (eşik 2×), fiyat 48410→47938.8 (−%0.97, eşik %0.15); ardından 00:20 barı Δ −384.5 BTC (≈8×). OI 15dk −%0.79, long likidasyon 60dk 2.12 M$ → zorunlu long kapanışı (likidasyon kaskadı). Trader tipi: inisiyatif. aggr_reach_live hata verdi (UnboundLocalError) → hedef oranları: veri birikiyor. TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: likidasyon ve stop emirleri piyasa satışına dönüşüp defteri boşalttı.\n• Değer kenarı testi: gün dibi 48304.4 ve 4s VAL 48300 altı; yeni dip 47653.2 (−%1.35). 00:15–00:30 15dk kapanışı bekleniyor (kabul/red sonraki haberde). OI düşüşü ve likidasyonlar sürüyor. Trader tipi: inisiyatif. Mekanizma: dipteki stoplar zincirleme tetiklendi. Kanıt: veri birikiyor.\n• Orta duvarlar (Oracle, vadeli) TUTUYOR: alış 47894.9 (44.4 BTC ≈2.13 M$, işlem 0) ve alış 47916.5 (32.4 BTC ≈1.55 M$, 1 refill) — fiyat şimdi %0.21–0.26 altlarında (etiket 00:21–00:24); satış 47982.4 (30.9 BTC ≈1.48 M$) fiyatın +%0.40 üstünde. Ayrıca 48618.0'da büyük vadeli satış 373.3 BTC (≈18.1 M$) tutuyor, +%1.7 (±%1 takip bandı dışı). Trader tipi: responsif. Kanıt (TB-28): tutuyor %57 vs kontrol %59, n=14, anlamlı değil.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "combo_groups": [],
+   "id": "AKIS-20270102-0025-C3",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "trader_type": "responsif",
+   "label": "tutuyor",
+   "side": "ask",
+   "btc": 30.9,
+   "usd": 1482656,
+   "x_median": null,
+   "dist_pct": 0.398,
+   "traded_pct": 0,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 47982.4,
+    "peak_btc": 30.9
+   },
+   "mechanism": "Pasif emir seviyeyi savunuyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   }
   }
  ],
- "updated_utc3": "2027-01-02T00:20:04+03:00"
+ "updated_utc3": "2027-01-02T00:26:07+03:00"
 }
