@@ -5937,7 +5937,189 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Orta satış duvarları KIRILDI (Oracle wall_forward, vadeli, 23:49, refill 0): satış 48911.1 (32.5 BTC ≈1.59 M$, işlem 5.5 BTC = %17) ve satış 48900.0 (30.7 BTC ≈1.50 M$, işlem 9.5 BTC = %31). × medyan: Oracle vermiyor. Fiyat şimdi 48932.3, iki seviyenin +%0.04–0.07 üstünde; 4s VAL 48875 üzerinde, bugünkü VAL 48975 altında. Trader tipi: belirsiz (son 5dk vadeli Δ −41.7 BTC hâlâ satış yönlü; OI 15dk +%0.005). Mekanizma: alıcılar satış savunmasını yedi/çekti, fiyat VAL 48975'e doğru geri test ediyor. Kanıt (TB-28): kırıldı %50 vs kontrol %39, n=12, anlamlı değil.\nAçık TEST SHORT (T1, 48907.7) stop 49054.4, hedef 48500 — değişiklik yok.\nBu bir bilgi akışıdır, işlem sinyali değildir."
+  },
+  {
+   "time_ms": 1798837577725,
+   "time_utc3": "2027-01-02T00:05:50+03:00",
+   "price": 48739.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (23:50 5m barı): vadeli Δ −658.6 BTC (~32.1 M$), 24s medyanın 13.6×'i (eşik 2×), fiyat −%0.35 (eşik %0.15). Kova S3, önde ince profil (LVN/boşluk). Trader tipi: inisiyatif (alış duvarları yendi), ama OI 15dk −%0.094 → yeni short değil long çıkışı. Hedefler (TB-35, 60dk): 48637.5 sıradaki VP: %25.3 vs kontrol %26.8, n=83, kanıt yok (mesafe uyarısı: %0.26 vs medyan %1.10); +%0.25 48641.8: %51.5 vs %47.8, n=103 (ters yön %64.1); gün dibi 48522 (240dk): %32.2 vs %26.8, n=59, zayıf. Sonrası: dip 48666.6 (hedeflere ulaşmadı), 23:55 barında +159 BTC tepki alımı, şimdi 48739.7 (+%0.09 patlama kapanışından). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: 4s VAL 48875 altı, dip 48666.6 (−%0.43). Sonuç KABUL: 23:45–00:00 15dk kapanışı 48834.4 < 48875. OI probe sırasında −%0.094, long likidasyon 60dk 315.6k$. Trader tipi: inisiyatif. Mekanizma: değer kenarında satıcılar kazandı, fiyat 4s değer altında kabul gördü. Kanıt: veri birikiyor.\n• Orta satış duvarları KIRILDI (Oracle, vadeli, 23:55–23:56, refill 0): 48718.9 (39.4 BTC ≈1.92 M$, işlem 45.6 BTC), 48730.2 (28.4 BTC ≈1.38 M$, işlem 10.5 BTC), 48743.1 (32.0 BTC ≈1.56 M$, işlem 13.5 BTC). Dipten tepki alımında yendiler; × medyan Oracle'da yok. Trader tipi: belirsiz. Kanıt (TB-28): kırıldı %50 vs %39, n=12, anlamlı değil.\nAçık TEST SHORT (T1, 48907.7): dip 48666.6, hedef 48500, stop 49054.4 — değişiklik yok.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "AKIS-20270102-0005-A1",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Akış haberi · agresyon patlaması",
+   "combo_groups": [
+    "A Agresyon patlaması"
+   ],
+   "trader_type": "inisiyatif",
+   "trigger_values": {
+    "bar": 2350,
+    "delta_btc": -658.6,
+    "x_median": 13.56,
+    "bucket_S": 3,
+    "move_pct": -0.349,
+    "oi_chg_15m_pct": -0.094,
+    "t_vp_48637_5_hit": 0.253,
+    "t_vp_n": 83,
+    "t_025_48641_8_hit": 0.515,
+    "t_025_n": 103,
+    "t_daylow_48522_hit": 0.322,
+    "t_daylow_n": 59,
+    "low_after": 48666.6
+   },
+   "mechanism": "Agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.253,
+    "n": 83,
+    "control": 0.268,
+    "level": "veri_birikiyor"
+   }
+  },
+  {
+   "time_ms": 1798837577725,
+   "time_utc3": "2027-01-02T00:05:50+03:00",
+   "price": 48739.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (23:50 5m barı): vadeli Δ −658.6 BTC (~32.1 M$), 24s medyanın 13.6×'i (eşik 2×), fiyat −%0.35 (eşik %0.15). Kova S3, önde ince profil (LVN/boşluk). Trader tipi: inisiyatif (alış duvarları yendi), ama OI 15dk −%0.094 → yeni short değil long çıkışı. Hedefler (TB-35, 60dk): 48637.5 sıradaki VP: %25.3 vs kontrol %26.8, n=83, kanıt yok (mesafe uyarısı: %0.26 vs medyan %1.10); +%0.25 48641.8: %51.5 vs %47.8, n=103 (ters yön %64.1); gün dibi 48522 (240dk): %32.2 vs %26.8, n=59, zayıf. Sonrası: dip 48666.6 (hedeflere ulaşmadı), 23:55 barında +159 BTC tepki alımı, şimdi 48739.7 (+%0.09 patlama kapanışından). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: 4s VAL 48875 altı, dip 48666.6 (−%0.43). Sonuç KABUL: 23:45–00:00 15dk kapanışı 48834.4 < 48875. OI probe sırasında −%0.094, long likidasyon 60dk 315.6k$. Trader tipi: inisiyatif. Mekanizma: değer kenarında satıcılar kazandı, fiyat 4s değer altında kabul gördü. Kanıt: veri birikiyor.\n• Orta satış duvarları KIRILDI (Oracle, vadeli, 23:55–23:56, refill 0): 48718.9 (39.4 BTC ≈1.92 M$, işlem 45.6 BTC), 48730.2 (28.4 BTC ≈1.38 M$, işlem 10.5 BTC), 48743.1 (32.0 BTC ≈1.56 M$, işlem 13.5 BTC). Dipten tepki alımında yendiler; × medyan Oracle'da yok. Trader tipi: belirsiz. Kanıt (TB-28): kırıldı %50 vs %39, n=12, anlamlı değil.\nAçık TEST SHORT (T1, 48907.7): dip 48666.6, hedef 48500, stop 49054.4 — değişiklik yok.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "AKIS-20270102-0005-B1K",
+   "type": "level_test",
+   "kind": "kabul",
+   "level": 48875,
+   "direction": "short",
+   "setup_name": "Akış haberi · değer kenarı testi",
+   "combo_groups": [
+    "B Değer kenarı testi"
+   ],
+   "trader_type": "inisiyatif",
+   "trigger_values": {
+    "val_4h": 48875,
+    "low": 48666.6,
+    "beyond_pct": 0.43,
+    "close_15m_2345": 48834.4,
+    "oi_chg_15m_pct": -0.094,
+    "long_liq_60m_usd": 315589
+   },
+   "mechanism": "Değer kenarında satıcılar kazandı, fiyat 4s değer altında kabul gördü.",
+   "evidence": "veri birikiyor"
+  },
+  {
+   "time_ms": 1798837577725,
+   "time_utc3": "2027-01-02T00:05:50+03:00",
+   "price": 48739.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (23:50 5m barı): vadeli Δ −658.6 BTC (~32.1 M$), 24s medyanın 13.6×'i (eşik 2×), fiyat −%0.35 (eşik %0.15). Kova S3, önde ince profil (LVN/boşluk). Trader tipi: inisiyatif (alış duvarları yendi), ama OI 15dk −%0.094 → yeni short değil long çıkışı. Hedefler (TB-35, 60dk): 48637.5 sıradaki VP: %25.3 vs kontrol %26.8, n=83, kanıt yok (mesafe uyarısı: %0.26 vs medyan %1.10); +%0.25 48641.8: %51.5 vs %47.8, n=103 (ters yön %64.1); gün dibi 48522 (240dk): %32.2 vs %26.8, n=59, zayıf. Sonrası: dip 48666.6 (hedeflere ulaşmadı), 23:55 barında +159 BTC tepki alımı, şimdi 48739.7 (+%0.09 patlama kapanışından). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: 4s VAL 48875 altı, dip 48666.6 (−%0.43). Sonuç KABUL: 23:45–00:00 15dk kapanışı 48834.4 < 48875. OI probe sırasında −%0.094, long likidasyon 60dk 315.6k$. Trader tipi: inisiyatif. Mekanizma: değer kenarında satıcılar kazandı, fiyat 4s değer altında kabul gördü. Kanıt: veri birikiyor.\n• Orta satış duvarları KIRILDI (Oracle, vadeli, 23:55–23:56, refill 0): 48718.9 (39.4 BTC ≈1.92 M$, işlem 45.6 BTC), 48730.2 (28.4 BTC ≈1.38 M$, işlem 10.5 BTC), 48743.1 (32.0 BTC ≈1.56 M$, işlem 13.5 BTC). Dipten tepki alımında yendiler; × medyan Oracle'da yok. Trader tipi: belirsiz. Kanıt (TB-28): kırıldı %50 vs %39, n=12, anlamlı değil.\nAçık TEST SHORT (T1, 48907.7): dip 48666.6, hedef 48500, stop 49054.4 — değişiklik yok.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "AKIS-20270102-0005-C1",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 39.4,
+   "usd": 1919525,
+   "x_median": null,
+   "dist_pct": -0.043,
+   "traded_pct": 116,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 48718.9,
+    "peak_btc": 39.4,
+    "traded_btc": 45.57
+   },
+   "mechanism": "Tepki alımları satış savunmasını yedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798837577725,
+   "time_utc3": "2027-01-02T00:05:50+03:00",
+   "price": 48739.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (23:50 5m barı): vadeli Δ −658.6 BTC (~32.1 M$), 24s medyanın 13.6×'i (eşik 2×), fiyat −%0.35 (eşik %0.15). Kova S3, önde ince profil (LVN/boşluk). Trader tipi: inisiyatif (alış duvarları yendi), ama OI 15dk −%0.094 → yeni short değil long çıkışı. Hedefler (TB-35, 60dk): 48637.5 sıradaki VP: %25.3 vs kontrol %26.8, n=83, kanıt yok (mesafe uyarısı: %0.26 vs medyan %1.10); +%0.25 48641.8: %51.5 vs %47.8, n=103 (ters yön %64.1); gün dibi 48522 (240dk): %32.2 vs %26.8, n=59, zayıf. Sonrası: dip 48666.6 (hedeflere ulaşmadı), 23:55 barında +159 BTC tepki alımı, şimdi 48739.7 (+%0.09 patlama kapanışından). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: 4s VAL 48875 altı, dip 48666.6 (−%0.43). Sonuç KABUL: 23:45–00:00 15dk kapanışı 48834.4 < 48875. OI probe sırasında −%0.094, long likidasyon 60dk 315.6k$. Trader tipi: inisiyatif. Mekanizma: değer kenarında satıcılar kazandı, fiyat 4s değer altında kabul gördü. Kanıt: veri birikiyor.\n• Orta satış duvarları KIRILDI (Oracle, vadeli, 23:55–23:56, refill 0): 48718.9 (39.4 BTC ≈1.92 M$, işlem 45.6 BTC), 48730.2 (28.4 BTC ≈1.38 M$, işlem 10.5 BTC), 48743.1 (32.0 BTC ≈1.56 M$, işlem 13.5 BTC). Dipten tepki alımında yendiler; × medyan Oracle'da yok. Trader tipi: belirsiz. Kanıt (TB-28): kırıldı %50 vs %39, n=12, anlamlı değil.\nAçık TEST SHORT (T1, 48907.7): dip 48666.6, hedef 48500, stop 49054.4 — değişiklik yok.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "AKIS-20270102-0005-C2",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 28.4,
+   "usd": 1383938,
+   "x_median": null,
+   "dist_pct": -0.019,
+   "traded_pct": 37,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 48730.2,
+    "peak_btc": 28.4,
+    "traded_btc": 10.51
+   },
+   "mechanism": "Tepki alımları satış savunmasını yedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   }
+  },
+  {
+   "time_ms": 1798837577725,
+   "time_utc3": "2027-01-02T00:05:50+03:00",
+   "price": 48739.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (23:50 5m barı): vadeli Δ −658.6 BTC (~32.1 M$), 24s medyanın 13.6×'i (eşik 2×), fiyat −%0.35 (eşik %0.15). Kova S3, önde ince profil (LVN/boşluk). Trader tipi: inisiyatif (alış duvarları yendi), ama OI 15dk −%0.094 → yeni short değil long çıkışı. Hedefler (TB-35, 60dk): 48637.5 sıradaki VP: %25.3 vs kontrol %26.8, n=83, kanıt yok (mesafe uyarısı: %0.26 vs medyan %1.10); +%0.25 48641.8: %51.5 vs %47.8, n=103 (ters yön %64.1); gün dibi 48522 (240dk): %32.2 vs %26.8, n=59, zayıf. Sonrası: dip 48666.6 (hedeflere ulaşmadı), 23:55 barında +159 BTC tepki alımı, şimdi 48739.7 (+%0.09 patlama kapanışından). TB-35 notu: patlamalar aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satışlar defteri pasif alıcıların doldurduğundan hızlı tüketti.\n• Değer kenarı testi: 4s VAL 48875 altı, dip 48666.6 (−%0.43). Sonuç KABUL: 23:45–00:00 15dk kapanışı 48834.4 < 48875. OI probe sırasında −%0.094, long likidasyon 60dk 315.6k$. Trader tipi: inisiyatif. Mekanizma: değer kenarında satıcılar kazandı, fiyat 4s değer altında kabul gördü. Kanıt: veri birikiyor.\n• Orta satış duvarları KIRILDI (Oracle, vadeli, 23:55–23:56, refill 0): 48718.9 (39.4 BTC ≈1.92 M$, işlem 45.6 BTC), 48730.2 (28.4 BTC ≈1.38 M$, işlem 10.5 BTC), 48743.1 (32.0 BTC ≈1.56 M$, işlem 13.5 BTC). Dipten tepki alımında yendiler; × medyan Oracle'da yok. Trader tipi: belirsiz. Kanıt (TB-28): kırıldı %50 vs %39, n=12, anlamlı değil.\nAçık TEST SHORT (T1, 48907.7): dip 48666.6, hedef 48500, stop 49054.4 — değişiklik yok.\nBu bir bilgi akışıdır, işlem sinyali değildir.",
+   "id": "AKIS-20270102-0005-C3",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 32.0,
+   "usd": 1559779,
+   "x_median": null,
+   "dist_pct": 0.007,
+   "traded_pct": 42,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 48743.1,
+    "peak_btc": 32.0,
+    "traded_btc": 13.47
+   },
+   "mechanism": "Tepki alımları satış savunmasını yedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   }
   }
  ],
- "updated_utc3": "2027-01-01T23:51:25+03:00"
+ "updated_utc3": "2027-01-02T00:06:17+03:00"
 }
