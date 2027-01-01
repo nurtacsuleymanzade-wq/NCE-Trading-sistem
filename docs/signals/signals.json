@@ -1922,7 +1922,36 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması · SHORT · S3 (güç 4.62×): son 5dk vadeli net taker delta −391.3 BTC (~$19.3M), 24s medyanın 4.6 katı, fiyat −%0.28 (1dk penceresi: −392.8 BTC, 18.7×, −%0.30). 15dk'da 49430'dan 49257.4'e (−%0.35). Dip 49195, 4s VAL 49200'e dokundu (−%0.01, sonda eşiği olan %0.02'nin altında). Önde ince profil (LVN/boşluk). OI 15dk −%0.02: yeni short eklenmiyor, satış ağırlıklı long kapatma. Trader tipi: inisiyatif (delta ≥2× medyan, aynı yönde −%0.28; Oracle bid'ler: kırıldı 49291.1 (13.53 BTC yendi), 49273.5 (7.5 BTC yendi), 49311.7 (4.89 BTC yendi), 49303.2 (11 BTC yendi), 49363 (9.31 BTC yendi), 49375.4 (13.58 BTC yendi); blöf 49195.7, 49219.4, 49276.7, 49339, 49318.3).\n  Hedefler (TB-35 OOS, 60 dk, aggr_reach_live):\n  – 49187.5 sıradaki HVN/VP (%0.10): VP seviyesi %25.3 (n=83), kontrol %26.8, kanıt yok; HVN için veri birikiyor (n=29). Mesafe uyarısı: bu kovanın geçmiş medyanı %1.1–2.0.\n  – 49114.3 (−%0.25): %51.5 (n=103), kontrol %47.8, zayıf.\n  – 48991.2 (−%0.5): %35.0 (n=103), kontrol %27.1, zayıf.\n  – 48745.0 (−%1.0): %27.2 (n=103), kontrol %19.8, zayıf.\n  TB-35 notu: fiyat aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN'ye %36.8, ters yönde %38.9). Tüm gruplar %0.10 ücret sonrası net negatif. Güç yön değil genişleme ölçüyor, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif market satışları bid'leri pasif emirlerin dolduramayacağı hızda tüketti.\n• Önceki LONG patlama (02:45, ref 49386) 1 saat sonrası: 49257.4 (−%0.26), yukarıdaki hedefe gitmedi.\nİşlem yok: VAL altında kabul (iki 15dk kapanış + OI artışı) ya da sweep/emilim tetiği henüz yok. Watch: 49125 altına fitil + değere geri kapanış olursa Likidite süpürme LONG; 49200 altında iki 15dk kapanış + OI artışı olursa Kabul+kırılım SHORT. En yakın defter seviyesi bid 49190 (3.3×, büyük duvar değil)."
+  },
+  {
+   "id": "LT-VAL4H-49175-red-1798765251736",
+   "time_ms": 1798765251736,
+   "time_utc3": "2027-01-01T04:00:30+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49254,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49175,
+   "kind": "red",
+   "trigger_values": {
+    "level_4h_val": 49175,
+    "probe_low": 49163,
+    "through_pct": 0.024,
+    "delta_5m_probe_btc": -382.3,
+    "oi_chg_15m_pct_probe": -0.668,
+    "price_now": 49254,
+    "move_from_low_pct": 0.18,
+    "taker_ratio_5m": 1.079
+   },
+   "mechanism": "Satıcılar VAL altında yeni katılımcı bulamadı, fiyat reddedildi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · 4s VAL → RED: 03:47'de fiyat 4s VAL 49175'in %0.024 altına indi (dip 49163). 15 dk içinde değerin içine döndü, şu an 49254 (dipten +%0.18). Yoklama sırasında 5dk delta −382 BTC, OI 15dk −%0.67 (long kapatma, yeni short girişi yok). Şimdi 5dk taker alım/satım 1.08 (önceki 0.57). Trader tipi: belirsiz (tuzak kuralı için OI artışı gerekli, görülmedi). Mekanizma: satıcılar VAL altında yeni katılımcı bulamadı, açık artırma fiyatı reddetti. Kanıt: veri birikiyor.\n• 03:44 agresyon patlaması (AGGR-S-0344) sonucu: 1. hedef 49187.5'e ulaştı (dip 49163). 15 dk sonra fiyat 49254 (ref 49257.4, −%0.01), yani hareket geri alındı.\nAçık işlem yok. Likidite süpürme LONG için takip: 49125 altına fitil + değere geri kapanış (likidasyon verisi şu an geçersiz)."
   }
  ],
- "updated_utc3": "2027-01-01T03:43:55+03:00"
+ "updated_utc3": "2027-01-01T04:00:53+03:00"
 }
