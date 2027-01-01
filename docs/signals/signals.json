@@ -2322,7 +2322,38 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi — VAL 49150 (bugün + 4s VAL) aşağı denendi: dip 49080, seviyenin %0.14 altı (eşik ≥%0.02). Deneme sırasında fut delta 07:35 −102 BTC, 07:40 −46.3 BTC (1s −225 BTC); spot delta zayıf (−17/−20.4/−4.1); OI 15dk +%0.04. Fiyat şu an 49133, VAL altında. Trader tipi: belirsiz (delta ~1.3× medyan, 2× eşiği altı). Sonucu sonra bildireceğim: VAL altında 15dk kapanış → kabul, 15 dk içinde değer içine dönüş → red. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor."
+  },
+  {
+   "id": "LT-VAL-49150-red-1798779567034",
+   "ref_id": "LT-VAL-49150",
+   "time_ms": 1798779567034,
+   "time_utc3": "2027-01-01T07:59:10+03:00",
+   "type": "level_test",
+   "level": 49150,
+   "kind": "red",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "tukenme",
+   "price": 49143.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "val": 49150,
+    "probe_low": 49080,
+    "back_inside_price": 49152.8,
+    "move_from_low_pct": 0.13,
+    "fut_delta_0735": -102,
+    "fut_delta_0740": -46.3,
+    "fut_delta_0745": -18.4,
+    "bid_wall_49130_btc": 852,
+    "bid_wall_x_median": 19
+   },
+   "mechanism": "Değer kenarında satıcılar yeni katılımcı bulamadı, fiyat değere geri itildi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi sonucu: RED. VAL 49150 aşağı denemesi (dip 49080, 07:40) 15 dk içinde değer içine döndü (07:52'de 49152.8). Dipten hareket +%0.13; 07:45 bildirimindeki 49133.2'ye göre şu an 49143.3 (+%0.02) — fiyat VAL'in hemen altında/üstünde dengede. Satış deltası zayıfladı: 07:35 −102 → 07:40 −46.3 → 07:45 −18.4 BTC (07:50 −51). Trader tipi: tükenme (itme 49274→49080 −%0.39; 07:45 satış deltası itme ortalamasının ~%27'si; likidasyon verisi geçersiz). Mekanizma: değer kenarında satıcılar yeni katılımcı bulamadı, fiyat değere geri itildi. Kanıt: veri birikiyor.\n• Büyük alış duvarı: 07:52'de 49120–49124'te ~806–818 BTC (~40M$, 21.7× medyan) belirdi; Oracle wall_forward onu işlem görmeden 'blöf' etiketledi, ama aynı büyüklükte bir duvar şimdi 49130'da (~852 BTC, 41.9M$, 19× medyan, fiyata %−0.02) — yani çekilmekten çok 10$ yukarı taşındı. Dokunulmadı, traded %0, refill 0. Durum: izleniyor (taşındı). Mekanizma: dev pasif alıcı VAL altını savunuyor gibi görünüyor; ama boyut niyetin izi, taahhüt değil. Kanıt (TB-28): blöf %53 vs kontrol %34, n=17 (anlamlı değil)."
   }
  ],
- "updated_utc3": "2027-01-01T07:45:59+03:00"
+ "updated_utc3": "2027-01-01T07:59:28+03:00"
 }
