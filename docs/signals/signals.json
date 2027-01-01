@@ -3835,7 +3835,101 @@
    },
    "book": "test",
    "text_tr": "🧪 TEST LONG — TEST Agresyon takibi (T3) · inisiyatif\nGiriş 49084.7 · Stop 48937.4 (%0.30) · Hedef 49330.1 (+%0.5) · Ücret sonrası 1.33R\nTetikler: 18:50 5m net Δ +265.4 BTC (~13.0M$) = 4.79× medyan (S3), fiyat +%0.177; OI 15dk +%0.085; Oracle satış duvarları 49046.5/49058.9/49066.3 kırıldı.\nYakın duvarlar: ≥10× takipli duvar yok; 49095.1 vadeli satış 16.8 BTC tutuyor.\nMekanizma: Yeni pozisyon açan agresif alıcılar (OI ↑) satış tarafını tüketiyor.\nKanıt: veri birikiyor (TEST n=3). TB-35 notu: güç kovası için sıradaki VP (49212.5) OOS %39.4 vs kontrol %34.9, ters yön %35.1, n=188, ücret sonrası net negatif → en iyi ihtimalle \"zayıf\"; yön kanıtlanmış değil.\nTEST işlemleri yalnızca ölçüm içindir, ana kurallardan gevşektir, öneri değildir. Ana defterde işlem yok; 🧪 TEST-1832 T1 SHORT da açık (stop 49161.1)."
+  },
+  {
+   "id": "AKIS-20270101-1907-A",
+   "time_ms": 1798819671247,
+   "time_utc3": "2027-01-01T19:07:30+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Akış haberi A: Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49062.8,
+   "entry": null,
+   "stop": null,
+   "target": 49212.5,
+   "trigger_values": {
+    "delta_5m_1850_btc": 265.4,
+    "median_abs_delta_btc": 55.4,
+    "strength_x": 4.79,
+    "move_5m_pct": 0.177,
+    "target_poc": 49212.5,
+    "target_hit_pct": 39.4,
+    "target_n": 188,
+    "target_control_pct": 34.9
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.394,
+    "n": 188,
+    "control": 0.349,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) · A (18:50 barı, 10 dk kısıtı nedeniyle ertelendi): LONG patlama Δ +265.4 BTC (4.79× medyan, S3), +%0.177 · inisiyatif. Hedef POC 49212.5: %39.4 vs kontrol %34.9, n=188 (TB-35 OOS, zayıf). Şimdi 49062.8, hedefe ulaşılmadı (tepe 49113.2). Not: TB-35'te ters yön de benzer sıklıkta, ücret sonrası net negatif; güç yön değil aralık genişlemesi ölçüyor."
+  },
+  {
+   "id": "AKIS-20270101-1907-C1",
+   "time_ms": 1798819671247,
+   "time_utc3": "2027-01-01T19:07:30+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar",
+   "combo_groups": [],
+   "trader_type": "responsif",
+   "price": 49062.8,
+   "label": "emilim",
+   "side": "ask",
+   "btc": 41.7,
+   "usd": 2046036,
+   "x_median": null,
+   "dist_pct": 0.006,
+   "traded_pct": 48.8,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 49065.6,
+    "peak_btc": 41.7,
+    "traded_btc": 20.36
+   },
+   "mechanism": "Pasif satıcı agresif alımı emiyor, fiyat duvarı geçemiyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 C · 49065.6 vadeli SATIŞ duvarı 41.7 BTC (~$2.05M) EMİLİM · responsif (Oracle): 20.4 BTC işlem (%49), refill 0, fiyata uzaklık %0.01. Kanıt: TB-28 emilim %50 vs %37 n=2 (anlamlı değil)."
+  },
+  {
+   "id": "AKIS-20270101-1907-C2",
+   "time_ms": 1798819671247,
+   "time_utc3": "2027-01-01T19:07:30+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49062.8,
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 41.7,
+   "usd": 2045560,
+   "x_median": null,
+   "dist_pct": -0.018,
+   "traded_pct": 60.5,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "wall_px": 49054.2,
+    "peak_btc": 41.7,
+    "traded_btc": 25.23,
+    "ask_49058_9_btc": 39.3,
+    "ask_49046_5_btc": 22.2,
+    "ask_49066_3_btc": 26.1
+   },
+   "mechanism": "Agresif emirler duvarı yedi, savunma çöktü.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 C · KIRILDI (Oracle): 18:50–18:59 satış duvarları 49046.5 (22.2 BTC), 49058.9 (39.3 BTC), 49066.3 (26.1 BTC) alıcılar tarafından yendi · inisiyatif; 19:05 49054.2 vadeli ALIŞ 41.7 BTC kırıldı (25.2 BTC işlem, %61) · satıcılar geri döndü. Kanıt: TB-28 kırıldı %50 vs %39 n=12 (anlamlı değil). Bilgi, işlem değil."
   }
  ],
- "updated_utc3": "2027-01-01T18:59:51+03:00"
+ "updated_utc3": "2027-01-01T19:07:53+03:00"
 }
