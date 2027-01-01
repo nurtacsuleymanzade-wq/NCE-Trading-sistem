@@ -6119,7 +6119,37 @@
     "control": 0.39,
     "level": "zayif"
    }
+  },
+  {
+   "id": "TEST-20270101-2330-T1-S-close",
+   "ref_id": "TEST-20270101-2330-T1-S",
+   "time_ms": 1798837705013,
+   "time_utc3": "2027-01-02T00:08:05+03:00",
+   "type": "trade_close",
+   "direction": "short",
+   "setup_name": "TEST Tek kapanış kabulü",
+   "combo_groups": [
+    "TEST Tek kapanış kabulü"
+   ],
+   "trader_type": "belirsiz",
+   "price": 48467.4,
+   "entry": 48907.7,
+   "stop": 49054.4,
+   "target": 48500,
+   "result": "win",
+   "pnl_pct": 0.833,
+   "trigger_values": {
+    "low_1m_0007": 48350.0,
+    "high_since_entry": 48957.1
+   },
+   "mechanism": "Fiyat VAL altında kabul gördü; long çıkışı ve satış patlaması gün dibine kadar taşıdı.",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST SHORT kapandı (hedef) — TEST Tek kapanış kabulü (T1)\nGiriş 48907.7 → çıkış 48500 (hedef, 00:06–00:07). Sonuç +2.78R brüt, ücret sonrası +2.45R.\nFiyat 48350'ye kadar indi (gün dibi 48500 süpürüldü); şimdi 48467.4.\nTEST defteri toplamı: +1.20R (6 işlem, 3 kazanç). T1 kaydı: 1/2 kazanç.\nDuvarlar: ≥10× takipli duvar yok; Oracle: 48394.9 spot alış 25.9 BTC tutuyor (3 refill)\nMekanizma: Fiyat VAL altında kabul gördü; long çıkışı ve satış patlaması gün dibine kadar taşıdı.\nKanıt: veri birikiyor (T1 n=2; TEST defteri n=6, kontrol: kazanç oranı 3/6)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.",
+   "book": "test"
   }
  ],
- "updated_utc3": "2027-01-02T00:06:17+03:00"
+ "updated_utc3": "2027-01-02T00:08:25+03:00"
 }
