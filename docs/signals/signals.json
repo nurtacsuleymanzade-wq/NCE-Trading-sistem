@@ -2205,7 +2205,37 @@
    },
    "mechanism": "VAH üstünde yeni alıcı bulunamadı; açık artırma fiyatı reddetti.",
    "evidence": "veri birikiyor"
+  },
+  {
+   "id": "LT-VAH-49300-0609-kabul",
+   "time_ms": 1798772986082,
+   "time_utc3": "2027-01-01T06:09:00+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49356.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49300,
+   "kind": "kabul",
+   "trigger_values": {
+    "vah": 49300,
+    "close_15m_0545": 49314.9,
+    "dist_pct": 0.115,
+    "high_0602": 49397.2,
+    "fut_delta_5m_btc": 216.9,
+    "delta_x_median": 2.8,
+    "bar_move_pct": 0.033,
+    "oi_chg_15m_pct": 0.166,
+    "taker_5m": 2.143
+   },
+   "mechanism": "Değer kenarında yeni alıcılar bulundu, açık artırma üst değere taşınıyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · VAH 49300 KABUL: 05:45–06:00 15dk barı 49314.9 ile VAH üstünde kapandı (eşik: seviye ötesinde 15dk kapanış). Fiyat 49356.5 (VAH'ın %0.11 üstü), 06:02 tepe 49397.2. 06:00 5dk vadeli delta +216.9 BTC (~$10.7M, ~2.8× medyan) ama bar içi fiyat yalnızca +%0.03 (<%0.15 → agresyon patlaması sayılmadı); OI 15dk +%0.17, taker 5dk 2.14. Trader tipi: belirsiz (delta ≥2× var, fiyat hareketi <%0.15). Mekanizma: değer kenarında yeni alıcılar bulundu, açık artırma üst değere taşınıyor. Kanıt: veri birikiyor.\n• Önceki haber sonucu: AGGR-L-0505 (ref 49262.6) 1 saat sonra ~49356 → +%0.19.\nİzleme: 06:15 15dk kapanışı da 49300 üstünde + OI artışı sürerse → Kabul+kırılım LONG tetiklenir (hedef HVN 49412.5)."
   }
  ],
- "updated_utc3": "2027-01-01T05:49:16+03:00"
+ "updated_utc3": "2027-01-01T06:09:47+03:00"
 }
