@@ -2235,7 +2235,66 @@
    "mechanism": "Değer kenarında yeni alıcılar bulundu, açık artırma üst değere taşınıyor.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · VAH 49300 KABUL: 05:45–06:00 15dk barı 49314.9 ile VAH üstünde kapandı (eşik: seviye ötesinde 15dk kapanış). Fiyat 49356.5 (VAH'ın %0.11 üstü), 06:02 tepe 49397.2. 06:00 5dk vadeli delta +216.9 BTC (~$10.7M, ~2.8× medyan) ama bar içi fiyat yalnızca +%0.03 (<%0.15 → agresyon patlaması sayılmadı); OI 15dk +%0.17, taker 5dk 2.14. Trader tipi: belirsiz (delta ≥2× var, fiyat hareketi <%0.15). Mekanizma: değer kenarında yeni alıcılar bulundu, açık artırma üst değere taşınıyor. Kanıt: veri birikiyor.\n• Önceki haber sonucu: AGGR-L-0505 (ref 49262.6) 1 saat sonra ~49356 → +%0.19.\nİzleme: 06:15 15dk kapanışı da 49300 üstünde + OI artışı sürerse → Kabul+kırılım LONG tetiklenir (hedef HVN 49412.5)."
+  },
+  {
+   "id": "T20270101-0620-KK-L",
+   "time_ms": 1798774325743,
+   "time_utc3": "2027-01-01T06:31:00+03:00",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49290,
+   "entry": 49290,
+   "stop": 49255,
+   "target": 49412.5,
+   "trigger_values": {
+    "close_15m_0545": 49314.9,
+    "close_15m_0600": 49309.3,
+    "vah": 49300,
+    "oi_chg_15m_pct": 0.053,
+    "fut_delta_1h_btc": 446.4
+   },
+   "mechanism": "VAH 49300 üstünde iki 15dk kapanış + OI artışı + ask savunmasının yenmesi: yeni değer kabul ediliyor; VAH retestinde alım, hedef HVN 49412.5.",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "LONG sinyali (kağıt) · Kabul + kırılım · trader tipi: belirsiz\nGiriş 49290 (VAH retest limiti, 06:31'de doldu) · Stop 49255 · Hedef 49412.5 (HVN)\nTetikler: VAH 49300 üstünde iki 15dk kapanış (49314.9, 49309.3), OI 15dk +%0.05 / 1s +%0.07, 1s vadeli delta +446 BTC, Oracle: 49310/49318/49338 satış duvarları kırıldı. Yakın duvarlar: ≥5× duvar yok (bid 49220 1.6×, ask 49340 1.7×, izlenmiyor).\nKanıt: veri birikiyor (n=2 kapalı, 1 kazanç; kontrol yok). Mekanizma: yeni değer kabul ediliyor, VAH retestinde alıcılar savunur."
+  },
+  {
+   "id": "T20270101-0620-KK-L-close",
+   "ref_id": "T20270101-0620-KK-L",
+   "time_ms": 1798774505743,
+   "time_utc3": "2027-01-01T06:32:00+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49255,
+   "entry": 49290,
+   "stop": 49255,
+   "target": 49412.5,
+   "result": "loss",
+   "pnl_pct": -0.171,
+   "trigger_values": {
+    "low_1m_0632": 49251.4,
+    "oi_chg_15m_pct": -0.042,
+    "taker_5m": 0.58
+   },
+   "mechanism": "Fiyat VAH altına döndü; kabul tutmadı.",
+   "evidence": {
+    "n": 3,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "Stop (kağıt) · Kabul + kırılım LONG 49290 → 49255, 06:32 (1m dip 49251.4)\nSonuç: −1R brüt, ücret sonrası −2.41R (stop 35$ dardı, %0.10 ücret tek başına 1.41R). Toplam: −0.88R (3 işlem). Kabul + kırılım kaydı: 1/3 kazanç.\nNeden: fiyat VAH 49300 altına döndü, OI 15dk −%0.04, taker 0.58 → kabul tutmadı. Ders: bundan sonra stop mesafesi ücretin en az 3 katı olacak."
   }
  ],
- "updated_utc3": "2027-01-01T06:09:47+03:00"
+ "updated_utc3": "2027-01-01T06:35:07+03:00"
 }
