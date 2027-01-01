@@ -3082,7 +3082,46 @@
    "mechanism": "Fiyat uzaklaşınca pasif emir geri çekildi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (14:16 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı sonucu · gün yükseği 49589.5 (14:01 probu): KABUL. 14:00–14:15 15dk kapanışı 49617.3 (+%0.06 seviyenin üstünde). Probdan sonra en yüksek 49639.3 (+%0.10). Orada Oracle vadeli satış 49639.4 \"emilim\" verdi (tepe 35.7 BTC) ve fiyat 49568'e geri çekildi. Şimdi 49595.6, OI 15dk +%0.33. Tüccar tipi: belirsiz (14:05 Δ −162.7, 14:10 Δ +90.4; yön karışık). Mekanizma: yeni katılımcılar eski tepenin üstünü kabul etti, ama tepede pasif satıcı var. Kanıt: veri birikiyor\n• Orta duvar gitti · vadeli alış 49550 (~254 BTC, 7.4× medyan, 14:01'de \"tutuyor\" olarak bildirilmişti): 14:03'te defterden kalktı. Fiyat %0.12 yukarıdaydı ve seviyeye dokunulmadı, yani işlem görmeden çekildi (etiket yok). Mekanizma: fiyat uzaklaşınca pasif emir gereksizleşip geri çekildi, niyetin sınırlı olduğunu gösteriyor. Kanıt: veri birikiyor\n🧪 TEST: T1 LONG yine tetiklendi (15dk kapanış 49617.3 > 4s VAH 49575, OI 15dk +%0.33, 14:10 Δ +90.4) ama açılmadı. Sıradaki VP seviyesi 49639.3 / 49675 ve min %0.30 stop ile hedefin ≥~49794 olması gerekiyor, yani 1.0R net sağlanmıyor. Ana defterde işlem yok."
+  },
+  {
+   "id": "WALL-blof-ask-49494-20270101-1506",
+   "time_ms": 1798805362127,
+   "time_utc3": "2027-01-01T15:09:00+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Büyük duvar sonucu",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49505.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "ask",
+   "btc": 892.2,
+   "usd": 44160000,
+   "x_median": 20.8,
+   "dist_pct": -0.024,
+   "traded_pct": 2.9,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "buyuk",
+   "trigger_values": {
+    "peak_btc": 892.2,
+    "traded_btc": 25.76,
+    "fut_delta_5m_1500": 178.2,
+    "oi_chg_15m_pct": 0.091
+   },
+   "mechanism": "Dev emir fiyat yaklaşınca çekildi; gerçek satıcı niyeti yoktu.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "Büyük duvar sonucu: BLÖF (15:06 UTC+3, Oracle wall_forward)\n• Vadeli satış duvarı 49494: tepe 892.2 BTC (~44.2 M$, yaklaşık 21× medyan seviye; tahmini, 10 USD kova medyanı ~2.1 M$).\n• İşlem gören 25.76 BTC (%2.9). Kalan %0. Yeniden dolum 0. Not \"crossed_cancelled\": fiyat seviyeye gelince emir iptal edildi, yani yenmedi.\n• Fiyat şimdi 49505.9, seviyenin %0.02 üstünde. Etiketten sonraki tepki +%0.02. 15:00 5dk Δ +178.2 BTC (~3× medyan, fiyat +%0.07), footprint 15:05 FP_STACK_5m long.\n• Tüccar tipi: belirsiz (patlama eşiği %0.15 sağlanmadı).\n• Mekanizma: dev emir fiyatı caydırmak için konmuştu, fiyat yaklaşınca çekildi; gerçek satıcı niyeti yoktu.\n• Kanıt (TB-28 duvar çalışması): blöf 53% vs kontrol 34% (n=17), anlamlı değil.\nAna ve TEST defterde açık işlem yok. Bilgi amaçlı, işlem değildir."
   }
  ],
- "updated_utc3": "2027-01-01T14:16:14+03:00"
+ "updated_utc3": "2027-01-01T15:09:23+03:00"
 }
