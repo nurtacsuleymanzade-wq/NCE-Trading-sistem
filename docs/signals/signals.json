@@ -5054,7 +5054,39 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi ek: 21:03–21:13 arası 18 blöf (ayrıntı yukarıda)."
+  },
+  {
+   "id": "AKIS-20270101-2128",
+   "time_ms": 1798828169885,
+   "time_utc3": "2027-01-01T21:28:46+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "B Değer kenarı testi",
+    "emilim"
+   ],
+   "trader_type": "responsif",
+   "price": 49087.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49075,
+   "kind": "red",
+   "trigger_values": {
+    "val_today_at_probe": 49075,
+    "probe_low": 48999.2,
+    "probe_pct": -0.155,
+    "back_inside_price": 49087.8,
+    "delta_5m_2120_btc": -426.7,
+    "delta_x_median": 7.7,
+    "move_5m_2120_pct": 0.011,
+    "oi_chg_15m_pct": 0.346
+   },
+   "mechanism": "Kenarın altında yeni satıcı bulunmadı; pasif alıcılar agresif satışı emdi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (21:28, bilgi — işlem değil)\n• B Değer kenarı testi SONUÇ: bugünkü VAL 49075 probu (21:16–21:21, dip 48999.2 = −%0.15) → \"red\": 15 dk içinde değere döndü, fiyat 49087.8 (dipten +%0.18). Mekanizma: kenarın altında yeni satıcı bulunmadı, açık artırma fiyatı reddetti. Kanıt: veri birikiyor. (Not: bugünkü VAL yeniden hesapta 49025'e indi.)\n• Emilim · responsif: 21:20 5dk vadeli net taker Δ −426.7 BTC (~$20.9M, ≈7.7× 24s medyan ~55 BTC) ama bar içi fiyat +%0.01 (49019.8→49025.2), VAL bölgesinde; OI 15dk +%0.35 (yeni short girdi, fiyatı itemedi). Mekanizma: pasif alıcılar agresif satışı emdi; fiyat yukarı giderse bu shortlar tuzağa düşebilir (tuzak eşiği %0.20 geri dönüş henüz yok: %0.18). Kanıt: veri birikiyor (n=0).\n• 21:14 emilim 49111.8 satış duvarı sonucu: sonrasında fiyat −%0.18 (geçilmedi). Kanıt: TB-28 emilim %50 vs kontrol %37 (n=2, anlamsız).\n• Orta duvar kırıldı (Oracle 21:19–21:21): 49037.9 vadeli alış 40.6 BTC (~$2.0M), 26.1 BTC işlem görüp yendi · trader_type belirsiz. Mekanizma: agresif satış pasif alışı tüketti. Kanıt: TB-28 kırıldı %50 vs %39 (n=12, anlamsız).\n• Blöfler 21:22–21:28: en büyüğü 21:24 49053.8 vadeli alış 101 BTC (~$5.0M) hiç dokunulmadan çekildi; ayrıca 49140.5 satış 51.8, 48944.5 alış 48.5, 48980.4 alış 46.9, 49075.6 satış 44.5 BTC. Kanıt: TB-28 blöf %53 vs %34 (n=17, anlamsız).\n• Squeeze: short 67.8 \"yaklasiyor\" (değişmedi), long 42.7 normal. Balina: none.\n🧪 TEST: T2 LONG (VAL reddi) atlandı — stop %0.30'a genişletilince (48940.5) en yakın POC 49112.5 hedefi <1R.\nAna defter: işlem yok. Bilgi amaçlıdır, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-01T21:14:25+03:00"
+ "updated_utc3": "2027-01-01T21:29:31+03:00"
 }
