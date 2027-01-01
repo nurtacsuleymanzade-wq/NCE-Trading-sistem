@@ -6565,7 +6565,160 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi\n• C Oracle duvar sonuçları (fiyatın üstündeki alışlar): 48000 vadeli alış 83.4 BTC (~$4.0M) BLÖF (işlem 0, çekildi) ve 48032 vadeli alış 75.4 BTC (~$3.6M) BLÖF (geçilip iptal); ×medyan kova ölçümünde görünmedi (defter en çok 3.4×). İşlemci tipi: belirsiz. Mekanizma: destek gibi görünen emirler vurulmadan çekildi, gerçek alıcı niyeti yoktu. Kanıt (TB-28): blöf %53 vs kontrol %34, n=17, anlamlı değil."
+  },
+  {
+   "time_ms": 1798840500000,
+   "time_utc3": "2027-01-02T00:55:00+03:00",
+   "price": 47757.3,
+   "id": "TEST-20270102-0055-T2-L",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "TEST Değer kenarı reddi",
+   "combo_groups": [
+    "TEST Değer kenarı reddi",
+    "Balina emilimi"
+   ],
+   "trader_type": "belirsiz",
+   "entry": 47757.3,
+   "stop": 47382.3,
+   "target": 49062.5,
+   "trigger_values": {
+    "probe_level_day_low_prior": 47653.2,
+    "probe_extreme": 47406,
+    "probe_depth_pct": -0.52,
+    "probe_time": "00:40",
+    "back_above_time": "≤00:54",
+    "price_now": 47757.3,
+    "oi_chg_15m_pct": -0.278,
+    "fut_delta_5m_0040_btc": -814.7,
+    "fut_delta_5m_0045_btc": -64.7,
+    "fut_delta_5m_0050_forming_btc": 409.4,
+    "long_liq_60m_usd": 3857286,
+    "whale_spot_L_z_1h": -2.99
+   },
+   "mechanism": "Gün dibi altındaki uç yeni satıcı bulamadı (47406 probu 15 dk içinde geri alındı), fiyat değere dönüyor.",
+   "evidence": "veri birikiyor",
+   "book": "test",
+   "text_tr": "🧪 TEST LONG — TEST Değer kenarı reddi (ölçüm amaçlı, ana kurallardan gevşek, öneri değil)\nİşlemci tipi: belirsiz. Giriş 47757.3, stop 47382.3 (%0.79), hedef 49062.5 (4s POC) → 3.48R brüt, ücret sonrası 3.35R.\nTetik: önceki gün dibi 47653.2 altına 47406 probu (00:40, −%0.52), 15 dk içinde geri alındı (şimdi 47757.3); OI 15dk −%0.278, 00:50 oluşan 5m Δ +409.4 BTC, long liq 60dk 3.86 M$. Ek: Balina emilimi (spot Large z −2.99).\nDuvarlar: ≥10× takipli duvar yok (defter kovaları ≤1.8×); Oracle: 47643.9/47650.1/47685.5/47681.8 vadeli satışlar 35–58 BTC blöf (çekildi), 47566.9 vadeli alış 36.6 BTC blöf.\nMekanizma: uç yeni satıcı bulamadı, fiyat değere dönüyor. Kanıt: veri birikiyor (n=0 bu grupta; TEST toplam 7 kapanış, −0.13R)."
+  },
+  {
+   "time_ms": 1798840500000,
+   "time_utc3": "2027-01-02T00:55:00+03:00",
+   "price": 47757.3,
+   "id": "WHALE-20270102-0055",
+   "type": "whale",
+   "direction": "long",
+   "setup_name": "Balina emilimi",
+   "combo_groups": [
+    "Balina emilimi"
+   ],
+   "trader_type": "responsif",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "spot_L_z_1h": -2.99,
+    "spot_large_net_1h_musd": -27.616,
+    "burst_low": 47406
+   },
+   "mechanism": "Büyük spot satıcılar bid'e vurdu ama pasif alıcılar emdi, fiyat düşemedi.",
+   "evidence": {
+    "hit_rate": 0.504,
+    "n": 121,
+    "control": 0.417,
+    "level": "zayif"
+   },
+   "text_tr": "🐋 Balina emilimi (teyit, işlem değil): 1s spot Large net z −2.99 (eşik ≤ −1.5), 1s spot Large net −$27.6M (alış $19.6M / satış $47.2M); fiyat 47757.3, patlama dibi 47406'nın üstünde, yeni 1s dip yok. Ölçüm (TB-31, 4s LONG, %0.10 ücret sonrası): OOS n=121, isabet %50.4 vs kontrol %41.7, ort. net +1.6 bps, p=0.09 → zayıf. (Oracle kuralı SPOT_ABSORB_FADE_L2: OOS n=83, net isabet %48.2 vs kontrol %41.8, zayıf/kısmi.) Mekanizma: büyük spot satıcılar bid'e vurdu ama pasif alıcılar emdi, fiyat düşemedi. Tek başına işlem açılmaz; ana defterde 1–4 grubundan LONG yok."
+  },
+  {
+   "time_ms": 1798840500000,
+   "time_utc3": "2027-01-02T00:55:00+03:00",
+   "price": 47757.3,
+   "id": "AKIS-20270102-0055-A",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "entry": null,
+   "stop": null,
+   "target": 47862.4,
+   "trigger_values": {
+    "delta_5m_btc": 472.3,
+    "strength_mult": 9.45,
+    "move_pct": 0.344,
+    "t_025_hit_pct": 51.5,
+    "t_025_n": 103,
+    "t_025_ctrl_pct": 47.8,
+    "t_05_hit_pct": 35,
+    "t_vp_48162_hit_pct": 25.3
+   },
+   "mechanism": "Agresif emirler defteri pasif doldurmadan hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi\n• A Agresyon patlaması LONG (canlı 5dk): Δ +472.3 BTC (~$22.6M) = 9.45× medyan, S3, +%0.344; önü ince (LVN). İşlemci tipi: inisiyatif (Δ ≥2×, +%0.34, karşı satış duvarları 47643.9–47685.5 blöf/çekildi) — OI 15dk −%0.278, yani alım büyük ölçüde short kapanışı. Hedefler (60 dk, TB-35 OOS): +%0.25 47862.4 → %51.5, n=103, kontrol %47.8, zayıf; +%0.5 47981.7 → %35.0, n=103, kontrol %27.1, zayıf; sıradaki VP 48162.5 → %25.3, n=83, kontrol %26.8, kanıt yok. (Bekleyen: 00:35 Δ −201.6/−%0.55 ve 00:40 Δ −814.7/−%0.29 SHORT patlamaları 47406'ya kadar sürdü.) Mekanizma: agresif emirler defteri pasif doldurmadan hızlı tüketti. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık o sıklıkta ulaştı (tüm patlamalar sıradaki HVN %36.8, ters %38.9), %0.10 ücret sonrası tüm gruplar net negatif; güç yön değil aralık genişlemesi ölçüyor, kanıt en iyi ihtimalle zayıf."
+  },
+  {
+   "time_ms": 1798840500000,
+   "time_utc3": "2027-01-02T00:55:00+03:00",
+   "price": 47757.3,
+   "id": "AKIS-20270102-0055-B",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "level": 47653.2,
+   "kind": "red",
+   "trigger_values": {
+    "probe_extreme": 47406,
+    "probe_depth_pct": -0.52,
+    "rebound_pct": 0.74
+   },
+   "mechanism": "Uçta yeni satıcı çıkmadı, fiyat geri alındı.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi\n• B Değer kenarı testi + sonuç: önceki gün dibi 47653.2 altına 47406 (−%0.52, 00:40; 00:40 Δ −814.7, OI 15dk −%0.316) → RED: 15 dk içinde geri alındı, şimdi 47757.3 (dipten +%0.74). Mekanizma: uçta yeni satıcı çıkmadı. Kanıt: veri birikiyor."
+  },
+  {
+   "time_ms": 1798840500000,
+   "time_utc3": "2027-01-02T00:55:00+03:00",
+   "price": 47757.3,
+   "id": "AKIS-20270102-0055-C",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "ask",
+   "btc": 58.1,
+   "usd": 2770000,
+   "x_median": null,
+   "dist_pct": -0.16,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "ask_47681_8_btc": 58.1,
+    "ask_47685_5_btc": 45.6,
+    "ask_47643_9_btc": 44.5,
+    "bid_47566_9_btc": 36.6
+   },
+   "mechanism": "Görünen emirler vurulmadan çekildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi\n• C Oracle duvar sonuçları: vadeli satışlar 47681.8 (58.1 BTC), 47685.5 (45.6), 47643.9 (44.5), 47650.1 (35.3) BLÖF — işlem görmeden çekildi/geçilip iptal; 47566.9 vadeli alış 36.6 BTC ve 47532–47559 spot alışlar (~21 BTC) BLÖF. ×medyan kova ölçümünde görünmedi (≤1.8×). İşlemci tipi: belirsiz. Kanıt (TB-28): blöf %53 vs %34, n=17, anlamlı değil."
   }
  ],
- "updated_utc3": "2027-01-02T00:40:05+03:00"
+ "updated_utc3": "2027-01-02T00:56:04+03:00"
 }
