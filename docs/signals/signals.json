@@ -5165,7 +5165,88 @@
     "refills": 8
    },
    "mechanism": "Pasif alıcı 49000 bölgesini savunuyor."
+  },
+  {
+   "time_ms": 1798829457793,
+   "time_utc3": "2027-01-01T21:50:40+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C Orta duvar"
+   ],
+   "price": 49045.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "remaining_pct": null,
+   "x_median": null,
+   "id": "AKIS-20270101-2150-C1",
+   "type": "wall_new",
+   "setup_name": "Akış haberi · orta duvar emilim",
+   "trader_type": "responsif",
+   "label": "emilim",
+   "side": "bid",
+   "btc": 31.3,
+   "usd": 1530000,
+   "dist_pct": -0.067,
+   "traded_pct": 9,
+   "refills": 21,
+   "trigger_values": {
+    "px": 49030.7,
+    "peak_btc": 31.3,
+    "traded_btc": 2.8,
+    "refills": 21,
+    "reaction_pct": -0.04
+   },
+   "mechanism": "Pasif alıcı satışları emip seviyeyi yeniliyor.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 2,
+    "control": 0.37,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (21:50, bilgi — işlem değil)\n• Orta duvar · emilim · responsif (Oracle 21:40): 49030.7 vadeli ALIŞ 31.3 BTC (~$1.53M), 2.8 BTC işlem gördü (%9), 21 kez yenilendi, geçilmedi; o an fiyatın −%0.07 altındaydı. Sonrasında fiyat 49063.8 → 49045.5 (−%0.04). Mekanizma: pasif alıcı satışları emip seviyeyi yeniliyor. Kanıt: TB-28 emilim %50, kontrol %37 (n=2, anlamlı değil).\n• Orta duvar · kırıldı (Oracle 21:44): 49040.3 vadeli ALIŞ 26 BTC (~$1.27M), 10.34 BTC işlem gördü (%40), yenilenmedi, yendi. trader_type: belirsiz (son 5dk Δ −17.7 BTC, eşik altı). Mekanizma: agresif satış pasif alışı tüketti. Kanıt: TB-28 kırıldı %50, kontrol %39 (n=12, anlamlı değil).\n• Piyasa: 4s POC 49062.5 çevresinde denge, aralık 49035–49084 (son 15dk); OI 15dk +%0.015, taker 1.04. Squeeze: short 67.2 \"yaklaşıyor\" (değişmedi), long 43.6 normal. Balina: sinyal yok.\n🧪 TEST: 21:42'de T5 LONG (49030.7 emilim) atlandı. Stop %0.30'a genişletilince (48916.6) sıradaki VP seviyesi 4s VAH 49200 ancak net 0.59R ediyor (<1R).\nAna defter: işlem yok, açık işlem yok. Bilgi amaçlıdır, tavsiye değildir."
+  },
+  {
+   "time_ms": 1798829457793,
+   "time_utc3": "2027-01-01T21:50:40+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C Orta duvar"
+   ],
+   "price": 49045.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "remaining_pct": null,
+   "x_median": null,
+   "id": "AKIS-20270101-2150-C2",
+   "type": "wall_gone",
+   "gone_how": "yendi",
+   "setup_name": "Akış haberi · orta duvar kırıldı",
+   "trader_type": "belirsiz",
+   "label": "kirildi",
+   "side": "bid",
+   "btc": 26,
+   "usd": 1270000,
+   "dist_pct": -0.011,
+   "traded_pct": 40,
+   "refills": 0,
+   "trigger_values": {
+    "px": 49040.3,
+    "peak_btc": 26,
+    "traded_btc": 10.34
+   },
+   "mechanism": "Agresif satış pasif alışı tüketti.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "(aynı Akış haberi)"
   }
  ],
- "updated_utc3": "2027-01-01T21:38:41+03:00"
+ "updated_utc3": "2027-01-01T21:50:59+03:00"
 }
