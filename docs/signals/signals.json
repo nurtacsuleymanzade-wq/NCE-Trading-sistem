@@ -2078,7 +2078,36 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya fiyatı reddeder (red).",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (05:05 UTC+3) — bilgi, işlem değil\n• Agresyon patlaması LONG · inisiyatif: 05:00 5dk vadeli delta +292.7 BTC (~$14.4M) = 24s medyanın 3.73× (S2), fiyat +%0.19 (49160.9→49256). Satış duvarları çekildi/yendi (Oracle: 49209/49218/49248 blöf, 49167 kırıldı). Önü ince (LVN). OI 15dk −%0.37 → büyük ihtimalle short kapanışı, yeni long değil. Hedefler (TB-35 OOS, 60 dk): VP/HVN 49412.5 %34.2 vs kontrol %32.0 (n=73, zayıf; S2|ince grubu n=21 veri birikiyor, mesafe uyarısı); gün tepesi 49476.7 %34.9 vs %31.2 (n=63, zayıf); +%0.25 49379 %41.6 vs %44.9 (n=77, kanıt yok, ters yön %54.5). Mekanizma: agresif piyasa emirleri defteri pasif emirlerin doldurabildiğinden hızlı tüketti. TB-35 uyarısı: fiyat aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN %36.8 vs ters %38.9), tüm gruplar fee sonrası negatif — güç yön değil, aralık genişlemesi ölçer.\n• Değer kenarı testi (yoklama): bugünkü VAH 49275 üstüne 49288.6'ya kadar çıkıldı (%0.03), yoklamada 5dk delta +293 BTC, OI 15dk −%0.37; 60dk durum \"rejecting_higher\". Sonuç (kabul/red) sonraki turda. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya fiyatı reddeder (red). Kanıt: veri birikiyor.\nAçık işlem yok; izlenen büyük duvar yok (defterde en büyük 2.8× medyan)."
+  },
+  {
+   "id": "LT-VAH-49275-0505-red",
+   "ref_id": "LT-VAH-49275-0505",
+   "time_ms": 1798769925000,
+   "time_utc3": "2027-01-01T05:18:45+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49238,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49275,
+   "kind": "red",
+   "trigger_values": {
+    "level": 49275,
+    "probe_high": 49327.3,
+    "back_inside_min": 2,
+    "price_now": 49238,
+    "move_from_high_pct": -0.18,
+    "move_from_ref_pct": -0.05,
+    "oi_chg_1h_pct": -0.356
+   },
+   "mechanism": "VAH üstünde yeni alıcı bulunamadı; açık artırma fiyatı reddetti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (05:18 UTC+3). Bilgi amaçlı, işlem sinyali değil.\n• Değer kenarı testi sonucu: RED. 05:05'te bildirilen yoklamada fiyat bugünkü VAH 49275'in üstüne çıktı ve 05:07'de 49327.3'e kadar yükseldi (%0.11). 05:09'da, 15 dakika dolmadan değerin içine döndü ve VAH üstünde 15 dk kapanış gelmedi. Şu an 49238: tepeden %0.18 aşağıda, 05:05'teki 49262.6'dan %0.05 aşağıda. OI 1 saatte %0.36 düştü, yani yükseliş yeni long açılışından değil short kapanışından geldi. Trader tipi: belirsiz (tükenme için eşikler tam karşılanmadı). Mekanizma: VAH üstünde yeni alıcı bulunamadı ve açık artırma fiyatı reddedip değerin içine geri itti. Kanıt: veri birikiyor.\nAçık işlem yok. ≥10× duvar yok (defterdeki en büyük seviye medyanın 2.5 katı)."
   }
  ],
- "updated_utc3": "2027-01-01T05:06:08+03:00"
+ "updated_utc3": "2027-01-01T05:18:58+03:00"
 }
