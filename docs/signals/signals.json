@@ -3442,7 +3442,42 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur ya fiyatı reddeder.",
    "evidence": "veri birikiyor",
    "text_tr": "(yukarıdaki Akış haberi ile aynı mesaj)"
+  },
+  {
+   "id": "TEST-20270101-1728-T3-S",
+   "time_ms": 1798813694000,
+   "time_utc3": "2027-01-01T17:28:14+03:00",
+   "type": "trade_open",
+   "book": "test",
+   "direction": "short",
+   "setup_name": "TEST Agresyon takibi",
+   "combo_groups": [
+    "TEST Agresyon takibi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 49272.9,
+   "entry": 49272.9,
+   "stop": 49420.7,
+   "target": 49026.5,
+   "trigger_values": {
+    "delta_5m_1720_btc": -124.7,
+    "median_abs_delta_btc": 59.9,
+    "strength_x": 2.08,
+    "move_5m_1720_pct": -0.153,
+    "oi_chg_15m_pct": 0.297,
+    "oi_chg_1h_pct": 0.44,
+    "burst_origin": 49370.6,
+    "structural_stop_pct": 0.198,
+    "widened_stop_pct": 0.3,
+    "taker_5m": 0.83
+   },
+   "mechanism": "Yeni pozisyon açan agresif satıcılar (OI ↑) defteri tüketiyor.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST SHORT — TEST Agresyon takibi (T3) · inisiyatif\nGiriş 49272.9 (piyasa), stop 49420.7 (yapısal stop 49370.6 = %0.20, en az %0.30 kuralıyla genişletildi), hedef 49026.5 (+%0.5; sıradaki POC 49212.5 1R vermiyor).\nR: brüt 1.67R, ücret 0.33R, net 1.33R.\nTetik değerleri: 17:20 barı Δ −124.7 BTC (24s medyan 59.9'un 2.08 katı), hareket −%0.153; OI 15dk +%0.297, 1s +%0.44; taker 0.83.\nDuvarlar: ≥10× takipli duvar yok; Oracle: 49300 vadeli satış 296.8 BTC KIRILDI 17:26 (161.8 BTC işlem), 49283.5 vadeli satış 34.2 BTC tutuyor, 49322 alış (58 BTC) fiyatın üstünde kaldı.\nMekanizma: Yeni pozisyon açan agresif satıcılar (OI ↑) defteri tüketiyor.\nDikkat: 17:20 footprint'te FP_TRAPPED long sinyali var, 17:23 barında Oracle vadeli Δ +0.37M$.\nKanıt: veri birikiyor (TEST T3 n=1, 0 kazanç).\nSadece ölçüm için; ana kurallardan gevşek, öneri değil."
   }
  ],
- "updated_utc3": "2027-01-01T17:19:29+03:00"
+ "updated_utc3": "2027-01-01T17:28:52+03:00"
 }
