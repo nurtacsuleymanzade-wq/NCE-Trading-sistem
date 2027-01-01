@@ -1886,7 +1886,43 @@
    "mechanism": "Agresif market emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması (tutulmuştu, 10 dk sınırı nedeniyle şimdi) · LONG · 02:45 5dk barı: vadeli net taker delta +546.3 BTC (~$27.0M), 24s medyanın 6.1 katı (medyan 89.1 BTC), fiyat 49293.8 → 49386 (+%0.19), taker oranı 3.37. Trader tipi: inisiyatif (delta ≥2× medyan, aynı yönde +%0.19, Oracle ask 49288.9 kırıldı (15.7 BTC yendi), 49297/49330/49384 ask'ları blöf). Ama OI 15dk −%0.17 düştü, yani alım büyük ölçüde short kapatma. Sonrası: tepe 49455.5 (4s VAH 49475'e ulaşmadı), şimdi 49362.5 (ref'e göre −%0.05). Önde 4s VAH 49475 var, sonra 24s VAL 49700. Hedef oranları: veri birikiyor (aggr_reach_live kayan pencerede patlama görmediği için bu patlamanın oranını vermedi). TB-35 notu: fiyat aynı mesafeye ters yönde de benzer sıklıkta ulaştı (sıradaki HVN'ye %36.8, ters yönde %38.9), tüm gruplar %0.10 ücret sonrası net negatif. Güç yön değil genişleme ölçüyor, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif market emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.\nİşlem yok: VAH üstünde kabul (iki 15dk kapanış + OI artışı) yok, OI düşüyor. Duvar yok (maks 2.4×), squeeze normal/normal."
+  },
+  {
+   "id": "AGGR-S-0344-1798764233942",
+   "time_ms": 1798764233942,
+   "time_utc3": "2027-01-01T03:44:00+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49257.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "delta_5m_btc": -391.3,
+    "strength_mult": 4.62,
+    "bucket_S3": 3,
+    "move_5m_pct": -0.277,
+    "move_15m_pct": -0.35,
+    "low": 49195,
+    "val_4h": 49200,
+    "oi_chg_15m_pct": -0.016,
+    "tgt_vp_49187_5_hit": 0.253,
+    "tgt_025_49114_3_hit": 0.515,
+    "tgt_05_48991_2_hit": 0.35,
+    "tgt_1_48745_hit": 0.272
+   },
+   "mechanism": "Agresif market satışları bid'leri pasif emirlerin dolduramayacağı hızda tüketti.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması · SHORT · S3 (güç 4.62×): son 5dk vadeli net taker delta −391.3 BTC (~$19.3M), 24s medyanın 4.6 katı, fiyat −%0.28 (1dk penceresi: −392.8 BTC, 18.7×, −%0.30). 15dk'da 49430'dan 49257.4'e (−%0.35). Dip 49195, 4s VAL 49200'e dokundu (−%0.01, sonda eşiği olan %0.02'nin altında). Önde ince profil (LVN/boşluk). OI 15dk −%0.02: yeni short eklenmiyor, satış ağırlıklı long kapatma. Trader tipi: inisiyatif (delta ≥2× medyan, aynı yönde −%0.28; Oracle bid'ler: kırıldı 49291.1 (13.53 BTC yendi), 49273.5 (7.5 BTC yendi), 49311.7 (4.89 BTC yendi), 49303.2 (11 BTC yendi), 49363 (9.31 BTC yendi), 49375.4 (13.58 BTC yendi); blöf 49195.7, 49219.4, 49276.7, 49339, 49318.3).\n  Hedefler (TB-35 OOS, 60 dk, aggr_reach_live):\n  – 49187.5 sıradaki HVN/VP (%0.10): VP seviyesi %25.3 (n=83), kontrol %26.8, kanıt yok; HVN için veri birikiyor (n=29). Mesafe uyarısı: bu kovanın geçmiş medyanı %1.1–2.0.\n  – 49114.3 (−%0.25): %51.5 (n=103), kontrol %47.8, zayıf.\n  – 48991.2 (−%0.5): %35.0 (n=103), kontrol %27.1, zayıf.\n  – 48745.0 (−%1.0): %27.2 (n=103), kontrol %19.8, zayıf.\n  TB-35 notu: fiyat aynı mesafeye ters yönde de benzer sıklıkta ulaştı (HVN'ye %36.8, ters yönde %38.9). Tüm gruplar %0.10 ücret sonrası net negatif. Güç yön değil genişleme ölçüyor, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif market satışları bid'leri pasif emirlerin dolduramayacağı hızda tüketti.\n• Önceki LONG patlama (02:45, ref 49386) 1 saat sonrası: 49257.4 (−%0.26), yukarıdaki hedefe gitmedi.\nİşlem yok: VAL altında kabul (iki 15dk kapanış + OI artışı) ya da sweep/emilim tetiği henüz yok. Watch: 49125 altına fitil + değere geri kapanış olursa Likidite süpürme LONG; 49200 altında iki 15dk kapanış + OI artışı olursa Kabul+kırılım SHORT. En yakın defter seviyesi bid 49190 (3.3×, büyük duvar değil)."
   }
  ],
- "updated_utc3": "2027-01-01T03:01:50+03:00"
+ "updated_utc3": "2027-01-01T03:43:55+03:00"
 }
