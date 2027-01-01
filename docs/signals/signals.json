@@ -2753,7 +2753,42 @@
    "mechanism": "Değer kenarı üstünde 15dk kapanış: müzayede yeni değeri kabul ediyor; zayıf OI/CVD katılımı sınırlı.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem DEĞİL) — 12:26 UTC+3, fiyat 49484.1\n• Değer kenarı testi sonucu: KABUL (4s VAH 49450). 12:00–12:15 15dk mumu 49476.8'de kapandı, yani 49450'nin %0.05 üstünde. IB yükseği 49476.7'nin ise sadece 0.1 $ üstünde, bu yüzden o seviye için kabul sınırda. Kapanıştan sonra 12:20'de fiyat 49422.8'e kadar VAH'ın altına sarktı (probe fiyatından −%0.14), sonra geri döndü. Probe fiyatından (12:13, 49489.5) bu yana değişim −%0.01. OI 15dk +%0.04, 1s +%0.01; 12:20 5dk Δ +18.5 BTC (taker 1.33). 15dk CVD ayı uyumsuzluğu sürüyor (fiyat HH, CVD LH). Tüccar tipi: belirsiz (|Δ| < 2× medyan). Mekanizma: fiyat değer kenarının üstünde kapanınca müzayede yeni değeri kabul ediyor, ama zayıf OI ve CVD katılımın az olduğunu gösteriyor. Kanıt: veri birikiyor.\n• 12:13 agresyon patlamasının 15dk sonucu: 49489.5 → 49484.1 (−%0.01). +%0.25 hedefi (49627.7) henüz görülmedi.\nAçık işlem yok. Kabul+kırılım LONG için 49477 üstünde iki 15dk kapanış ve belirgin OI artışı bekleniyor."
+  },
+  {
+   "id": "T20270101-1234-KK-L",
+   "time_ms": 1798796090458,
+   "time_utc3": "2027-01-01T12:34:00+03:00",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "Kabul + kırılım",
+   "combo_groups": [
+    "Kabul + kırılım"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49501,
+   "entry": 49501,
+   "stop": 49420,
+   "target": 49675,
+   "trigger_values": {
+    "close_15m_1200": 49476.8,
+    "close_15m_1215": 49509.5,
+    "vah_4h": 49475,
+    "vah_today": 49375,
+    "oi_chg_15m_pct": 0.065,
+    "oi_chg_1h_pct": 0.026,
+    "fut_delta_5m_1225_btc": 75.7,
+    "fut_delta_1h_btc": 258.7,
+    "taker_5m": 2.067,
+    "oracle_ask_bluff_49550_btc": 86.3,
+    "oracle_ask_bluff_49593_btc": 46.6
+   },
+   "mechanism": "Yeni değer (4s VAH 49475 üstü) kabul görüyor, satış savunması çekildi; geç kalan satıcılar kovalamak zorunda kalır.",
+   "evidence": {
+    "n": 3,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🟢 LONG sinyali (kağıt) — Kabul + kırılım\nKombinasyon: Kabul + kırılım · trader tipi: belirsiz (5dk Δ +75.7 BTC ≈1.2× medyan, inisiyatif eşiği 2× değil)\nGiriş 49501 (piyasa) · Stop 49420 (12:20 dip 49422.8 altı) · Hedef 49675 (önceki gün VAL; sonraki HVN 50887.5 çok uzak) → ücret sonrası ~1.54R\nTetikler: iki 15dk kapanış 4s VAH 49475 üstü (12:00 49476.8, 12:15 49509.5); OI 15dk +%0.065, 1s +%0.026; taker 5dk 2.07, fut Δ 1s +258.7 BTC; Oracle satış duvarları 49550 (86.3 BTC) ve 49593 (46.6 BTC) blöf/çekildi\nYakın duvarlar: ≥10× izlenen duvar yok; Oracle: 49535 spot satış tutuyor (11.7 BTC), 49528.6 vadeli alış kırıldı\nRiskler: 15dk CVD ayı uyumsuzluğu, smart money 30dk akış net short, funding −%0.0019\nKanıt: veri birikiyor (Kabul + kırılım n=3, 1 kazanç)\nMekanizma: Yeni değer (4s VAH 49475 üstü) kabul görüyor, satış savunması çekildi; geç kalan satıcılar kovalamak zorunda kalır."
   }
  ],
- "updated_utc3": "2027-01-01T12:26:07+03:00"
+ "updated_utc3": "2027-01-01T12:34:53+03:00"
 }
