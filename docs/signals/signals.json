@@ -3121,7 +3121,34 @@
     "level": "zayif"
    },
    "text_tr": "Büyük duvar sonucu: BLÖF (15:06 UTC+3, Oracle wall_forward)\n• Vadeli satış duvarı 49494: tepe 892.2 BTC (~44.2 M$, yaklaşık 21× medyan seviye; tahmini, 10 USD kova medyanı ~2.1 M$).\n• İşlem gören 25.76 BTC (%2.9). Kalan %0. Yeniden dolum 0. Not \"crossed_cancelled\": fiyat seviyeye gelince emir iptal edildi, yani yenmedi.\n• Fiyat şimdi 49505.9, seviyenin %0.02 üstünde. Etiketten sonraki tepki +%0.02. 15:00 5dk Δ +178.2 BTC (~3× medyan, fiyat +%0.07), footprint 15:05 FP_STACK_5m long.\n• Tüccar tipi: belirsiz (patlama eşiği %0.15 sağlanmadı).\n• Mekanizma: dev emir fiyatı caydırmak için konmuştu, fiyat yaklaşınca çekildi; gerçek satıcı niyeti yoktu.\n• Kanıt (TB-28 duvar çalışması): blöf 53% vs kontrol 34% (n=17), anlamlı değil.\nAna ve TEST defterde açık işlem yok. Bilgi amaçlı, işlem değildir."
+  },
+  {
+   "id": "LVL-49425-probe-20270101-1523",
+   "time_ms": 1798806227992,
+   "time_utc3": "2027-01-01T15:23:00+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49389.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49425,
+   "kind": "probe",
+   "trigger_values": {
+    "low": 49380,
+    "beyond_pct": 0.091,
+    "fut_delta_5m_1515": -138,
+    "oi_chg_15m_pct": -0.033,
+    "bid_wall_49310_btc": 461,
+    "bid_wall_49310_x_median": 9.5
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (15:23 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı testi · 49425 (4s VAL ve bugünkü VAH aynı seviye): fiyat altına indi. En düşük 49380 (kenarın %0.09 altı), şimdi 49389.8 (%0.07 altı).\n  Prob sırasında: 15:15 5dk vadeli Δ −138 BTC (~2.3× medyan) ama fiyat bu barda sadece −%0.10. OI 15dk −%0.033 (yeni short eklenmiyor). 15:20 footprint FP_STACK_5m short.\n  Önde: 49310'da ~461 BTC alış duvarı (9.5× medyan, 10:37'den beri bu bölgede; 10:46'da \"tutuyor\" almıştı, Oracle 15:17'de bu seviyenin bir önceki halini blöf olarak etiketledi).\n  Tüccar tipi: belirsiz (|Δ| 2.3× ama fiyat hareketi %0.15'in altında, OI düşüyor).\n  Sonraki çalıştırmada sonucu bildireceğim: 15dk kapanış 49425 altında olursa \"kabul\", 15 dk içinde geri içeri dönerse \"red\".\n  Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red). Kanıt: veri birikiyor (önceki prob sayısı n=7, sonuç oranı henüz ölçülmedi)\nAna ve TEST defterde açık işlem yok."
   }
  ],
- "updated_utc3": "2027-01-01T15:09:23+03:00"
+ "updated_utc3": "2027-01-01T15:23:49+03:00"
 }
