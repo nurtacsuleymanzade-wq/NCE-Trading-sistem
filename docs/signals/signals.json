@@ -2407,7 +2407,34 @@
    "mechanism": "VAL altında satıcı katılımı yok; açık artırma fiyatı değer içine geri itiyor.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 08:49\n• Değer kenarı testi · VAL 49125 (günlük + 4s), yine: 08:44'te fiyat 49106.1'e indi (seviyenin %0.039 altı; eşik ≥%0.02), şimdi 49135.3 ile değer içine döndü → \"red\" (15 dk içinde). Test sırasında vadeli 5dk delta sadece +3.9 BTC (satıcı baskısı yok), OI 15dk +%0.01. Bugün VAL altına 3. başarısız deneme (dipler 49098.7 → 49117.6 → 49106.1). Trader tipi: belirsiz (eşik yok). Mekanizma: VAL altında satıcı katılımı yok, fiyat değer içine itiliyor; POC 49212.5 mıknatıs. Kanıt: veri birikiyor."
+  },
+  {
+   "id": "LT-VAH-49300-red-1798784958615",
+   "time_ms": 1798784958615,
+   "time_utc3": "2027-01-01T09:29:00+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49286.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49300,
+   "kind": "red",
+   "trigger_values": {
+    "vah": 49300,
+    "probe_high": 49331.5,
+    "probe_pct": 0.064,
+    "fut_delta_5m_btc": 168.3,
+    "taker_ratio_5m": 2.578,
+    "oi_chg_15m_pct": 0
+   },
+   "mechanism": "Değer kenarında agresif alım yeni katılımcı bulamadı; OI artışı olmadan sonda reddedildi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi · VAH 49300 · red: 09:25 5dk mumunda fiyat VAH'ın %0.064 üstüne çıktı (tepe 49331.5, eşik ≥%0.02), şimdi 49286.7 ile değerin içine döndü. Sonda vadeli 5dk delta +168.3 BTC (09:20, taker alış/satış oranı 2.58), OI 15dk %0.00. Oracle, 49300 (64.8 BTC) ve 49317.9 (43.7 BTC) seviyelerindeki ask'ları \"kırıldı\" diye etiketledi, ama fiyat yukarıda tutunamadı. İşlemci tipi: belirsiz (kural eşikleri karşılanmadı).\nMekanizma: Değer kenarında agresif alıcılar yeni katılımcı bulamadı; OI artmadan yapılan sonda kabul görmedi, fiyat değere geri döndü.\nKanıt: veri birikiyor (n=0 ölçülmüş sonuç). 15dk kapanışı 49300 üstünde olursa sonuç \"kabul\" olarak düzeltilir. Hedefte POC 49212.5 var."
   }
  ],
- "updated_utc3": "2027-01-01T08:49:28+03:00"
+ "updated_utc3": "2027-01-01T09:29:19+03:00"
 }
