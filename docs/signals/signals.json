@@ -4507,7 +4507,130 @@
     "level": "zayif"
    },
    "text_tr": ""
+  },
+  {
+   "id": "TEST-20270101-1859-T3-L-close",
+   "ref_id": "TEST-20270101-1859-T3-L",
+   "book": "test",
+   "time_ms": 1798823869881,
+   "time_utc3": "2027-01-01T20:17+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "TEST Agresyon takibi",
+   "combo_groups": [
+    "TEST Agresyon takibi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 49281.8,
+   "entry": 49084.7,
+   "stop": 48937.4,
+   "target": 49330.1,
+   "result": "win",
+   "pnl_pct": 0.4,
+   "trigger_values": {
+    "high_1m_2014": 49380.0
+   },
+   "mechanism": "Yeni pozisyon açan agresif alıcılar defteri tüketti.",
+   "evidence": {
+    "n": 5,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST KAPANIŞ — LONG · TEST Agresyon takibi (20:17 UTC+3)\nGiriş 49084.7 → çıkış 49330.1 (HEDEF, 20:10–20:14, tepe 49380). Sonuç: +1.67R brüt, ücret sonrası +1.33R.\nTEST defteri toplamı: −1.25R net (5 kapalı: 2 kazanç, 3 kayıp). TEST Agresyon takibi: 2/4 kazanç.\nTrader tipi: inisiyatif. Yakın duvarlar: ≥10× takipli duvar yok (defter ≤3×); Oracle: 49350 vadeli satış 54.7 BTC KIRILDI (23.4 BTC işlem), 49319.6 vadeli satış 26.4 BTC kırıldı, 49326.4/49301.1 vadeli alış 32.5/30.6 BTC kırıldı (geri çekilişte), 49323.4 spot satış 10.9 BTC tutuyor.\nMekanizma: yeni pozisyon açan agresif alıcılar defteri tüketti. Kanıt: veri birikiyor (n=5).\nTest işlemleri sadece ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270101-2017-A",
+   "time_ms": 1798823869881,
+   "time_utc3": "2027-01-01T20:17+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49281.8,
+   "entry": null,
+   "stop": null,
+   "target": 49387.5,
+   "trigger_values": {
+    "delta_5m_2005_btc": 566.6,
+    "delta_5m_2010_btc": 216.2,
+    "median_abs_delta_btc": 52.3,
+    "strength_x": 11.03,
+    "move_pct": 0.378,
+    "target_hvn": 49387.5,
+    "hvn_strength_only_oos_hit": 39.4,
+    "oos_n": 188,
+    "oos_control": 34.9
+   },
+   "mechanism": "Agresif market emirleri defteri pasif emirlerin doldurduğundan hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.394,
+    "n": 188,
+    "control": 0.349,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (20:17 UTC+3) — bilgi, işlem değil\n• Agresyon patlaması LONG (20:05 ve 20:10 5m barları): Δ +566.6 BTC (≈$27.9M, ~11× medyan 52.3, S3, +%0.25–0.38) ve Δ +216.2 BTC (≈4.1×, +%0.186). Önde ince profil (LVN/boşluk). Hedef 49387.5 (HVN/VP): tepe 49380 ile %0.02 kala dokunmadı. Ölçüm (TB-35, 60 dk): HVN hedefi S3|ince n=29 → veri birikiyor; yalnız güç kovası: %39.4 isabet, n=188, kontrol %34.9, karşı yön %35.1, ücret sonrası −%0.08 → zayıf; VP hedefi %44.4, n=286, kontrol %39.7 → zayıf. Uyarı: TB-35'te fiyat aynı mesafeye ters yönde de neredeyse aynı sıklıkta ulaştı (tüm patlamalar HVN'ye %36.8 vs ters %38.9), tüm gruplar ücret sonrası negatif — güç yön değil, oynaklık genişlemesi ölçüyor. Trader tipi: inisiyatif (Δ ≥2× medyan, aynı yönde ≥%0.15, satış duvarları yendi/çekildi). Mekanizma: agresif market emirleri defteri pasif emirlerin doldurduğundan hızlı tüketti.\n• Değer kenarı testi: 4s VAH 49225 probu (20:05) → KABUL: 20:00 15dk barı 49368.2'de kapandı (+%0.29 seviye üstü). Şimdi 49281.8, hâlâ üstte. Ancak OI 15dk −%0.147 (yeni pozisyon yok, short kapanışı ağırlıklı; 60dk short likidasyonu $246K). Mekanizma: müzayede 4s değer üstünü kabul etti, ama OI düşüşü hareketin short kapanışıyla geldiğini gösteriyor. Kanıt: veri birikiyor.\n• Orta duvar KIRILDI (Oracle): vadeli satış 49350 (54.7 BTC ≈ $2.70M, 23.4 BTC işlem), 49319.6 (26.4 BTC, 31.8 BTC işlem) — yükselişte yendi (inisiyatif). Geri çekilişte vadeli alış 49326.4 (32.5 BTC, 16.6 işlem) ve 49301.1 (30.6 BTC, 7.2 işlem) kırıldı. Kanıt (TB-28): kırıldı %50 vs kontrol %39, n=12, anlamlı değil.\n• Orta duvar BLÖF: vadeli satış 49297.2/49290.8/49260.6/49198/49390.8 (40–57 BTC), vadeli alış 49085/49157.2/49168.2/49222/49277.6 (31–43 BTC) — işlem görmeden çekildi. Kanıt (TB-28): blöf %53 vs %34, n=17, anlamlı değil.\n• Şu an trader tipi: tükenme eğilimi — 5m Δ +566.6 → +216.2 → −83.8 BTC (20:15 barı), tepe 49380'den −%0.2 geri. Mekanizma: alıcıların yakıtı azalıyor. Kanıt: veri birikiyor.\n• Short squeeze radarı: 67.3 yaklasiyor (20:01'de bildirildi, değişmedi)."
+  },
+  {
+   "id": "AKIS-20270101-2017-B",
+   "time_ms": 1798823869881,
+   "time_utc3": "2027-01-01T20:17+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49281.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 49225,
+   "kind": "kabul",
+   "trigger_values": {
+    "close_15m_2000": 49368.2,
+    "oi_chg_15m_pct": -0.147
+   },
+   "mechanism": "Müzayede 4s değer üstünü kabul etti; OI düşüşü short kapanışına işaret ediyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 (aynı Akış haberi) 4s VAH 49225 → kabul, 15dk kapanış 49368.2."
+  },
+  {
+   "id": "AKIS-20270101-2017-C",
+   "time_ms": 1798823869881,
+   "time_utc3": "2027-01-01T20:17+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 49281.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 54.7,
+   "usd": 2700000,
+   "x_median": null,
+   "dist_pct": 0.139,
+   "traded_pct": 42.8,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "px": 49350,
+    "peak_btc": 54.7,
+    "traded_btc": 23.43
+   },
+   "mechanism": "Agresif alıcılar satış savunmasını tüketti.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 (aynı Akış haberi) 49350 vadeli satış 54.7 BTC kırıldı."
   }
  ],
- "updated_utc3": "2027-01-01T20:02:29+03:00"
+ "updated_utc3": "2027-01-01T20:17:49+03:00"
 }
