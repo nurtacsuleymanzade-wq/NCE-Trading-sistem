@@ -5478,7 +5478,85 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (22:38, bilgi, işlem değil)\n• Orta duvar · kırıldı (Oracle 22:31): 49114.7 vadeli SATIŞ 68.9 BTC (~$3.38M), 21.4 BTC işlem gördü (%31), alıcılar seviyeyi geçti. Sonra fiyat 49098.2 (−%0.03). trader_type: belirsiz (22:30 5dk Δ +109.7 BTC ≈2× medyan, ama hareket +%0.10 < %0.15). Mekanizma: agresif alıcılar satış emrini yedi. Kanıt: TB-28 kırıldı %50, kontrol %39 (n=12, anlamlı değil).\n• Orta duvar · kırıldı (Oracle 22:33): 49138.9 vadeli SATIŞ 34.0 BTC (~$1.67M), 13.8 BTC işlem gördü (%41). Sonra fiyat −%0.08. trader_type: belirsiz. Kanıt aynı (n=12, anlamlı değil).\n• Orta duvar · tutuyor (Oracle 22:32): 48985.6 spot ALIŞ 24.1 BTC (~$1.18M), fiyata −%0.23, VAL 48975'in hemen üstünde. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\n• Açık LONG (Likidite süpürme, giriş 49006) devam ediyor: tepe 49149.2 (~+1.6R brüt), hedef 49212.5 (bugünün POC'u), stop 48915, şu an 49098.2. OI 15dk −%0.065: yükselişi yine short kapanışları taşıyor.\n• Squeeze: short 67.3 \"yaklaşıyor\" (değişmedi). Balina: sinyal yok.\nBilgi amaçlıdır, tavsiye değildir."
+  },
+  {
+   "time_ms": 1798833244982,
+   "time_utc3": "2027-01-01T22:54:10+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C Orta duvar"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49082.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "x_median": null,
+   "remaining_pct": null,
+   "text_tr": "📡 Akış haberi (22:54, bilgi, işlem değil)\n• Orta duvar · emilim (Oracle 22:46): 49089.6 vadeli ALIŞ 27.1 BTC (~$1.33M), 3.34 BTC işlem gördü (%12), 1 kez yeniden doldu, fiyat geçemedi (şu an 49082.4, seviyenin %0.015 altında, %0.05 kırılım eşiğine ulaşmadı). Sonrasında fiyat −%0.04. trader_type: belirsiz (22:45 5dk Δ −35.3 BTC, 2× medyanın altında). Mekanizma: pasif alıcı satışları emiyor. Kanıt: TB-28 emilim %50, kontrol %37 (n=2, veri birikiyor).\n• Orta duvar · tutuyor (Oracle 22:43): 49069.4 vadeli ALIŞ 47.2 BTC (~$2.32M), 1.36 BTC işlem gördü, 8 kez yeniden doldu; fiyata −%0.03. Sonrasında fiyat −%0.06. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\n• Açık LONG (Likidite süpürme, giriş 49006) devam ediyor: şu an 49082.4 (~+0.8R brüt), tepe 49149.2, hedef 49212.5, stop 48915. Yükseliş 49150'de durdu, 5dk delta hafif negatif (−19.7 / +3.4 / −35.3), OI 15dk −%0.02.\n• Squeeze: short 68.1 \"yaklaşıyor\" (değişmedi). Balina: sinyal yok.\nBilgi amaçlıdır, tavsiye değildir.",
+   "id": "AKIS-20270101-2254-C1",
+   "type": "wall_new",
+   "setup_name": "Akış haberi · orta duvar emilim",
+   "label": "emilim",
+   "side": "bid",
+   "btc": 27.1,
+   "usd": 1330000,
+   "dist_pct": -0.015,
+   "traded_pct": 12,
+   "refills": 1,
+   "trigger_values": {
+    "px": 49089.6,
+    "peak_btc": 27.1,
+    "traded_btc": 3.34,
+    "reaction_pct": -0.04
+   },
+   "mechanism": "Pasif alıcı satışları emiyor.",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   }
+  },
+  {
+   "time_ms": 1798833244982,
+   "time_utc3": "2027-01-01T22:54:10+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C Orta duvar"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49082.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "x_median": null,
+   "remaining_pct": null,
+   "text_tr": "📡 Akış haberi (22:54, bilgi, işlem değil)\n• Orta duvar · emilim (Oracle 22:46): 49089.6 vadeli ALIŞ 27.1 BTC (~$1.33M), 3.34 BTC işlem gördü (%12), 1 kez yeniden doldu, fiyat geçemedi (şu an 49082.4, seviyenin %0.015 altında, %0.05 kırılım eşiğine ulaşmadı). Sonrasında fiyat −%0.04. trader_type: belirsiz (22:45 5dk Δ −35.3 BTC, 2× medyanın altında). Mekanizma: pasif alıcı satışları emiyor. Kanıt: TB-28 emilim %50, kontrol %37 (n=2, veri birikiyor).\n• Orta duvar · tutuyor (Oracle 22:43): 49069.4 vadeli ALIŞ 47.2 BTC (~$2.32M), 1.36 BTC işlem gördü, 8 kez yeniden doldu; fiyata −%0.03. Sonrasında fiyat −%0.06. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\n• Açık LONG (Likidite süpürme, giriş 49006) devam ediyor: şu an 49082.4 (~+0.8R brüt), tepe 49149.2, hedef 49212.5, stop 48915. Yükseliş 49150'de durdu, 5dk delta hafif negatif (−19.7 / +3.4 / −35.3), OI 15dk −%0.02.\n• Squeeze: short 68.1 \"yaklaşıyor\" (değişmedi). Balina: sinyal yok.\nBilgi amaçlıdır, tavsiye değildir.",
+   "id": "AKIS-20270101-2254-C2",
+   "type": "wall_new",
+   "setup_name": "Akış haberi · orta duvar tutuyor",
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 47.2,
+   "usd": 2320000,
+   "dist_pct": -0.03,
+   "traded_pct": 3,
+   "refills": 8,
+   "trigger_values": {
+    "px": 49069.4,
+    "peak_btc": 47.2,
+    "traded_btc": 1.36,
+    "reaction_pct": -0.06
+   },
+   "mechanism": "Yeniden dolan pasif alış emri seviyeyi savunuyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   }
   }
  ],
- "updated_utc3": "2027-01-01T22:38:51+03:00"
+ "updated_utc3": "2027-01-01T22:54:06+03:00"
 }
