@@ -3477,7 +3477,74 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🧪 TEST SHORT — TEST Agresyon takibi (T3) · inisiyatif\nGiriş 49272.9 (piyasa), stop 49420.7 (yapısal stop 49370.6 = %0.20, en az %0.30 kuralıyla genişletildi), hedef 49026.5 (+%0.5; sıradaki POC 49212.5 1R vermiyor).\nR: brüt 1.67R, ücret 0.33R, net 1.33R.\nTetik değerleri: 17:20 barı Δ −124.7 BTC (24s medyan 59.9'un 2.08 katı), hareket −%0.153; OI 15dk +%0.297, 1s +%0.44; taker 0.83.\nDuvarlar: ≥10× takipli duvar yok; Oracle: 49300 vadeli satış 296.8 BTC KIRILDI 17:26 (161.8 BTC işlem), 49283.5 vadeli satış 34.2 BTC tutuyor, 49322 alış (58 BTC) fiyatın üstünde kaldı.\nMekanizma: Yeni pozisyon açan agresif satıcılar (OI ↑) defteri tüketiyor.\nDikkat: 17:20 footprint'te FP_TRAPPED long sinyali var, 17:23 barında Oracle vadeli Δ +0.37M$.\nKanıt: veri birikiyor (TEST T3 n=1, 0 kazanç).\nSadece ölçüm için; ana kurallardan gevşek, öneri değil."
+  },
+  {
+   "id": "TEST-20270101-1728-T3-S-close",
+   "time_ms": 1798814306022,
+   "time_utc3": "2027-01-01T17:38+03:00",
+   "type": "trade_close",
+   "ref_id": "TEST-20270101-1728-T3-S",
+   "book": "test",
+   "direction": "short",
+   "setup_name": "TEST Agresyon takibi",
+   "combo_groups": [
+    "TEST Agresyon takibi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 48810,
+   "entry": 49272.9,
+   "stop": 49420.7,
+   "target": 49026.5,
+   "result": "win",
+   "pnl_pct": 0.4,
+   "trigger_values": {
+    "low_since_entry": 48522,
+    "high_since_entry": 49364.7
+   },
+   "mechanism": "Yeni pozisyon açan agresif satıcılar defteri tüketti.",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST KAPANIŞ · SHORT · TEST Agresyon takibi (T3) · inisiyatif\nGiriş 49272.9 → hedef 49026.5 doldu (17:30–17:35 arası düşüşte; o zamandan beri 1dk tepe 49364.7 < stop 49420.7, stop değmedi). Sonuç: +1.67R brüt, ücret sonrası +1.33R.\nTEST defteri toplam: +0.01R (2 kapanış: 1 kazanç, 1 kayıp). T3 kaydı: 1/2 kazanç.\nSonrası: fiyat 48522'ye kadar düştü, şu an ~48810.\nYakın duvarlar: ≥10× takipli duvar yok; Oracle 48735 vadeli alış 31.5 BTC \"tutuyor\", 48811.9 spot alış 14.6 BTC \"tutuyor\" (eşik altı).\nMekanizma: yeni pozisyon açan agresif satıcılar defteri tüketti. Kanıt: veri birikiyor (n=2).\nTEST işlemleri yalnızca ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270101-1738",
+   "time_ms": 1798814306023,
+   "time_utc3": "2027-01-01T17:38+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 48810,
+   "entry": null,
+   "stop": null,
+   "target": 48667,
+   "trigger_values": {
+    "delta_5m_1730_btc": -2231.6,
+    "live_delta_btc": -2475.6,
+    "strength_x": 41.24,
+    "move_5m_pct": -0.714,
+    "oi_chg_15m_pct": 0.191,
+    "tgt_plus025": 48667,
+    "tgt_plus05": 48545.1,
+    "tgt_plus1": 48301.1,
+    "burst_origin": 49140,
+    "lvl_4hVAL_49375_kabul": 1,
+    "probe_dayLow_49025_low": 48522,
+    "wall_49300_ask_kirildi_btc": 296.8,
+    "wall_49150_ask_blof_btc": 462.1
+   },
+   "mechanism": "Agresif satış emirleri defteri pasif alıcıların doldurabileceğinden hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• Agresyon patlaması · SHORT · inisiyatif: 17:30 5dk barı 49149.6 → 48763.4 (−%0.79), vadeli Δ −2231.6 BTC (~−109M$). Canlı script: 5dk pencere Δ −2475.6 BTC = 41.2× 24s medyan (60.0), −%0.71, kova S3, önü ince (LVN 48787.5), patlama kökeni 49140. Gün dibi 48522 (−%1.0 gün dibi 49025 altı), alış duvarları blöf/kırıldı (Oracle: 48850 77.2, 48888 58.8, 48800 67.8 BTC vadeli alış çekildi; 48703.7 spot alış kırıldı). OI 15dk +%0.19, 1s +%0.34 (yeni short). Son 60dk long likidasyon 1.12M$ vs short 0.04M$.\n Hedefler (60dk, S3|ince OOS): +%0.25 48667: %51.5, n=103, kontrol %47.8, zayıf; +%0.5 48545.1: %35.0, n=103, kontrol %27.1, zayıf; +%1.0 48301.1 (240dk): %27.2, n=103, kontrol %19.8, zayıf. Sıradaki VP 48787.5 fiyata çok yakın (%0.00; kanıt yok, mesafe uyarısı). TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (HVN %36.8 vs ters %38.9), tüm gruplar ücret sonrası negatif — güç yön değil genişleme ölçüyor. Mekanizma: agresif satış emirleri defteri pasif alıcıların doldurabileceğinden hızlı tüketiyor.\n• Değer kenarı testi sonucu · 4s VAL 49375 (17:18 probu): KABUL — 17:15 15dk kapanışı 49149.6 seviyenin altında; sonrası −%1.2 (48810). 17:18 agresyon haberi sonrası hareket: −%1.07.\n• Değer kenarı testi · bugünkü VAL 49100 ve gün dibi 49025: fiyat 48522'ye kadar indi (gün dibinin −%1.0 altı), şu an 48810 (bugünkü VAL'in −%0.59 altı). Prob sırasında 15dk Δ −2233.9 BTC, OI 15dk +%0.19. Dipten +%0.6 geri dönüş var; 17:30 15dk barının kapanışı (17:45) kabul/red gösterecek. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya fiyatı reddeder (red). Kanıt: veri birikiyor.\n• Orta duvar · kırıldı · inisiyatif: 49300 vadeli satış 296.8 BTC (~14.6M$, ~6× medyan), 161.8 BTC işlem gördü (~%55), kalan ~0, fiyat üstüne çıktı (Oracle 17:26; 17:28'de bekletilmişti). Mekanizma: agresif alıcılar satış duvarını yedi ama sonra satış baskısı döndü (fiyat şimdi −%1.0 aşağıda). Kanıt (TB-28): kırıldı %50 vs kontrol %39, n=12, anlamlı değil.\n• Orta duvar · blöf: 49150 vadeli satış 462.1 BTC (Oracle 17:29, işlem görmeden çekildi, refill 0); × medyan ölçülmedi. Mekanizma: emir vurulmadan kaldırıldı. Kanıt (TB-28): blöf %53 vs kontrol %34, n=17, anlamlı değil.\nSqueeze radar: long 27.1 / short 52.9, ikisi de normal. Balina: sinyal yok."
   }
  ],
- "updated_utc3": "2027-01-01T17:28:52+03:00"
+ "updated_utc3": "2027-01-01T17:38:27+03:00"
 }
