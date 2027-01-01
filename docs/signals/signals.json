@@ -4907,7 +4907,154 @@
     "level": "zayif"
    },
    "text_tr": "📡 49269.4 vadeli satış 29 BTC tutuyor (Oracle). Ayrıntı önceki mesajda."
+  },
+  {
+   "time_ms": 1798827263836,
+   "time_utc3": "2027-01-01T21:14:00+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49090.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "x_median": null,
+   "refills": 0,
+   "id": "AKIS-20270101-2114-C1",
+   "type": "wall_new",
+   "setup_name": "Orta duvar",
+   "label": "emilim",
+   "side": "ask",
+   "btc": 33.6,
+   "usd": 1650000,
+   "dist_pct": 0.043,
+   "traded_pct": 22.2,
+   "remaining_pct": null,
+   "trigger_values": {
+    "peak_btc": 33.6,
+    "traded_btc": 7.47,
+    "px": 49111.8
+   },
+   "mechanism": "Alıcılar 49112'ye vurdu, pasif satıcı emdi; fiyat geçemedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 2,
+    "control": 0.37,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 21:14\n• Emilim · satış (ask) 49111.8 vadeli (Oracle 21:13): tepe 33.6 BTC (~$1.65M), yenen 7.47 BTC (~%22), dolum 0, geçilmedi; fiyat 49090.9 (duvar +%0.04 yukarıda), etiket sonrası tepki −%0.04. Trader tipi: belirsiz (son kapalı 5m Δ +17.3 BTC, 2× medyan agresyon yok). Mekanizma: alıcılar 49112'ye vurdu, pasif satıcı emdi; fiyat geçemedi. Kanıt: TB-28 emilim %50 vs kontrol %37, n=2 (anlamlı değil).\n• Kırıldı serisi · alış (bid) vadeli 21:11–21:12: 49130 (35.0 BTC, 14.17 yendi), 49096.1 (40.7 BTC, 18.38 yendi), 49079.2 (30.6 BTC, 10.97 yendi). Fiyat 49066'ya kadar indi (bugünkü VAL 49075'in %0.018 altı — %0.02 kenar testi eşiğine ulaşmadı), şimdi 49090.9. Trader tipi: belirsiz (21:10 barı oluşuyor, Δ −35.2 BTC ≈0.6×; ≥%0.15 hareket + 2× delta yok). Mekanizma: satış agresyonu alış savunmasını tüketti, fiyat VAL'e indi. Kanıt: TB-28 kırıldı %50 vs %39, n=12 (anlamlı değil).\n• Tutuyor · alış (bid) spot 49067.8 (Oracle 21:11): tepe 28.4 BTC, yenen 0; fiyat %0.05 üstünde, VAL bölgesini savunuyor. Kanıt: TB-28 tutuyor %57 vs %59, n=14 (anlamlı değil).\n• 18 blöf (21:03–21:13, hiç işlem görmeden çekildi): alış 49145.7/49128.5/49089/49070.9/49057.1/49100/49152/49122.2/49034.7/49042.6 vadeli, 48968.2/49140.8 spot (20–58 BTC); satış 49261.1/49196.7/49189.2/49100/49128.6 vadeli, 49249.6 spot (24–49 BTC). Mekanizma: görünen boyut niyet değil, iz; dokunulmadan çekildi. Kanıt: TB-28 blöf %53 vs %34, n=17 (anlamlı değil).\nBağlam: fiyat bugünkü değer içinde, VAL 49075'te ret/kabul sınırı (60dk: probed below VAL, back in value); OI 15dk +%0.006, 1s −%0.27 (long çıkışı); squeeze short 67.2 yaklaşıyor (değişmedi), long 41.4 normal. Açık işlem yok (ana ve TEST). TEST T5 adayları atlandı: %0.30 stopla sonraki VP seviyesine hedef <1R net.\nBilgi amaçlıdır, işlem önerisi değildir."
+  },
+  {
+   "time_ms": 1798827263836,
+   "time_utc3": "2027-01-01T21:14:00+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49090.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "x_median": null,
+   "refills": 0,
+   "id": "AKIS-20270101-2114-C2",
+   "type": "wall_gone",
+   "setup_name": "Orta duvar",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 40.7,
+   "usd": 1998000,
+   "dist_pct": 0.011,
+   "traded_pct": 45.2,
+   "remaining_pct": null,
+   "trigger_values": {
+    "px_49130_traded": 14.17,
+    "px_49096_1_traded": 18.38,
+    "px_49079_2_traded": 10.97
+   },
+   "mechanism": "Satış agresyonu alış savunmasını tüketti.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi ek: kırıldı serisi bid 49130/49096.1/49079.2 (ayrıntı yukarıdaki mesajda)."
+  },
+  {
+   "time_ms": 1798827263836,
+   "time_utc3": "2027-01-01T21:14:00+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49090.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "x_median": null,
+   "refills": 0,
+   "id": "AKIS-20270101-2114-C3",
+   "type": "wall_new",
+   "setup_name": "Orta duvar",
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 28.4,
+   "usd": 1394000,
+   "dist_pct": -0.047,
+   "traded_pct": 0,
+   "remaining_pct": null,
+   "trigger_values": {
+    "px": 49067.8,
+    "peak_btc": 28.4
+   },
+   "mechanism": "Spot pasif alıcı VAL bölgesini savunuyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi ek: spot bid 49067.8 tutuyor (28.4 BTC)."
+  },
+  {
+   "time_ms": 1798827263836,
+   "time_utc3": "2027-01-01T21:14:00+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 49090.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "x_median": null,
+   "refills": 0,
+   "id": "AKIS-20270101-2114-C4",
+   "type": "wall_gone",
+   "setup_name": "Orta duvar",
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 57.9,
+   "usd": null,
+   "dist_pct": null,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "trigger_values": {
+    "count": 18
+   },
+   "mechanism": "Dokunulmadan çekilen emirler: boyut niyet değil, iz.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi ek: 21:03–21:13 arası 18 blöf (ayrıntı yukarıda)."
   }
  ],
- "updated_utc3": "2027-01-01T21:01:42+03:00"
+ "updated_utc3": "2027-01-01T21:14:25+03:00"
 }
