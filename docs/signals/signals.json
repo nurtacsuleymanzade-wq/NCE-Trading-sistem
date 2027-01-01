@@ -4630,7 +4630,50 @@
     "level": "zayif"
    },
    "text_tr": "📡 (aynı Akış haberi) 49350 vadeli satış 54.7 BTC kırıldı."
+  },
+  {
+   "id": "AKIS-20270101-2027-C",
+   "time_ms": 1798824472144,
+   "time_utc3": "2027-01-01T20:27+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Orta duvar",
+   "combo_groups": [],
+   "trader_type": "tukenme",
+   "price": 49264.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 34.8,
+   "usd": 1714000,
+   "x_median": null,
+   "dist_pct": -0.009,
+   "traded_pct": 27.9,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "px": 49259.7,
+    "peak_btc": 34.8,
+    "traded_btc": 9.72,
+    "px2": 49285.6,
+    "peak_btc2": 28.0,
+    "traded_btc2": 5.71,
+    "taker_5m_last": 0.78,
+    "oi_chg_15m_pct": -0.09
+   },
+   "mechanism": "Yükselişin yakıtı bitince satıcılar alış savunmasını yedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (20:27 UTC+3) — bilgi, işlem değil\n• Orta duvar KIRILDI (Oracle wall_forward, 20:24): vadeli ALIŞ 49285.6 (28.0 BTC ≈ $1.38M, 5.71 BTC işlem = %20, fiyat altına geçti) ve vadeli ALIŞ 49259.7 (34.8 BTC ≈ $1.71M, 9.72 BTC işlem = %28, refill yok), fiyata uzaklık +%0.04 / −%0.01. Trader tipi: tükenme (49102→49380 +%0.56 itişten sonra 5m taker oranı 1.59→0.54→0.78, alıcı hacmi düştü). Mekanizma: yükselişin yakıtı bitince satıcılar alış savunmasını yedi. Kanıt (TB-28): kırıldı %50 vs kontrol %39, n=12, anlamlı değil.\n• Orta duvar BLÖF (işlem görmeden çekildi): vadeli alış 49250 (118.5 BTC), 49244.4/49228.7/49226.4/49220.2/49212.8 (30–42 BTC); vadeli satış 49371.6/49303.6/49291.5 (31–45 BTC); spot satış 49294 (20.4 BTC). Kanıt (TB-28): blöf %53 vs %34, n=17, anlamlı değil.\n• Bağlam: fiyat 49264.2, bugünkü değer içinde (POC 49212.5, VAH 49525), 4s VAH 49250 hemen altta. OI 15dk −%0.09, 60dk short likidasyonu $167K / long $7.6K → yükseliş short kapanışıyla geldi, yeni alıcı pozisyonu yok. Short squeeze radarı 66.8 yaklasiyor (değişmedi). Kanıt: veri birikiyor."
   }
  ],
- "updated_utc3": "2027-01-01T20:17:49+03:00"
+ "updated_utc3": "2027-01-01T20:27:52+03:00"
 }
