@@ -3322,7 +3322,37 @@
    "mechanism": "Kenar altında kapanış kabul, ama devam yok; 49400 üstü kapanış tuzağa çevirir.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (16:01 UTC+3): bilgi amaçlı, işlem değildir\n• Değer kenarı sonucu · 4s VAL 49400 (15:50 probu): KABUL, ama zayıf. 15:45–16:00 15dk kapanışı ~49361.8, kenarın %0.08 altında. Dip 49241.8. Şimdi 49392.5; fiyat kenarın hemen altına geri geldi (kapanıştan +%0.06, dipten +%0.31).\n  Son 5dk vadeli Δ +36.7 BTC (alış), OI 15dk +%0.65 (yeni pozisyon). Footprint 16:00 PLAIN_MOM_15m short verdi.\n  Tüccar tipi: belirsiz. Tuzak ölçütüne yakın (OI ≥%0.3 ve dönüş ≥%0.2 ✓), ama fiyat 49400 üstüne, değerin içine dönmedi.\n  Mekanizma: kenarın altında kapanış kabul sayılır, ama devam gelmedi. 49400 üstünde kapanış olursa aşağı itenler tuzağa düşmüş olur. Kanıt: veri birikiyor"
+  },
+  {
+   "id": "TEST-20270101-1550-T3-S-close",
+   "ref_id": "TEST-20270101-1550-T3-S",
+   "book": "test",
+   "time_ms": 1798808993245,
+   "time_utc3": "2027-01-01T16:09:00+03:00",
+   "type": "trade_close",
+   "direction": "short",
+   "setup_name": "TEST Agresyon takibi",
+   "combo_groups": [
+    "TEST Agresyon takibi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 49466.6,
+   "entry": 49273.6,
+   "stop": 49426.7,
+   "target": 49027.2,
+   "result": "loss",
+   "pnl_pct": -0.411,
+   "trigger_values": {
+    "high_1m_since_entry": 49469.1,
+    "swing_high_1609": 49469.1
+   },
+   "mechanism": "Yeni pozisyon açan agresif satıcılar defteri tüketiyor.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST KAPANIŞ · SHORT · T3 \"TEST Agresyon takibi\" · inisiyatif\nStop oldu: giriş 49273.6, çıkış 49426.7 (16:05–16:09 yükselişi, en yüksek 49469.1). Sonuç −1R brüt, ücret sonrası -1.32R (%-0.411).\nNeden: satıcıların 49400 altındaki kabulü tutmadı. Fiyat 4s değerin içine döndü, şimdi 49466.6. Yakında ≥10× takipli duvar yok.\nTEST defteri toplamı: -1.32R (1 kapanış, 0 kazanç). T3 kaydı: 0/1 kazanç.\nKanıt: veri birikiyor (n=1). Test işlemleri sadece ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir. Ana defterde işlem yok."
   }
  ],
- "updated_utc3": "2027-01-01T16:02:03+03:00"
+ "updated_utc3": "2027-01-01T16:09:53+03:00"
 }
