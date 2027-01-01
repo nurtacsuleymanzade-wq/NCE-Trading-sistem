@@ -4829,7 +4829,85 @@
     "level": "zayif"
    },
    "text_tr": "📡 12 orta duvar blöf (Oracle, 20:39–20:49). Ayrıntı önceki mesajda."
+  },
+  {
+   "time_ms": 1798826500395,
+   "time_utc3": "2027-01-01T21:02+03:00",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "price": 49164.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "x_median": null,
+   "id": "AKIS-20270101-2102-C1",
+   "type": "wall_gone",
+   "trader_type": "belirsiz",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 54.6,
+   "usd": 2685000,
+   "dist_pct": -0.075,
+   "traded_pct": 59,
+   "remaining_pct": null,
+   "refills": 0,
+   "trigger_values": {
+    "px": 49127.5,
+    "peak_btc": 54.6,
+    "traded_btc": 32.16,
+    "delta_5m_2050_btc": -167.6,
+    "oi_chg_1h_pct": -0.345,
+    "broken_count": 5
+   },
+   "mechanism": "Satıcı alış savunmasını yedi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (21:02, bilgi amaçlı — işlem değil). Fiyat 49164, POC 49212.5'in altında; dip 49116, 4s POC 49112.5'in hemen üstünde.\n• Güncelleme: 20:51'de bildirilen 49230.7 vadeli alış emilimi (31.2 BTC) tutmadı. 20:50 5m barında Δ −167.6 BTC (24s medyanın ~3.2 katı) satış geldi, fiyat 49230'dan 49145'e indi (20:50→20:55 arası −%0.17). Agresyon patlaması koşulu bar içinde doğrulanamadı; şu an patlama yok (5dk 0.37×). Mekanizma: agresif satış pasif alıcıyı tüketti. OI 1s −%0.345, yani hareketi yeni short'lar değil long çıkışları taşıyor.\n• Orta duvar · kırıldı (Oracle, 20:54, tip: belirsiz — OI düşüyor): vadeli alış duvarları 49220.2 (34.6 BTC, 8 işlem), 49186.6 (61, 28), 49178.8 (51.6, 28), 49153.6 (36.1, 8.6), 49127.5 (54.6 BTC, 32.2 işlem). Mekanizma: satıcı alış savunmasını yedi. Kanıt: TB-28 kırıldı %50, kontrol %39 (n=12), anlamlı değil.\n• Orta duvar · tutuyor (Oracle, 21:00): 49269.4'teki vadeli satış duvarı, 29 BTC, 30 kez yenilendi, işlem görmedi; fiyattan +%0.22 uzakta. Mekanizma: üstte pasif satıcı bekliyor. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14), anlamlı değil.\n• Orta duvar · blöf (Oracle, 20:55–21:00, işlem görmeden çekildi): 11 duvar, 20.8–53.6 BTC arası (örneğin satış 49236.3, 53.6 BTC; alış 49056.8, 47.5 BTC). Kanıt: TB-28 blöf %53, kontrol %34 (n=17), anlamlı değil.\n• Bağlam: taker oranı 1.13'e döndü, OI 15dk −%0.039. Short squeeze radarı \"yaklaşıyor\" seviyesinde (67.9, değişmedi). Açık işlem yok; TEST tetiği yok (T3 için OI artışı gerekli)."
+  },
+  {
+   "time_ms": 1798826500395,
+   "time_utc3": "2027-01-01T21:02+03:00",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "price": 49164.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "tier": "orta",
+   "x_median": null,
+   "id": "AKIS-20270101-2102-C2",
+   "type": "wall_new",
+   "trader_type": "belirsiz",
+   "label": "tutuyor",
+   "side": "ask",
+   "btc": 29,
+   "usd": 1426000,
+   "dist_pct": 0.22,
+   "traded_pct": 0,
+   "remaining_pct": null,
+   "refills": 30,
+   "trigger_values": {
+    "px": 49269.4,
+    "peak_btc": 29,
+    "refills": 30
+   },
+   "mechanism": "Üstte pasif satıcı bekliyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "📡 49269.4 vadeli satış 29 BTC tutuyor (Oracle). Ayrıntı önceki mesajda."
   }
  ],
- "updated_utc3": "2027-01-01T20:51:00+03:00"
+ "updated_utc3": "2027-01-01T21:01:42+03:00"
 }
