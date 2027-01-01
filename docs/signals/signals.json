@@ -5617,7 +5617,44 @@
    "mechanism": "Değer kenarında müzayede ya yeni satıcı bulur ya fiyatı reddeder.",
    "evidence": "veri birikiyor",
    "text_tr": "LONG kapandı (stop): Likidite süpürme\n• Giriş 49006 → çıkış 48915 (stop), 23:23. Sonuç −1R brüt, ücret sonrası −1.54R. En yüksek 49149.2'ye çıktı (hedef 49212.5'e 63 dolar kala döndü).\n• Ana defter toplamı: −4.03R (5 işlem, 1 kazanç). Likidite süpürme: 0/1 kazanç (veri birikiyor, n=1). Kabul + kırılım: 1/4.\n• trader_type: belirsiz. Kırılım 5dk barı henüz kapanmadı (Δ −138.5 BTC, OI 15dk +%0.006).\n• Neden: alıcılar bugünün POC'una ulaşamadı, VAL 48975 ve 4s VAL 48950 altına satış geldi. 48985.4'teki vadeli alış duvarı (32.8 BTC, Oracle 23:22 emilim) aşıldı.\n• Yakın duvarlar: ≥10× takipli duvar yok (defter ≤1.7×).\n\n📡 Akış haberi (bilgi, işlem değil)\n• Değer kenarı testi: fiyat 48921.6, bugünün VAL'i 48975'in %0.11 altında, 4s VAL 48950'nin %0.06 altında (en düşük 48906.2). Son 5dk vadeli Δ −71.2 BTC, oluşan bar −138.5 BTC; OI 15dk +%0.006 (değişmiyor). Sonucu (kabul: 15dk kapanış altında / red: 15dk içinde değere dönüş) sonraki çalıştırmada bildireceğim. Mekanizma: değer kenarında müzayede ya yeni satıcı bulur (kabul) ya fiyatı reddeder (red). Kanıt: veri birikiyor.\n• Squeeze: short 68.8 \"yaklaşıyor\" (değişmedi). Balina: sinyal yok.\nKağıt işlemdir, tavsiye değildir."
+  },
+  {
+   "id": "TEST-20270101-2330-T1-S",
+   "time_ms": 1798835471750,
+   "time_utc3": "2027-01-01T23:30:30+03:00",
+   "type": "trade_open",
+   "direction": "short",
+   "setup_name": "TEST Tek kapanış kabulü",
+   "combo_groups": [
+    "TEST Tek kapanış kabulü"
+   ],
+   "trader_type": "belirsiz",
+   "price": 48907.7,
+   "entry": 48907.7,
+   "stop": 49054.4,
+   "target": 48500,
+   "trigger_values": {
+    "close_15m_2315": 48907.7,
+    "val_today": 48975,
+    "val_4h": 48925,
+    "probe_2323_price": 48921.6,
+    "oi_chg_15m_pct": 0.042,
+    "fut_delta_5m_2325_btc": -55.5,
+    "fut_delta_5m_2320_btc": -123.9,
+    "median_abs_delta_btc_approx": 57,
+    "stop_pct": 0.3,
+    "gross_R": 2.78,
+    "fee_R": 0.33,
+    "net_R": 2.45
+   },
+   "mechanism": "Açık artırma bugünkü VAL (48975) ve 4s VAL (48925) altında fiyatı kabul etmeye başlıyor; alıcı duvarı 48901.6 yendi.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST SHORT — TEST Tek kapanış kabulü (T1)\nTrader tipi: belirsiz (son 5dk Δ −55.5 BTC ≈1× medyan; 23:20 barı Δ −123.9 BTC ≈2.2×, −%0.23 — inisiyatif eşiği son 5 barda sağlanmadı)\nGiriş 48907.7 (piyasa) · Stop 49054.4 (%0.30) · Hedef 48500 (bugünün dibi) · Net ≈ +2.45R (ücret 0.33R)\nTetik: 23:15 15dk kapanış ~48907.7 < VAL 48975 ve 4s VAL 48925; OI 15dk +%0.042 (≥−%0.02); son 5dk vadeli Δ −55.5 BTC (aynı yön)\nDuvarlar: ≥10× takipli duvar yok (defter ≤2.3×); Oracle: 48901.6 vadeli alış 42 BTC KIRILDI (66.5 BTC işlem, refill 0), 48955.3/48977.4/49006.1 vadeli satış ~34–41 BTC blöf, 48823.8/48839.5/48867.9 vadeli alış 34–45 BTC blöf\nMekanizma: Açık artırma bugünkü VAL (48975) ve 4s VAL (48925) altında fiyatı kabul etmeye başlıyor; alıcı duvarı 48901.6 yendi.\nKanıt: veri birikiyor (T1 n=1 kapalı; TEST defteri n=5, toplam −1.25R)\nSadece ölçüm — ana kurallardan gevşek, tavsiye değildir.",
+   "book": "test"
   }
  ],
- "updated_utc3": "2027-01-01T23:23:59+03:00"
+ "updated_utc3": "2027-01-01T23:31:11+03:00"
 }
