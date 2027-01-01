@@ -3929,7 +3929,36 @@
    "mechanism": "Agresif emirler duvarı yedi, savunma çöktü.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 C · KIRILDI (Oracle): 18:50–18:59 satış duvarları 49046.5 (22.2 BTC), 49058.9 (39.3 BTC), 49066.3 (26.1 BTC) alıcılar tarafından yendi · inisiyatif; 19:05 49054.2 vadeli ALIŞ 41.7 BTC kırıldı (25.2 BTC işlem, %61) · satıcılar geri döndü. Kanıt: TB-28 kırıldı %50 vs %39 n=12 (anlamlı değil). Bilgi, işlem değil."
+  },
+  {
+   "id": "TEST-20270101-1832-T1-S-close",
+   "ref_id": "TEST-20270101-1832-T1-S",
+   "book": "test",
+   "time_ms": 1798820113491,
+   "time_utc3": "2027-01-01T19:14:45+03:00",
+   "type": "trade_close",
+   "direction": "short",
+   "setup_name": "TEST Tek kapanış kabulü",
+   "combo_groups": [
+    "TEST Tek kapanış kabulü"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 49131.2,
+   "entry": 48973.5,
+   "stop": 49161.1,
+   "target": 48522,
+   "result": "loss",
+   "pnl_pct": -0.483,
+   "trigger_values": {
+    "high_1m_1912": 49172.4
+   },
+   "mechanism": "Değer kenarının ötesinde kabul tutmadı; fiyat değere döndü.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST SHORT KAPANDI (stop) · TEST Tek kapanış kabulü · inisiyatif\nGiriş 48973.5 → çıkış 49161.1 (19:12 tepe 49172.4). Sonuç: −1.26R net (−1R brüt, ücret 0.26R).\nTEST defteri toplam: −2.58R (4 kapanış, 1 kazanç). T1 sicili: 0/1 — veri birikiyor (n=1).\nYakın duvarlar: ≥10× takipli duvar yok (defter ≤3×); Oracle: 49145.5 vadeli satış 51.2 BTC kırıldı (16.2 BTC işlem), 49126/49144.8 vadeli alış 24/27 BTC kırıldı, 48998.6 ve 49014.3 spot alış 26.1/13.9 BTC tutuyor.\nNeden: fiyat 49100 VAL'e geri girdi; değer altı kabul tutmadı.\nTEST işlemleri yalnızca ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-01T19:07:53+03:00"
+ "updated_utc3": "2027-01-01T19:15:15+03:00"
 }
