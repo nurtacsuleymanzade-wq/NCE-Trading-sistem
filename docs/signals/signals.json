@@ -7219,7 +7219,46 @@
    "mechanism": "Agresif piyasa satışları defteri pasif alışların doldurabileceğinden hızlı tüketti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil)\n• A \"Agresyon patlaması\" SHORT — 02:25 5m vadeli barı: net taker Δ −307.9 BTC (≈ −$14.66M), 24s medyan |Δ| 51.2 BTC → 6.0×; fiyat 47365.9 → 47102.7 (−%0.56). Eşik: |Δ| ≥ 2× medyan ve ≥ %0.15 aynı yön ✔. Trader tipi: inisiyatif (Δ 6.0×, −%0.56, Oracle alış duvarları 47165.4 / 47131.8 / 47092 / 47050 blöf = çekildi). Önde: gün dibi 47000.6 (%0.37), 4s VAL 47125 altına 15dk kapanış 47102.7, sonra ince profil. Şu an tepki: 47179.5 (+%0.16); 02:30 barı Δ yalnız −14.3 BTC (satış agresyonu söndü), OI 15dk −%0.05, long liq 60dk $1.38M.\n  Hedef oranları: aggr_reach_live.py 02:35'te çalıştı ama sonraki barı (02:30) ölçtü — orada patlama yok, bu patlamanın kovası için oran yok → veri birikiyor.\n  TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla ulaştı (tüm patlamalar sıradaki HVN'e %36.8 vs ters %38.9), %0.10 ücret sonrası her grup net negatif; güç yön değil aralık genişlemesini ölçüyor — kanıt en iyi \"zayıf\".\n  Mekanizma: agresif piyasa satışları defteri pasif alışların doldurabileceğinden hızlı tüketti.\nTutulanlar: B (4s VAL 47125 probu, dip 47045) 30 dk seviye soğumasında (son 02:23). Ana defter: işlem yok; Likidite süpürme LONG izlemesi iptal (02:30 15dk kapanışı 47102.7 < 47175). TEST: yok (T1/T3 SHORT OI 15dk −%0.046 şartı tutmadı). IG: check.py sinyal yok."
+  },
+  {
+   "id": "AKIS-20270102-0247",
+   "time_ms": 1798847321078,
+   "time_utc3": "2027-01-02T02:47:56+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Akış haberi A · Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 47310.1,
+   "entry": null,
+   "stop": null,
+   "target": 47430,
+   "trigger_values": {
+    "bar_0240_fut_delta_btc": 110.8,
+    "median_abs_delta_btc": 52.1,
+    "delta_mult": 2.13,
+    "bar_0240_move_pct": 0.22,
+    "live_1m_delta_btc": 189.7,
+    "live_1m_mult": 12.6,
+    "oi_chg_15m_pct": -0.016,
+    "t_plus025": 47430,
+    "t_plus025_hit": 0.492,
+    "t_plus05": 47548.3,
+    "t_plus05_hit": 0.307,
+    "t_plus1": 47784.8,
+    "t_plus1_hit": 0.22,
+    "next_vp": 48162.5,
+    "next_vp_hit": 0.31
+   },
+   "mechanism": "Agresif piyasa alışları defteri pasif emirlerin yenileyebileceğinden hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.492,
+    "n": 254,
+    "control": 0.448,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi — 02:47 (UTC+3) · bilgi amaçlı, işlem değil\n• A) Agresyon patlaması LONG — 02:40 5dk vadeli barı: net taker Δ +110.8 BTC (~$5.2M) = 24s medyanın 2.13× (medyan 52.1 BTC; eşik ≥2×), fiyat 47206 → 47309.7 (+%0.22; eşik ≥%0.15). Canlı 1dk: Δ +189.7 BTC, 12.6× (S3), +%0.16. Önü ince (LVN/boşluk, yoğunluk 0.67). Karşı duvarlar: vadeli satış 47313 (44.1 BTC) ve 47350 (31.1 BTC) çekildi (blöf), spot satış 47260.9 kırıldı.\n  Trader tipi: inisiyatif (Δ 2.13× medyan, +%0.22 aynı yön, karşı duvarlar çekildi/yendi).\n  Hedefler (TB-35 OOS Kas–Ara 2026, 60 dk içinde ulaşma; betik 5dk penceresinde \"eşik altı\" dediği için oranlar yalnızca referans):\n   – +%0.25 → 47430: %49.2 (n=254), kontrol %44.8, ters yön %53.5, ücret sonrası −%0.106 · zayıf\n   – +%0.5 → 47548.3: %30.7 (n=254), kontrol %25.4 · zayıf\n   – +%1.0 → 47784.8 (240 dk): %22.0 (n=254), kontrol %18.0 · zayıf\n   – sıradaki VP 48162.5 (+%1.80): %31.0 (n=229), kontrol %29.2 · zayıf — mesafe uyarısı: geçmiş medyan ~%0.5\n  TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla ulaştı (tüm patlamalar sıradaki HVN'e %36.8 vs ters %38.9), her grup %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesini ölçüyor — kanıt en iyi ihtimalle \"zayıf\".\n  Bağlam: fiyat gün ve 24s değerin altında (gün POC 49212.5), 4s değer içinde (VAL 47150 / POC 47762.5); OI 15dk −%0.016 (yeni pozisyon yok → TEST T3 tetiklenmedi).\n  Mekanizma: agresif piyasa alışları defteri pasif emirlerin yenileyebileceğinden hızlı tüketiyor."
   }
  ],
- "updated_utc3": "2027-01-02T02:36:20+03:00"
+ "updated_utc3": "2027-01-02T02:48:42+03:00"
 }
