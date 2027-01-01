@@ -5317,7 +5317,47 @@
    "mechanism": "Dip altındaki stoplar ve long likidasyonları toplandı, satıcının yakıtı bitti; fiyat değere geri kabul edildi.",
    "evidence": "veri birikiyor",
    "text_tr": "📈 LONG sinyali (ana defter, kâğıt üstü) — \"Likidite süpürme\"\nKombinasyon: Likidite süpürme · trader_type: belirsiz (Δ eşik altı: +50.3/+28.7 BTC)\nGiriş 49006 (piyasa) · Stop 48915 (−%0.19) · Hedef POC 49212.5 (sonra VAH 49450)\nR: brüt 2.27R, ücret 0.54R → net 1.73R\nTetikler: 48999.2 swing dibi altına fitil 48926 · long likidasyon 60dk $72k → $194k · 22:00 15dk mumu 48992.9'da VAL 48975 üstünde (değer içinde) kapandı · 5dk Δ +50.3 / +28.7 BTC, taker 1.39 · 49001.3 vadeli satış duvarı 47.9 BTC alıcılarca yendi (13.9 BTC işlem) · OI 15dk +%0.02.\nYakın duvarlar: ≥10× takipli duvar yok; Oracle: 49001.3 satış 47.9 BTC kırıldı · 48956.7 alış 24.1 BTC tutuyor · 49076.9 spot satış 24.5 BTC tutuyor (19 yenileme) · 49100 satış ~$5.2M (2.5× medyan).\nMekanizma: dip altındaki stoplar/long likidasyonları toplandı, satıcının yakıtı bitti, fiyat değere geri kabul edildi.\nKanıt: veri birikiyor (n=0 — bu kurulumun kapanmış işlemi yok). Ana defter toplamı şu an −2.49R (4 işlem, 1 kazanç).\n\n📡 Akış (bilgi): 22:08 49001.5 vadeli satış 70.5 BTC (~$3.5M) blöf, dokunulmadan çekildi (TB-28 blöf %53, kontrol %34, n=17, anlamlı değil) · Squeeze: short 67.7 \"yaklaşıyor\" (değişmedi), long normal.\nKâğıt üstü ölçüm; tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270101-2225-C1",
+   "time_ms": 1798831558768,
+   "time_utc3": "2027-01-01T22:25:43+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi · orta duvar tutuyor",
+   "combo_groups": [
+    "C Orta duvar"
+   ],
+   "trader_type": "belirsiz",
+   "price": 49072.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 22.2,
+   "usd": 1090000,
+   "x_median": null,
+   "dist_pct": 0,
+   "traded_pct": 0.1,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "px": 49048.8,
+    "peak_btc": 22.2,
+    "traded_btc": 0.03,
+    "reaction_pct": 0.05
+   },
+   "mechanism": "Pasif spot alıcısı geri dönüşü destekliyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (22:25, bilgi — işlem değil)\n• Orta duvar · tutuyor (Oracle 22:19): 49048.8 spot ALIŞ 22.2 BTC (~$1.09M), 0.03 BTC işlem gördü, o an fiyata %0.00 mesafedeydi. Sonrasında fiyat 49046.5 → 49072.5 (+%0.05). trader_type: belirsiz. Mekanizma: pasif spot alıcısı geri dönüşü destekliyor. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\n• Açık LONG (Likidite süpürme, giriş 49006) devam ediyor: fiyat 49072.5 (+0.73R brüt), stop 48915, hedef 49212.5. Son iki 5dk Δ +85.8 / +105.4 BTC, ama OI 15dk −%0.075: yükselişi yeni alıcılar değil short kapanışları taşıyor.\n• Squeeze: short 67.3 \"yaklaşıyor\" (değişmedi), long normal. Balina: sinyal yok.\nBilgi amaçlıdır, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-01T22:15:56+03:00"
+ "updated_utc3": "2027-01-01T22:26:00+03:00"
 }
