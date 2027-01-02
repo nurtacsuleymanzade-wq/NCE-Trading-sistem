@@ -7783,7 +7783,45 @@
    "mechanism": "Fiyatın altında büyük pasif alış emri; Oracle'da çok sayıda alış duvarı işlem görmeden çekildi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (04:52) — bilgi amaçlıdır, işlem sinyali değildir\n• C · Yeni orta duvar (alış): 47150 · ~288.4 BTC (~$13.6M) · 8.4× medyan · fiyata uzaklık −%0.06. Eşik: ≥5× medyan ve ≥20 BTC, ±%0.5 içinde. Tip: belirsiz. Mekanizma: fiyatın hemen altında büyük pasif alış emri var; sonuç (tutuyor/emilim/blöf/kırıldı) ölçülünce bildirilecek. Kanıt: veri birikiyor.\n• Oracle vadeli alış duvarları 04:45–04:49: 47161.1 (46.2 BTC), 47138.2 (52.2), 47110.4 (38.1), 47086.6 (42.8), 47085.1 (51.3), 47069.5 (39.3), 47065.6 (50.5) → BLÖF (hiç işlem görmeden çekildi, %0 işlendi); 47173.4 (42.1 BTC) → KIRILDI (16.1 BTC işlendi), tip: belirsiz. Mekanizma: VAH 47075 üstünde destek görüntüsü veren emirler çekildi, yani alt taraf savunması gerçek değil; ama satıcı da agresif değil (5dk Δ −42.6 / −37.2 BTC, küçük). Kanıt (TB-28): blöf %53 / kontrol %34 (n=17), kırıldı %50 / kontrol %39 (n=12); ikisi de anlamlı değil.\nBağlam: fiyat 47177.7, bugünkü VAH 47075 üstünde iki 15dk kapanış var (kabul); 4s POC 47162.5; OI 1s +%0.51; short squeeze skoru 73.2 (yaklaşıyor, değişmedi)."
+  },
+  {
+   "id": "AKIS-20270102-0506",
+   "time_ms": 1798855560000,
+   "time_utc3": "2027-01-02T05:06:00+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "C Orta duvar kayboldu",
+    "Oracle emilim",
+    "Oracle blöf/kırıldı"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47262.5,
+   "label": "yeni",
+   "side": "bid",
+   "btc": 288.4,
+   "usd": 13600000,
+   "x_median": 8.4,
+   "dist_pct": -0.24,
+   "traded_pct": null,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "gone_how": "olculemedi",
+   "trigger_values": {
+    "wall_px": 47150,
+    "low_5m_0450": 47125.4,
+    "fut_delta_5m_0450": -276.6,
+    "oracle_ask_absorb_47198_traded": 15.67,
+    "oracle_bid_absorb_47160_traded": 5.43,
+    "oracle_ask_bluffs_0503": 3,
+    "fut_delta_5m_0500": 280.3
+   },
+   "mechanism": "Değer alanı içinde iki taraf pasif emirle karşılık veriyor; üstteki satış emirleri çekiliyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (05:06) — bilgi amaçlıdır, işlem sinyali değildir\n• C · Orta duvar kayboldu: 47150 alış (~288 BTC, 8.4× medyan, 04:52'de bildirilmişti) — 04:50 mumunda fiyat 47125.4'e inip seviyeyi %0.05 geçti (5dk Δ −276.6 BTC), ardından duvar defterden kalktı. Seviyede işlenen hacim ölçülemedi, Oracle etiketi yok → etiket yok (çekildi mi yendi mi belirsiz). Kanıt: veri birikiyor.\n• Oracle emilim · responsif: 04:58 vadeli SATIŞ 47198.6 (23.7 BTC, 15.67 işlendi ≈%66, 4 yeniden dolum) ve 04:56 vadeli ALIŞ 47160 (26.2 BTC, 5.43 işlendi ≈%21). Mekanizma: 47160–47200 arasında iki taraf da pasif emirle karşılık verdi → POC 47162.5 çevresinde denge. Kanıt (TB-28): emilim %50 / kontrol %37 (n=2), anlamlı değil.\n• Oracle satış tarafı blöfleri 05:03–05:04: vadeli satış 47261.3 (41.5 BTC), 47269.9 (41.2), 47277.0 (66.6) işlem görmeden çekildi; ayrıca 04:55 vadeli satış 47159 (161.8 BTC) fiyat geçmeden iptal edildi. Spot satış 47244.6 ve 47260.5 kırıldı (6.2 / 4.8 BTC işlendi). Tip: belirsiz. Mekanizma: fiyatın üstündeki satış emirleri geri çekiliyor, alıcılar spot satıcıları tüketiyor → yukarı yol şimdilik açık. Kanıt (TB-28): blöf %53 / kontrol %34 (n=17), kırıldı %50 / kontrol %39 (n=12); anlamlı değil.\n• Bilgi (A eşiği altında): 05:00 5dk vadeli Δ +280.3 BTC (~5.5× medyan) ama hareket +%0.10 (<%0.15) → agresyon patlaması sayılmadı.\nBağlam: fiyat 47262.5, bugünkü VAH 47125 üstünde (05:00 15dk kapanış 47168.6); önde 4s HVN 47362.5 ve gün tepesi 47375; OI 1s +%0.58; short squeeze 68.8 (yaklaşıyor, değişmedi)."
   }
  ],
- "updated_utc3": "2027-01-02T04:52:50+03:00"
+ "updated_utc3": "2027-01-02T05:06:18+03:00"
 }
