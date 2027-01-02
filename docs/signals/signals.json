@@ -8958,7 +8958,77 @@
    "refills": 0,
    "tier": "orta",
    "text_tr": "📡 Akış haberi (10:27, bilgi amaçlı — işlem değil)\nFiyat 47016.4 · POC 46937.5 üstünde, değer içi (gün VAH 47200, 4s VAH 47075'e doğru). 1dk tepe 47048.1. Son iki 5dk vadeli Δ +4.82M$ / +3.68M$ (alıcılar önde), OI 15dk −%0.034 (yükseliş short kapanışıyla, yeni pozisyonla değil).\n• Orta duvarlar 10:16–10:26 (eşik ≥5× medyan & ≥20 BTC; Oracle wall_forward):\n – KIRILDI (vadeli alış, 10:16): 46965.2 (29.5 BTC, işlenen 10.5) ve 46953.1 (20.9, işlenen 7.1) — sonra fiyat geri yukarı döndü, şimdi ~%+0.11 üstünde. Trader tipi: belirsiz.\n – BLÖF (dokunulmadan çekildi): satış 47029.1 (40.6), 47057.6 (31.2), 47067 (50.5), 47073.8 (40.5); alış 47011 (46.7), 46934.7 (41.8), 46914.2 (30.2), 46889.7 (36.7).\n Mekanizma: yukarıdaki satış duvarları fiyat gelmeden çekiliyor → direnç zayıf; ama OI düşüyor, yükseliş yeni alıcıdan çok short kapanışı.\n Kanıt: TB-28 — blöf %53 vs kontrol %34 (n=17), kırıldı %50 vs %39 (n=12); anlamlı değil.\nSıkışma radarı normal (short 62.4). Bilgi amaçlıdır, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270102-1037",
+   "time_ms": 1798875437251,
+   "time_utc3": "2027-01-02T10:37:10+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46804.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "delta_5m_btc": -211.1,
+    "median_abs_delta_btc": 71,
+    "strength_mult": 2.97,
+    "move_pct": -0.279,
+    "bucket_S2": 2,
+    "target_vp_46375": 0.342,
+    "target_025_46702": 0.416,
+    "target_05_46585": 0.273,
+    "burst_origin": 46950
+   },
+   "mechanism": "Agresif piyasa satışları defteri pasif alışlardan hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.342,
+    "n": 73,
+    "control": 0.32,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (10:37, bilgi amaçlı — işlem değil)\nFiyat 46804.3 · 47048'de 4s VAH (47050) reddinden sonra POC 46937.5 altına, 4s VAL 46775'e doğru düştü; değer içi.\n• 🔻 Agresyon patlaması SHORT · inisiyatif: 10:31 5dk vadeli net Δ −211.1 BTC (≈ −9.86M$), 24s medyanın 2.97× (kova S2), bar içi fiyat −%0.279 (eşik: ≥2× ve ≥%0.15 ✔). Alışlar yendi (aşağıya bak). Önde hacim profili ince (LVN/boşluk). Patlama başlangıcı ~46950.\n Hedefler (TB-35 OOS Kas–Ara 2026, 60 dk içinde ulaşma; S2 kovası):\n – +%0.25 → 46702.0: %41.6 (n=77), kontrol %44.9, ters yön %54.5, ücret sonrası −%0.122 — kanıt yok\n – +%0.5 → 46584.9: %27.3 (n=77), kontrol %25.2, ters %29.9, −%0.125 — zayıf\n – sıradaki VP / gün dibi 46375.3 (%0.95): %34.2 (n=73), kontrol %32.0, ters %37.0, −%0.101 — zayıf (240dk gün dibi: %34.9, n=63, kontrol %31.2)\n – +%1.0 → 46350.8 (240dk): %19.5 (n=77), kontrol %17.5 — zayıf\n ⚠️ TB-35: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (tüm patlamalar sıradaki HVN %36.8 vs ters %38.9); tüm gruplar ücret sonrası negatif → güç yön değil, aralık genişlemesi ölçüyor; kanıt en iyi \"zayıf\".\n Mekanizma: agresif piyasa satışları defteri pasif alışların yenileyebileceğinden hızlı tüketti.\n• Duvar sonuçları 10:31–10:36 (Oracle wall_forward):\n – KIRILDI · inisiyatif: 46800 vadeli alış 143.7 BTC (≈$6.7M) — işlenen 127.3 BTC (%89), kalan ~%0, refill yok; fiyat şimdi seviyede/hemen üstünde (46784 dibi gördü).\n – KIRILDI: 46819 vadeli alış (34.8 BTC, işlenen 156.2), 46900.1 vadeli alış (38.3, işlenen 57.3), 46936.4 vadeli alış (30.0, işlenen 5.8).\n – TUTUYOR: 46968.4 spot satış (27.6 BTC, işlenmedi) — yukarıdaki direnç.\n Kanıt: TB-28 — kırıldı %50 vs kontrol %39 (n=12), anlamlı değil.\n• Long likidasyonları 60 dk $95.6k (short $13.6k); OI 15dk −%0.005 (yeni short pozisyon artışı yok). Sıkışma radarı normal (long 53.7, short 62.4).\nİzlenen: 4s VAL 46775 ve 4s dip 46700 testi (değer kenarı). Bilgi amaçlıdır, tavsiye değildir."
+  },
+  {
+   "id": "WALL-20270102-1036-46800B",
+   "time_ms": 1798875437251,
+   "time_utc3": "2027-01-02T10:37:10+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Duvar sonucu",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46804.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "peak_btc": 143.7,
+    "traded_btc": 127.31
+   },
+   "mechanism": "Agresif satıcılar alış duvarını yedi, savunma kırıldı.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 143.7,
+   "usd": 6725160,
+   "x_median": null,
+   "dist_pct": -0.01,
+   "traded_pct": 89,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "buyuk",
+   "text_tr": "🧱 Duvar KIRILDI · inisiyatif: 46800 vadeli ALIŞ 143.7 BTC (≈$6.7M), işlenen 127.3 BTC (%89), kalan ~%0, refill yok; fiyat 46804 (seviyede). Mekanizma: agresif satıcılar alış duvarını yedi. Kanıt: TB-28 kırıldı %50 vs kontrol %39 (n=12), anlamlı değil. Bilgi amaçlı."
   }
  ],
- "updated_utc3": "2027-01-02T10:27:42+03:00"
+ "updated_utc3": "2027-01-02T10:37:19+03:00"
 }
