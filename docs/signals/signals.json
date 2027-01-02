@@ -11408,7 +11408,47 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🧪 TEST — İŞLEM KAPANDI ✅ HEDEF\nTEST-20270102-2105-T1-L · TEST Tek kapanış kabulü · LONG · trader tipi: inisiyatif\nGiriş 47261.1 → çıkış 47575 (hedef; 21:16'da 1dk tepe 47700). Stop başabaştaydı (47261.1).\nSonuç: brüt +2.21R, ücret −0.33R → net +1.88R (+%0.66).\nTEST defteri toplamı: −1.21R net (18 kapalı işlem, 7 kazanç).\nTEST Tek kapanış kabulü kaydı: 4 işlemde 2 kazanç.\nYakındaki duvarlar: Oracle 21:16–21:18: vadeli alış 47538.8 (30.2 BTC, 114.7 işlem) kırıldı, spot alış 47592.5 (12.8) kırıldı; vadeli alış 47555 (53.7), 47520.3 (25.4), 47446 (83.7) blöf; vadeli satış 47692.4 (76.4) blöf. ≥10× takipli duvar yok.\nKanıt: veri birikiyor (n=4); kontrol için tüm kapalı test işlemlerinin kazanç payı 7/18. Test işlemleri yalnızca ölçümdür, ana kurallardan gevşektir, öneri değildir."
+  },
+  {
+   "id": "TEST-20270102-2122-T4-S",
+   "time_ms": 1798914102350,
+   "time_utc3": "2027-01-02T21:22+03:00",
+   "type": "trade_open",
+   "book": "test",
+   "direction": "short",
+   "setup_name": "TEST Tükenme dönüşü",
+   "combo_groups": [
+    "TEST Tükenme dönüşü"
+   ],
+   "trader_type": "tukenme",
+   "price": 47516,
+   "entry": 47516,
+   "stop": 47723.9,
+   "target": 46987.5,
+   "trigger_values": {
+    "push_low": 46918.7,
+    "push_high": 47700,
+    "push_pct": 1.67,
+    "delta_5m_2100": 68,
+    "delta_5m_2105": 62.3,
+    "delta_5m_2110": 113.6,
+    "push_avg_delta": 81.3,
+    "delta_5m_2115": -440,
+    "close_5m_2115": 47498.1,
+    "fp_div_5m_2120_short_delta_z": -1.24,
+    "short_liq_60m_usd": 1334487,
+    "oi_15m_pct": -0.292,
+    "stop_pct": 0.44,
+    "plus_1R": 47308.1
+   },
+   "mechanism": "Yukarı itişin yakıtı bitti: fiyat gün yükseğine çıkarken agresif alım negatife döndü (Δ −440), short kapatma yakıtı tükeniyor.",
+   "evidence": {
+    "n": 3,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST SHORT — TEST Tükenme dönüşü\nTrader tipi: tükenme (46918.7→47700 itiş +%1.67; itiş ortalaması 5dk Δ +81 BTC → 21:15 barında Δ −440 BTC = ≤%50 eşiği; 21:20 footprint DIV short, delta_z −1.24; OI 15dk −%0.29)\nGiriş 47516 (piyasa) · Stop 47723.9 (itiş tepesi 47700 + %0.05; mesafe %0.44) · Hedef 46987.5 (bugünkü POC, daha yakın olan)\nR: brüt 2.54R, ücret 0.229R → net 2.31R · +1R seviyesi 47308.1\nYakındaki duvarlar: Oracle 21:19–21:20: vadeli satış 47541.4 (32 BTC) tutuyor; vadeli alış 47532 (31), 47491 (53.6) ve spot satış 47543.8 (20.3) blöf (geçilirken iptal); ≥10× takipli duvar yok (defter en fazla 2.1×).\nMekanizma: Yukarı itişin yakıtı bitti: fiyat gün yükseğine çıkarken agresif alım negatife döndü (Δ −440), short kapatma yakıtı tükeniyor.\nKanıt: veri birikiyor (n=3). Not: 60dk short likidasyon toplamı $1.33M (21:16 tepesinde arttı, sonrasında sönüyor).\nTest işlemleri yalnızca ölçümdür, ana kurallardan gevşektir, öneri değildir.",
+   "rules_v": "2027-01-02"
   }
  ],
- "updated_utc3": "2027-01-02T21:19:21+03:00"
+ "updated_utc3": "2027-01-02T21:21:43+03:00"
 }
