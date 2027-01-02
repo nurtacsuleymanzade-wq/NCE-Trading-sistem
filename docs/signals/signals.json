@@ -8865,7 +8865,64 @@
    "refills": 0,
    "tier": "orta",
    "text_tr": "📡 Akış haberi (10:02, bilgi amaçlı — işlem değil)\nFiyat 46916.9 · günlük POC 46937.5 hemen altı, değer içi (VAL 46650–VAH 47200); 4s POC 46987.5. Denge / dar aralık (1dk 46888–46954).\n• Orta duvarlar 09:49–10:01 (eşik ≥5× medyan & ≥20 BTC; Oracle wall_forward etiketleri):\n – KIRILDI: 46893.8 vadeli alış (25.2 BTC, işlenen 16.8 ≈ %67, 09:51) — satıcılar yedi; fiyat sonra 46888'e indi, şimdi ~%+0.05 üstünde. Trader tipi: belirsiz (09:57 5dk vadeli Δ −1.97M$, inisiyatif eşiği yok).\n – TUTUYOR: 46950.9 spot satış (21.3 BTC, işlenen 0.23, 09:57) — fiyatın %0.07 üstünde; 46958/46966/46995 spot satışlar da tutuyor ama <20 BTC.\n – BLÖF (dokunulmadan çekildi): satış 46952.4 (31.6), 46963.4 (42.6), 46970.3 (57), 46972.7 (38.9), 46973.9 (35.5), 46976.3 (43.7), 47003.4 (48), 47015.5 (30.7), 47023.1 (28), 47040.8/47041 (~29); alış 46904 (35.4), 46894.4 (37.9), 46880.1 (29.8), 46841.3 (30.6), 46820.4 (47), 46818.4 (26.4), 46817.9 (37).\n Mekanizma: iki tarafta da büyük emirler test edilmeden çekiliyor → gerçek savunma yok; fiyat POC çevresinde dengede, OI 15dk −%0.07 (pozisyon kapanıyor).\n Kanıt: TB-28 duvar çalışması — blöf %53 vs kontrol %34 (n=17), kırıldı %50 vs %39 (n=12), tutuyor %57 vs %59 (n=14); hiçbiri anlamlı değil.\n• Sıkışma radarı: short squeeze 66.2 \"yaklaşıyor\" (değişmedi), long normal.\nBilgi amaçlıdır, tavsiye değildir."
+  },
+  {
+   "time_ms": 1798874167127,
+   "time_utc3": "2027-01-02T10:16:10+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "price": 46974.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (10:16, bilgi amaçlı — işlem değil)\nFiyat 46974.2 · günlük ve 4s POC 46937.5 üstünde, değer içi (gün VAL 46650–VAH 47200; 4s VAH 47075). Dar aralık 46890–46994.\n• Orta duvarlar 10:04–10:15 (eşik ≥5× medyan & ≥20 BTC; Oracle wall_forward):\n – KIRILDI (vadeli satış, 10:04): 46964.1 (26.8 BTC, işlenen 35.3) ve 46937.7 (23.7, işlenen 8.8) — alıcılar yedi; fiyat şimdi 46964 üstünde. Trader tipi: belirsiz (5dk vadeli Δ +1.56M$, inisiyatif eşiği karşılanmadı).\n – EMİLİM · responsif: 46921.9 vadeli alış (21.8 BTC, işlenen 1.72 ≈ %8, 10:11) — satıcılar seviyeyi geçemedi; fiyat sonra %+0.11 yukarıda. (İşlenen %30'un altında, sinyal eşiği değil.)\n – Ayrıca 10:10: 46937.1 vadeli alış (19.6 BTC, işlenen 14.2) kırıldı, ardından fiyat geri yukarı döndü.\n – BLÖF (dokunulmadan çekildi): satış 46958.6 (36.5), 46971.9 (31.6), 46993.5 (33.5), 47032.8 (34.1), 47044.3 (33.6); alış 46898.4 (40.1), 46850.1 (37.7), 46838.8 (35.1).\n – 46944.6 spot satış (22.7 BTC) tutuyordu; fiyat üstüne çıktı.\n Mekanizma: yukarıdaki satış emirleri yenildi, aşağıdaki alış emilimi tuttu → POC üstünde kısa vadeli kabul; ama iki tarafta da büyük emirler çekiliyor, gerçek savunma zayıf.\n Kanıt: TB-28 — kırıldı %50 vs kontrol %39 (n=12), emilim %50 vs %37 (n=2), blöf %53 vs %34 (n=17); hiçbiri anlamlı değil.\n• Sıkışma radarı: short squeeze \"yaklaşıyor\"dan NORMAL'e döndü (skor 63.9; önceki 65.6). Long normal. OI 15dk −%0.025, 1s −%0.10; likidasyonlar 60dk düşük (long $7.7k, short $4.4k).\nBilgi amaçlıdır, tavsiye değildir.",
+   "id": "AKIS-20270102-1016",
+   "type": "wall_gone",
+   "setup_name": "Akış haberi C",
+   "trader_type": "belirsiz",
+   "trigger_values": {
+    "broken_ask_46964_btc": 26.8,
+    "broken_ask_46964_traded_btc": 35.3,
+    "broken_ask_46937_btc": 23.7,
+    "absorb_bid_46921_btc": 21.8,
+    "absorb_bid_46921_traded_btc": 1.72,
+    "squeeze_short_score": 63.9
+   },
+   "mechanism": "Satış duvarları yenildi, alış emilimi tuttu; fiyat POC üstünde kabul ediliyor.",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 26.8,
+   "usd": 1258638,
+   "x_median": null,
+   "dist_pct": 0.02,
+   "traded_pct": 100,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta"
+  },
+  {
+   "time_ms": 1798874167127,
+   "time_utc3": "2027-01-02T10:16:10+03:00",
+   "direction": null,
+   "combo_groups": [],
+   "price": 46974.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "evidence": "veri birikiyor",
+   "text_tr": "",
+   "id": "AKIS-20270102-1016-SQ",
+   "type": "squeeze",
+   "setup_name": "Sıkışma radarı",
+   "trader_type": "belirsiz",
+   "trigger_values": {
+    "short_squeeze_score": 63.9,
+    "short_squeeze_prev": 65.6
+   },
+   "mechanism": "Short kalabalığı baskısı azaldı."
   }
  ],
- "updated_utc3": "2027-01-02T10:02:27+03:00"
+ "updated_utc3": "2027-01-02T10:16:08+03:00"
 }
