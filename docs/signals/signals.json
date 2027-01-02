@@ -9990,7 +9990,38 @@
    "mechanism": "Değer kenarında müzayede yeni satıcı buluyor ya da fiyatı reddediyor",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi — 15:39 (UTC+3) · bilgi, işlem değil\nFiyat 46989.8 · POC 47162.5'in altında; bugünkü değer alanı içinde (VAL 46850).\n\n• Değer kenarı testi (B) — 4s VAL 47000: fiyat 15:30'dan beri altında, dip 46941.3 (−%0.12 ötesinde; eşik ≥%0.02). Sondaj sırasında vadeli 5dk Δ: 15:25 −291.2 BTC, 15:30 −162.1 BTC; OI 15dk −%0.055 (düşüyor, yani yeni short az, uzun pozisyon kapanışı ağırlıklı). Footprint 15:30: PLAIN_MOM_5m short (delta_z −2.32). Sonuç 15:45 15dk kapanışıyla bildirilecek: kabul (47000 altında kapanış) ya da red (15 dk içinde geri). Tüccar tipi: belirsiz (son 5dk hareket −%0.08, eşik altında). Mekanizma: değer kenarında müzayede ya yeni satıcı buluyor (kabul) ya da fiyatı reddediyor (red). Kanıt: veri birikiyor.\n• 15:29 Agresyon patlaması (SHORT, 47065) takibi: şu an 46989.8 (−%0.16); hedef −%0.25 (46947.5) ve VP 46937.5 henüz görülmedi (dip 46941.3). 15 dk sonucu 15:44'te.\n• Orta duvar (C) 15:35–15:38: yalnızca blöfler — vadeli alış 46920.2 (47.7), 46956.3 (40.8), 46938.1 (36.4), 46912.5 (32); vadeli satış 47095.2 (38.9), 47137.7 (37.3), 47080.5 (36.7). Kanıt: TB-28 blöf %53 / kontrol %34 (n=17), anlamlı değil.\nAçık işlem yok (ana, TEST, IG). Kare radarı: long normal 53.7, short normal 60.4 · Balina: sinyal yok."
+  },
+  {
+   "id": "AKIS-20270102-1550",
+   "time_ms": 1798894249032,
+   "time_utc3": "2027-01-02T15:50:00+03:00",
+   "type": "level_test",
+   "kind": "kabul",
+   "level": 47000,
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "B",
+    "A-sonuc",
+    "C"
+   ],
+   "trader_type": "tukenme",
+   "price": 47009.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "close_15m_1530": 46984.1,
+    "probe_low": 46925.3,
+    "oi_chg_15m_pct": -0.144,
+    "delta_5m_1540_btc": -40,
+    "push_avg_delta_btc": -192,
+    "aggr_1529_15m_chg_pct": -0.17
+   },
+   "mechanism": "Değer kenarında yeni satıcı katılımı sınırlı; satış yakıtı azalıyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 15:50 (UTC+3) · BTCUSDT 47009.8\nBilgi amaçlıdır, işlem sinyali değildir.\n\n• B sonucu — 4s VAL 47000 sondajı (15:30): KABUL (kural gereği). 15:30–15:45 15dk mumu 46984.1'de, seviyenin %0.03 altında kapandı. Sondaj dibi 46925.3 (−%0.16). Sonrasında fiyat 15:49'da 47009.8 ile seviyenin üstüne döndü (+%0.055). Yani kabul zayıf: aşağıda kalıcılık yok. OI 15dk −%0.144 (long pozisyonlar kapanıyor, yeni short girmiyor). Mekanizma: değer kenarında yeni satıcı katılımı sınırlı kaldı. Kanıt: veri birikiyor.\n• A sonucu — 15:29 Agresyon patlaması SHORT (47065.2), 15dk kontrolü: 15:44'te 46984.1 (−%0.17). Dip 46925.3 ile 46947.5 ve 46937.5 hedeflerine ulaşıldı, 46829.9'a ulaşılmadı. 1 saatlik kontrol 16:29'da. (TB-35 uyarısı: güç, yönü değil aralık genişlemesini ölçer.)\n• Tükenme izi (trader tipi: tükenme). 47225→46925 arası −%0.64'lük düşüşten sonra 15:40 5dk vadeli Δ −40 BTC oldu. Bu, düşüşün ortalamasının (≈−192 BTC/5dk) %50'sinin altında. Footprint 15:45'te FP_EXHAUST_5m (long) verdi, 46984.1'de satıcı tükenmesi. Mekanizma: satış yakıtı azaldı. TEST T4 koşulu oluştu ama işlem açılmadı: %0.30 minimum stopla (46868.8) en yakın POC hedefi 47137.5/47162.5 ücret sonrası 1R'nin altında kalıyor.\n• C duvarlar (Oracle wall_forward):\n – EMİLİM · responsif — vadeli satış 46985.2, 37.6 BTC (≈$1.77M). İşlem gören %8.9, 2 dolum. Sonra fiyat üstüne çıktı (+%0.05).\n – EMİLİM · responsif — vadeli satış 47043.7, 23.9 BTC (≈$1.12M). İşlem gören %8, 11 dolum. Fiyatın %0.07 üstünde, direnç olarak duruyor.\n – TUTUYOR (15:39) — vadeli satış 46994.3, 33.4 BTC. Fiyat şimdi %0.03 üstünde; ≥%0.05 geçmediği için henüz kırılmış sayılmaz.\n – BLÖF (çekildi, işlem yok) — satış tarafında 46998.9 (37.4), 47019.7 (33.8), 47034 (38.4), 47050.6 (36.5), 47062.5 (39.3), 47085.7 (43), 47106.5 (29.5), 47123.6 (46.8) BTC; alış tarafında 46860.2 (51.7 BTC).\n Kanıt (TB-28): tutuyor %57 / kontrol %59 (n=14), blöf %53 / %34 (n=17), emilim %50 / %37 (n=2). Hiçbiri anlamlı değil.\nBağlam: fiyat bugünkü değerin içinde (VAL 46850 – POC 47162.5 – VAH 47325). Fonlama −%0.0016, long/short 2.16, squeeze normal (short 60.6, long 53.5), balina sinyali yok."
   }
  ],
- "updated_utc3": "2027-01-02T15:39:22+03:00"
+ "updated_utc3": "2027-01-02T15:50:50+03:00"
 }
