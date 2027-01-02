@@ -10491,7 +10491,40 @@
    "mechanism": "Değer kenarında müzayede ya yeni satıcı bulur ya da fiyatı reddeder; 46600 alışı yenildi",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi — 18:23 (UTC+3) · bilgi, işlem değil\nFiyat 46579.9 · yeniden bugünkü VAL 46625'in altında; 4s VAL 46575'in hemen üstünde (4s POC 46712.5, bugünkü POC 46987.5). OI 15dk +%0.09, 1s +%0.64 (pozisyon ekleniyor).\n\n• Değer kenarı testi (B), bugünkü VAL 46625: fiyat 46540'a kadar indi (−%0.18), şu an 46579.9 (−%0.10). Oluşan 5dk barında Δ −174 BTC (≈2.5× medyan); 18:15 barı Δ +7.6. Sonucu (kabul veya red) bir sonraki haberde bildireceğim. Mekanizma: değer kenarında müzayede ya yeni satıcı bulur (kabul) ya da fiyatı geri iter (red). Kanıt: veri birikiyor.\n• Önceki test sonucu (B), 4s VAL 46600: 18:05–18:10 arasında 46547'ye indi (−%0.11), değer içine döndü → RED. Sonrasında 46740'a kadar +%0.41 çıktı, şimdi yeniden aşağıda. Bugünkü VAL'de 17:57'de bildirilen RED'in 15 dk sonrası: ±%0.0.\n• Duvar sonuçları (C, Oracle wall_forward) 18:11–18:22:\n – KIRILDI vadeli alış 46600.0 (zirve 47.6 BTC, 87.2 BTC işlem gördü, dolum yok): satıcılar 46600 desteğini yedi (inisiyatif). Ayrıca kırıldı: vadeli alış 46696.1 (39.9 / 13.3), 46647.5 (20.6 / 5.4); vadeli satış 46720.8 (22.3 / 4.1).\n – EMİLİM vadeli satış 46728.4 (29.4 BTC, 5.8 işlem, geçilmedi): pasif satıcı 18:12'de yükselişi karşıladı (responsif).\n – BLÖF (çekildi, işlem yok): vadeli alış 46526.6 (57.0), 46541.2 (43.2), 46617.6 (38.3); vadeli satış 46763.3 (57.6), 46724.6 (47.4), 46753.5 (40.4); spot satış 46789.3 (20.9).\n Mekanizma: 46600 alışı gerçekten yenildi; alttaki 46527–46541 alışları fiyat yaklaşmadan çekildi, yani altta savunma zayıf. Kanıt: TB-28 kırıldı %50 / kontrol %39 (n=12), blöf %53 / %34 (n=17), emilim %50 / %37 (n=2); anlamlı değil.\nAçık işlem: 🧪 TEST T2 LONG 46695.7 (stop 46453.0, hedef 46987.5, +1R 46938.4). Dip 46540, stop henüz yok. Ana ve IG defter: işlem yok. Kare radarı: long 47.1 / short 46.8, normal · Balina: birikim L1 (veri birikiyor) · 60 dk likidasyon long $110k / short $109k."
+  },
+  {
+   "id": "TEST-20270102-1718-T2-L-close",
+   "ref_id": "TEST-20270102-1718-T2-L",
+   "book": "test",
+   "time_ms": 1798903560000,
+   "time_utc3": "2027-01-02T18:26+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "TEST Değer kenarı reddi",
+   "combo_groups": [
+    "TEST Değer kenarı reddi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 46434.2,
+   "entry": 46695.7,
+   "stop": 46453,
+   "target": 46987.5,
+   "result": "loss",
+   "pnl_pct": -0.52,
+   "trigger_values": {
+    "fut_delta_5m_1820_btc": -1743.5,
+    "strength_x": 23.65,
+    "low_1m": 46111,
+    "oi_chg_15m_pct": -0.288,
+    "long_liq_60m_usd": 365167
+   },
+   "mechanism": "VAL reddi tutmadı; agresif satıcılar değer altında yeni düşük buldu",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST — İŞLEM KAPANDI (STOP) · TEST Değer kenarı reddi LONG\nGiriş 46695.7 → çıkış 46453.0 (stop), −%0.52. Stop, 18:20–18:25 5dk barında vuruldu.\nSonuç: brüt −1.00R, ücret 0.19R, net −1.19R.\nTetik değerleri (kapanış): 18:20 5dk barında vadeli net taker delta −1743.5 BTC (24s medyanın ≈24×'ü, S3 agresyon patlaması), fiyat 46111'e kadar indi (bugünkü dip 46375 süpürüldü). Kapanıştan önce 46600 alış duvarı kırılmıştı (87 BTC işlem). OI 15dk −%0.29, 60 dk long likidasyon $365k.\nTüccar tipi: inisiyatif (agresif satıcı defteri yedi). Mekanizma: VAL reddinden sonraki toparlanma tutmadı; agresif satıcılar değerin altında yeni düşük buldu ve LONG tezini bozdu.\nYakındaki takipli duvarlar (≥10×): yok. Oracle: 46600 vadeli alış KIRILDI, 46527–46541 alışları BLÖF.\nTEST defteri: 15 kapalı işlem, 4 kazanç, toplam net −5.59R. TEST Değer kenarı reddi: 0/2 kazanç, veri birikiyor (n=2).\nTEST defterinde şu an açık işlem yok. Bu yalnızca ölçüm amaçlıdır; TEST kuralları ana kurallardan gevşektir ve öneri değildir."
   }
  ],
- "updated_utc3": "2027-01-02T18:23:59+03:00"
+ "updated_utc3": "2027-01-02T18:27:21+03:00"
 }
