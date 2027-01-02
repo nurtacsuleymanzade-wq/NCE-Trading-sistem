@@ -9125,7 +9125,47 @@
    "mechanism": "Kenar yeni satıcı bulamadı, fiyat değere döndü.",
    "evidence": "veri birikiyor",
    "text_tr": ""
+  },
+  {
+   "id": "AKIS-20270102-1118",
+   "time_ms": 1798877927883,
+   "time_utc3": "2027-01-02T11:18:27+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46867.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 26.7,
+   "usd": 1249256,
+   "x_median": null,
+   "dist_pct": -0.17,
+   "traded_pct": 0,
+   "remaining_pct": 100,
+   "refills": 6,
+   "tier": "orta",
+   "trigger_values": {
+    "bid_46803_1_tutuyor_btc": 24.1,
+    "bid_46788_6_tutuyor_btc": 26.7,
+    "ask_46929_6_blof_btc": 62.2,
+    "ask_46937_9_blof_btc": 51,
+    "ask_46982_1_kirildi_btc": 29.7,
+    "bid_46977_kirildi_btc": 30.1,
+    "bid_46956_kirildi_btc": 27.8,
+    "bid_46898_1_kirildi_btc": 26,
+    "bid_46881_4_blof_btc": 51.8,
+    "bid_46820_5_blof_btc": 46.7,
+    "ask_46931_1_blof_btc": 44.6
+   },
+   "mechanism": "Orta duvar sonuçları: kırılanlar agresif akışla yendi, blöfler çekildi, 46789–46803 alışları yenilenerek tutuyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (11:18, BTCUSDT 46867.3) — bilgi amaçlı, işlem/tavsiye değil\nEşik: ±%0.5 içinde ≥20 BTC orta duvar + Oracle wall_forward etiketi. Tüccar tipi: belirsiz (son kapanan 5dk vadeli Δ +40.8 BTC, <2× medyan).\n• 11:05–11:08 yükselişte: 46929.6 vadeli satış BLÖF (62.2 BTC, işlenen 4.1) ve 46937.9 vadeli satış BLÖF (51, 0) — POC üstündeki satışlar vurulmadan çekildi; 46982.1 vadeli satış KIRILDI (29.7, işlenen 131.5).\n• 11:11–11:14 geri çekilmede vadeli alışlar KIRILDI: 46977 (30.1/9.1), 46956 (27.8/23.4), 46929.2 (20.1/8.4), 46898.1 (26/31.3); BLÖF alışlar: 46881.4 (51.8), 46891.7 (38.2), 46860.3 (44.6), 46847 (30.3), 46811.5 (35.6), 46820.5 (46.7); 46998.2 spot alış BLÖF (24).\n• 11:16–11:18: 46931.1 vadeli satış BLÖF (44.6); spot satış BLÖF 46875.9 (23.1), 46907.1 (24.3), 47033.5 (21).\n• TUTUYOR: 46803.1 vadeli alış (24.1 BTC, 4 yenileme, fiyata −%0.14) ve 46788.6 vadeli alış (26.7 BTC, 6 yenileme, −%0.17) — 4s VAL 46800 hemen altında pasif alıcı savunması.\nMekanizma: kırıldı = agresif akış yedi, pasif yenilemedi; blöf = vurulmadan çekildi (niyet değil iz); tutuyor = pasif emir yenilenerek seviyeyi savunuyor.\nKanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — hiçbiri anlamlı değil.\nTakip: 11:04 Agresyon LONG (@46905.2) ilk hedef 46937.5'e 11:06'da ulaştı (tepe 47006.9), 47020'ye ulaşmadı; 15dk sonra fiyat 46867 (−%0.08). Bağlam: 4s POC 46937.5, VAH 47050, VAL 46800; OI 15dk +%0.05; squeeze normal."
   }
  ],
- "updated_utc3": "2027-01-02T11:05:39+03:00"
+ "updated_utc3": "2027-01-02T11:18:49+03:00"
 }
