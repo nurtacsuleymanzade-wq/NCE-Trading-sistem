@@ -10378,7 +10378,42 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi — 17:42 (UTC+3) · bilgi, işlem değil\nFiyat 46850.0 · bugünkü değer alanı içinde (VAL 46650 / POC 46987.5), 4s VAL 46750 üstünde; 17:05 dibinden (46476.2) +%0.80 toparlanma.\n\n• Orta duvar (C) — 46900 vadeli satış TUTUYOR: fiyat 46896.7'ye kadar geldi (seviyeye %0.007, dokundu), geçemedi; duvar ≈348 BTC ($16.3M), medyanın 9.8×'i, başlangıçtan bu yana kalan ≥%100 (büyüdü), dolum gerekmedi, fiyatın +%0.12 üstünde. Tepki: 46896.7 → 46850 (−%0.10). Tüccar tipi: responsif (pasif satıcı değer içi tepede alımı karşılıyor). Mekanizma: büyük pasif satış emri yükselişi tavanlıyor. Kanıt: TB-28 tutuyor %57 / kontrol %59 (n=14), anlamlı değil.\n• Diğer duvar sonuçları 17:30–17:42: KIRILDI vadeli satış 46798.6 (39.6 BTC, 31.2 işlem), 46858.7 (38.2 / 15.8), spot satış 46731.1 (22.8 / 8.9) — alıcılar yedi (inisiyatif). KIRILDI vadeli alış 46750 (66.8 / 28.3), 46841.5 (34.5 / 13.0), 46850 (32.5 / 13.0) — satıcılar yedi. BLÖF (çekildi, işlem yok): vadeli alış 46766.5 (111.6; önce tutuyordu), 46757.9 (49.2), 46798.4 (26.8), 46747.6 (24.6); vadeli satış 46908.6 (43.2), 46792.3 (42.2), 46843.1 (35.8), 46874.4 (34.9), 46832.8 (34.8). Kanıt: TB-28 kırıldı %50 / %39 (n=12), blöf %53 / %34 (n=17); anlamlı değil. Mekanizma: 46750–46900 arasında iki yönlü çekişme; alt taraftaki büyük alışlar çoğunlukla sahte, üstte 46900 gerçek tavan.\n• Bilgi: TEST T5 SHORT (46900 duvar tepkisi) atlandı — fiyat duvara %0.107 uzakta (eşik ≤%0.10) ve TEST defterinde açık LONG var (ters yön yasak).\nAçık işlem: 🧪 TEST T2 LONG 46695.7 (stop 46453.0, hedef 46987.5, +1R 46938.4) — tepe 46896.7, +1R henüz yok. Ana ve IG defter: işlem yok. OI 15dk +%0.166 · Kare radarı: long normal 55.2, short normal 53.2 · Balina: sinyal yok."
+  },
+  {
+   "id": "AKIS-20270102-1757",
+   "time_ms": 1798901820000,
+   "time_utc3": "2027-01-02T17:57+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Akış haberi A+B+C",
+   "combo_groups": [
+    "A",
+    "B",
+    "C"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 46691,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "bar": "17:45",
+    "delta_btc": -343.3,
+    "median_btc": 68.6,
+    "strength_x": 5,
+    "bar_open": 46768.1,
+    "bar_low": 46622.1,
+    "move_pct": -0.31,
+    "chg_15m_pct": -0.39,
+    "val_today": 46650,
+    "probe_low": 46622.1,
+    "probe_pct": -0.06,
+    "oi_15m_pct": 0.329
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketti; VAL kenarı reddedildi",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 17:57 (UTC+3) · bilgi, işlem değil\nFiyat 46691.0 · bugünkü VAL 46650'nin hemen üstünde, değer alanına geri döndü (POC 46987.5); 4s değer alanı içinde (4s VAL 46600 / POC 46712.5).\n\n• Agresyon patlaması (A) — KISA, 17:45 5dk barı: net vadeli taker delta −343.3 BTC (≈$16.0M), 24s medyanın (68.6 BTC) ≈5.0×'i; bar açılış 46768.1 → dip 46622.1 (−%0.31), son 15 dk −%0.39, delta aynı yönde. Alış duvarları yenildi (Oracle: 46703.3 vadeli alış kırıldı, 23.4 BTC). Tüccar tipi: inisiyatif (Δ ≈5× medyan, fiyat ≥%0.15 aynı yönde, karşı duvarlar yendi). Arkasından bir devam olmadı: 17:50 barı Δ +35.5 BTC, fiyat 46691'e toparlandı. Hedef oranları: aggr_reach_live.py yalnızca son kapanan barı ölçüyor (şu an patlama yok), bu nedenle bu patlama için oran yok, veri birikiyor. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla ulaştı (tüm patlamalar: sıradaki HVN %36.8, ters yön %38.9) ve tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil, aralık genişlemesi ölçüyor, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif piyasa emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketti.\n• Değer kenarı testi (B) — bugünkü VAL 46650: 17:49'da 46622.1'e indi (−%0.06), 17:51'de 46700'e geri döndü → RED (15 dk içinde değer içine dönüş). Sonrası: dipten +%0.15 (46691). Probe sırasında 5dk Δ −343 BTC, OI 15dk +%0.10 → şu an +%0.33 (yeni kısa pozisyonlar). Mekanizma: kenar yeni satıcı bulamadı, fiyat değere döndü. Kanıt: veri birikiyor. (TEST T2 LONG tetiği oluştu, ancak T2 LONG zaten açık olduğu için yeni işlem açılmadı.)\n• Duvar sonuçları (C, Oracle wall_forward) 17:48–17:55: BLÖF (çekildi, işlem yok) vadeli satış 46744.7 (37.5 BTC), 46793.5 (35.0), 46764.4 (32.5), 46806.6 (31.8), 46824.7 (30.7), 46755.2 (29.2); spot satış 46787.8 (23.8); spot alış 46722.5 (22.6); vadeli alış 46668.4 (33.1). KIRILDI vadeli satış 46655.3 (32.8 BTC, 15.9 işlem) ve vadeli alış 46703.3 (23.4 / 23.6), ikisi de inisiyatif. Mekanizma: 46650–46825 arasındaki satış duvarlarının çoğu sahte; fiyat yaklaşınca çekiliyor. Kanıt: TB-28 blöf %53 / kontrol %34 (n=17), kırıldı %50 / %39 (n=12); anlamlı değil.\nAçık işlem: 🧪 TEST T2 LONG 46695.7 (stop 46453.0, hedef 46987.5, +1R 46938.4). Dip 46622.1 (stop yok), +1R henüz yok. Ana ve IG defter: işlem yok. 60 dk long likidasyon $859k / short $105k · Kare radarı: long ve short normal · Balina: sinyal yok."
   }
  ],
- "updated_utc3": "2027-01-02T17:43:04+03:00"
+ "updated_utc3": "2027-01-02T17:58:00+03:00"
 }
