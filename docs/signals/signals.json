@@ -7591,7 +7591,38 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur ya da fiyatı reddeder.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 04:10 (UTC+3)\n• Değer kenarı testi: bugünkü VAH 47000 yukarı yoklandı — tepe 47043.1 (+%0.09 ötesinde; eşik ≥%0.02). Yoklama sırasında OI 15dk +%0.067, 1s +%0.158; 04:00 5dk barı vadeli Δ +158 BTC (46797.6→46903.9, +%0.23). Tepeden sonra 47037.1 ve 47008.4 spot alış duvarları kırıldı, 47000.9 spot satış duvarı (22.2 BTC) geçilince çekildi (blöf). Fiyat şimdi 46963.6 — VAH'ın altına, değerin içine geri döndü. Sonuç (kabul = 15dk kapanış 47000 üstü / red = 15 dk içinde içeride kalma) sonraki haberde.\n  İşlemci tipi: belirsiz.\n  Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).\n  Kanıt: veri birikiyor.\n• Squeeze radarı: short squeeze 72.9 \"yaklasiyor\" (değişmedi), long normal."
+  },
+  {
+   "id": "AKIS-20270102-0422",
+   "time_ms": 1798852968385,
+   "time_utc3": "2027-01-02T04:22:50+03:00",
+   "type": "level_test",
+   "kind": "red",
+   "level": 47000,
+   "direction": "short",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "tuzak",
+   "price": 46955.3,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "vah_today": 47025,
+    "probe_high": 47043.1,
+    "close_15m_0400": 46965.1,
+    "low_after": 46845.1,
+    "move_after_pct": -0.42,
+    "oi_chg_15m_pct": 0.265,
+    "oi_chg_1h_pct": 0.396,
+    "bar_0400_fut_delta_btc": 158,
+    "bar_0405_fut_delta_btc": 551.6,
+    "median_abs_delta_btc": 58
+   },
+   "mechanism": "Kenarda yeni alıcı bulunamadı, fiyat değere geri döndü.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 04:22 (UTC+3)\n• Değer kenarı testi SONUCU — bugünkü VAH 47000/47025: RED. 04:08'de 47043.1'e yoklandı, 15dk kapanış VAH üstünde olmadı (04:00 barı 46965.1), fiyat 15 dk içinde değerin içine döndü; sonrası dip 46845.1 (tepeden −%0.42), şimdi 46955.3. Yoklama boyunca OI 15dk +%0.265, 1s +%0.396. Mekanizma: kenarda yeni alıcı bulunamadı, açık artırma fiyatı değere geri itti. Kanıt: veri birikiyor.\n• Agresyon patlaması LONG (bekletildi, 15 dk yön soğuması): 04:00 barı vadeli Δ +158 BTC (~2.7× medyan 58), +%0.23; 04:05 barı Δ +551.6 BTC (~9.5×), +%0.16 (46903.9→46980.1). Eşik: |Δ| ≥2× medyan ve ≥%0.15 aynı yön. İşlemci tipi: inisiyatif → ardından tuzak izi: alıcılar VAH ötesine itti, OI 1s +%0.43 yükseldi, fiyat %0.32+ geri döndü ve değerin içinde kapandı. Sonuç: VAH'ta durduruldu, devam etmedi. Mekanizma: agresif alışlar defteri tüketti ama VAH'ta yeni katılımcı bulamadı; geç longların stopları aşağıda yakıt olabilir. Kanıt: veri birikiyor (TB-35 notu: güç yön değil aralık genişlemesi ölçüyor, ücret sonrası net negatif).\n• Squeeze radarı: short 72.8 \"yaklasiyor\" (değişmedi), long normal."
   }
  ],
- "updated_utc3": "2027-01-02T04:10:45+03:00"
+ "updated_utc3": "2027-01-02T04:22:49+03:00"
 }
