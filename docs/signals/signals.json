@@ -8604,7 +8604,48 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🧪 TEST KAPANIŞ — LONG · TEST Tükenme dönüşü (başabaş)\nGiriş 46804.1 → çıkış 46804.1 (stop +1R sonrası girişe taşınmıştı; orijinal stop 46663.7, hedef POC 47162.5 görülmedi, tepe 46974.4)\nSonuç: brüt 0R, ücret sonrası −0.33R\nTrader tipi: tükenme · Tetik: 08:44 1dk kapanış 46715.4, 5dk vadeli Δ −8.1M$\nMekanizma: tepki alımı söndü, agresif satış fiyatı tekrar VAL 46825 altına itti.\nYakın duvarlar: ≥10× takipli duvar yok (en kalın 46670 alış 3.4×).\nTEST defteri toplamı: 13 kapalı işlem, 4 kazanç, net −3.11R\nTEST Tükenme dönüşü: 0/3 kazanç, net −2.85R · kanıt: veri birikiyor (n=3); kontrol (tüm TEST kazanç oranı) 4/13\nNot: TEST işlemleri sadece ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270102-0853",
+   "time_ms": 1798869233000,
+   "time_utc3": "2027-01-02T08:53:53+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46930.5,
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "btc": 37.1,
+   "usd": 1740000,
+   "x_median": null,
+   "dist_pct": -0.066,
+   "traded_pct": 108,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "ask_46900_peak_btc": 37.1,
+    "ask_46900_traded_btc": 40.23,
+    "ask_46890_peak_btc": 31.4,
+    "ask_46885_peak_btc": 34.6,
+    "bluff_ask_46917_btc": 54.5,
+    "bluff_ask_46875_btc": 48.8,
+    "bluff_spot_bid_46850_btc": 26.6,
+    "delta_5m_forming_btc": 237.5,
+    "oi_chg_15m_pct": 0.046
+   },
+   "mechanism": "Agresif alıcılar satış limitlerini yedi, bazı satıcılar emirlerini çekti.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 08:53\n• C Orta duvarlar (Oracle wall_forward, vadeli/spot, ≥20 BTC): \n  – 46900 vadeli SATIŞ 37.1 BTC KIRILDI (işlenen 40.2 BTC, yenileme 0)\n  – 46890.1 vadeli SATIŞ 31.4 BTC KIRILDI (işlenen 27.2), 46885.6 vadeli SATIŞ 34.6 BTC KIRILDI (işlenen 32.6)\n  – 46917.8 vadeli SATIŞ 54.5 BTC BLÖF, 46875 vadeli SATIŞ 48.8 BTC BLÖF (işlem görmeden çekildi)\n  – 46850.2 spot ALIŞ 26.6 BTC BLÖF\n  Fiyat 46730 → 46930 (+%0.43, 08:49–08:53); oluşan 5dk bar Δ +237.5 BTC, 08:48 5dk vadeli Δ +16.9M$; OI 15dk +%0.046.\n  Trader tipi: inisiyatif adayı (satış duvarları yendi, 5dk bar henüz kapanmadı).\n  Mekanizma: agresif alıcılar satış limitlerini yedi, bazı satıcılar emirlerini çekti; fiyat günlük VAL 46825 üstüne, 4s VAL 46975 altına döndü.\n  Kanıt: TB-28 duvar çalışması kırıldı %50 vs kontrol %39 (n=12), blöf %53 vs %34 (n=17) — anlamlı değil.\n• Bağlam: dip 46709/46710 ikili dip; günlük POC 47162.5; short squeeze 68.9 \"yaklaşıyor\" (değişmedi)."
   }
  ],
- "updated_utc3": "2027-01-02T08:49:55+03:00"
+ "updated_utc3": "2027-01-02T08:54:20+03:00"
 }
