@@ -7415,7 +7415,88 @@
    "book": "test",
    "rules_v": "2027-01-02",
    "text_tr": "🧪 TEST KAPANIŞ — TEST Tükenme dönüşü (T4) LONG · stop\nGiriş 46895.6 → çıkış 46645.7 (stop, 03:24 1dk mumu dibi 46520). İşlem sonrası en yüksek 46949.9 (+1R = 47145.5'e ulaşmadı, başabaş taşıma olmadı).\nSonuç: brüt −1R, ücret sonrası -1.19R.\nTEST defteri toplamı: -2.45R (11 kapanmış işlem). T4 sicili: 0/2 kazanç. Kanıt: veri birikiyor (n=2).\nNe oldu: 03:15'teki satıcı tükenmesi izi tutmadı; 03:20 barında satış yeniden hızlandı (Δ ≈ −519 BTC, ~9.4× medyan, −%0.76) ve fiyat 46410'a kadar yeni dip yaptı.\nYakındaki duvarlar: ≥10× takipli duvar yok (defter ≤3.1×); Oracle 03:25: 46766–46784 vadeli alışlar (34–53 BTC) dokunulmadan çekildi (blöf).\nTest işlemleri yalnızca ölçüm içindir, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270102-0332",
+   "time_ms": 1798849964645,
+   "time_utc3": "2027-01-02T03:32:10+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Akış haberi A · Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46593.8,
+   "entry": null,
+   "stop": null,
+   "target": 46276.8,
+   "trigger_values": {
+    "bar_0320_fut_delta_btc": -518.7,
+    "median_abs_delta_btc": 55.1,
+    "delta_mult": 9.4,
+    "bar_0320_move_pct": -0.76,
+    "rolling_5m_delta_btc": -939.4,
+    "rolling_mult": 17.04,
+    "t_025": 46276.8,
+    "t_025_hit": 0.515,
+    "low_after": 46375.3
+   },
+   "mechanism": "Agresif satışlar defteri pasif alışlardan hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi — 03:32 (UTC+3) · bilgi amaçlı, işlem değil\n• A) Agresyon patlaması SHORT (SHORT soğuması nedeniyle bekletildi) — 03:20 5dk vadeli barı: net taker Δ −518.7 BTC (~$24M) ≈ 24s medyanın 9.4× (medyan ~55 BTC; eşik ≥2×), fiyat 46896.1 → 46539.7 (−%0.76; eşik ≥%0.15); 03:26'da kayan 5dk Δ −939.4 BTC, 17× (S3, önü ince). Trader tipi: inisiyatif.\n  Hedefler (TB-35 OOS, S3|ince, 46392.8'den ölçü): −%0.25 → 46276.8: %51.5 (n=103), kontrol %47.8, ters yön %64.1 · zayıf; −%0.5 → 46160.8: %35.0 (n=103), kontrol %27.1 · zayıf. Sonuç şimdiye kadar: dip 46375.3, −%0.25 hedefine ulaşmadı; fiyat 46744'e kadar tepki verdi (ters yönde +%0.76).\n  TB-35 uyarısı: ters yöne ulaşma da aynı sıklıkta (tüm patlamalar sıradaki HVN'e %36.8 vs ters %38.9), ücret sonrası tüm gruplar negatif; güç yön değil aralık genişlemesini ölçüyor — kanıt en iyi ihtimalle \"zayıf\".\n  Mekanizma: agresif satışlar defteri pasif alışlardan hızlı tüketti.\n• B) Değer kenarı sonucu — dünkü gün dibi 47000.6: KABUL. 03:15 15dk kapanışı 46895.3, ardından 03:30 kapanışı 46660.9 (iki kapanış seviye altında); probdan sonra dip 46375.3 (−%1.33). Kanıt: veri birikiyor.\n• B) Bugünkü VAL 46650 probu: dip 46375.3 (−%0.59), 03:28'de 15 dk içinde değerin içine döndü → RED; ama 03:32'de fiyat 46593.8 ile yeniden VAL'in hemen altında (bugünkü değer profili güncellendi: VAL 46475 / POC 46862.5 / VAH 46975). Kanıt: veri birikiyor.\n  Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).\n• Footprint: 03:30'da yeniden satıcı tükenmesi izi (FP_EXHAUST_5m long, 46661); OI 15dk +%0.128 (yeni pozisyon girişi), long likidasyon 60 dk $1.05M. Oracle: 46600 vadeli alış 57.7 BTC blöf (çekildi); 46635.8 ve 46680.6 spot alışlar (16–21 BTC) tutuyor (1 refill).\nNeden işlem yok: ana defterde Kabul+kırılım SHORT için aşağıda HVN hedefi yok; Likidite süpürme LONG hedefi (POC 46862.5) net 0.92R < 1.5R; TEST T1/T2/T4 ≥1.0R net şartını karşılamıyor (T4 30 dk soğumada)."
+  },
+  {
+   "id": "AKIS-20270102-0332-B1",
+   "time_ms": 1798849964645,
+   "time_utc3": "2027-01-02T03:32:10+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Akış haberi B · Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46593.8,
+   "level": 47000.6,
+   "kind": "kabul",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "close_15m_0300": 46895.3,
+    "close_15m_0315": 46660.9,
+    "low_after": 46375.3
+   },
+   "mechanism": "Seviye altında yeni katılımcı bulundu.",
+   "evidence": "veri birikiyor",
+   "text_tr": ""
+  },
+  {
+   "id": "AKIS-20270102-0332-B2",
+   "time_ms": 1798849964645,
+   "time_utc3": "2027-01-02T03:32:10+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Akış haberi B · Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46593.8,
+   "level": 46650,
+   "kind": "red",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "probe_extreme": 46375.3,
+    "probe_depth_pct": -0.59,
+    "back_inside": "03:28"
+   },
+   "mechanism": "Kenar yeni katılımcı bulamadı, fiyat değere döndü.",
+   "evidence": "veri birikiyor",
+   "text_tr": ""
   }
  ],
- "updated_utc3": "2027-01-02T03:26:33+03:00"
+ "updated_utc3": "2027-01-02T03:32:46+03:00"
 }
