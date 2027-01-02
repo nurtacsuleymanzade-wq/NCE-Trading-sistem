@@ -15573,7 +15573,110 @@
    "tier": "buyuk",
    "wall_price": 47199.4,
    "text_tr": "🧱 Takip edilen büyük duvarlar (00:01 UTC+3, BTCUSDT 47175.3; eşik ≥10× medyan, ≥5 BTC, ±%1) — bilgi, işlem değil.\nBiçim: VA=vadeli alış, VS=vadeli satış, SA=spot alış, SS=spot satış; fiyat, BTC / milyon $ / medyan katı; işlem % / kalan % / dolum; şimdiki uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• BLÖF (2), trader tipi: belirsiz. VA 47076 29/1.3/10.5; 0/33/0; -0.21/-0.02 | SA 47202 10/0.5/14.6; 2/0/0; +0.06/-0.06. Mekanizma: Emirler belirgin işlem görmeden çekildi. Kanıt TB-28: %53, kontrol %34, n=17; anlamlı değil.\n• TUTUYOR (1), trader tipi: belirsiz. VS 47199 52/2.4/11.4; 9/60/0; +0.05/-0.01. Mekanizma: Pasif emirler seviyeyi savundu. Kanıt TB-28: %57, kontrol %59, n=14; anlamlı değil.\nTrader tipi: belirsiz — 23:55–23:59 UTC+3 son 5 kapanmış 1dk Oracle vadeli Δ +17.5 BTC = 0.24× medyan (74.1 BTC; eşik ≥2×); fiyat 47162.4→47182.4 (+0.042%). OI 15dk +0.056%. Hiçbir açık trader tipi kuralı karşılanmadı."
+  },
+  {
+   "id": "WALL-20270103-0006-blof",
+   "time_ms": 1798924000375,
+   "time_utc3": "2027-01-03T00:06:40+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Duvar sonucu",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 47128.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "count": 12,
+    "delta_last5m_btc": -22.9,
+    "median_delta_btc": 73.94,
+    "price_move_pct": -0.092,
+    "oi_15m_pct": 0.032
+   },
+   "mechanism": "Emirler belirgin işlem görmeden çekildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "oracle_ids": [
+    26506,
+    26516,
+    26492,
+    26505,
+    26513,
+    26510,
+    26514,
+    26498,
+    26502,
+    26511,
+    26508,
+    26497
+   ],
+   "label": "blof",
+   "side": "ask",
+   "btc": 35.77,
+   "usd": 1689572,
+   "x_median": 10.6,
+   "dist_pct": 0.235,
+   "traded_pct": 0.0,
+   "remaining_pct": 30.9,
+   "refills": 0,
+   "tier": "buyuk",
+   "wall_price": 47239.6,
+   "text_tr": "🧱 Takip edilen büyük duvarlar (00:06 UTC+3, BTCUSDT 47128.7; eşik ≥10× medyan, ≥5 BTC, ±%1) — bilgi, işlem değil.\nBiçim: VA=vadeli alış, VS=vadeli satış, SA=spot alış, SS=spot satış; fiyat, BTC / milyon $ / medyan katı; işlem % / kalan % / dolum; şimdiki uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• BLÖF (12), trader tipi: belirsiz. VS 47240 36/1.7/10.6; 0/31/0; +0.23/-0.07 | VS 47249 34/1.6/11.3; 0/23/0; +0.26/-0.01 | VS 47217 31/1.5/15.4; 0/30/0; +0.19/-0.09 | VA 47053 28/1.3/12.6; 0/22/0; -0.16/-0.07 | SA 47184 23/1.1/28.5; 6/0/0; +0.12/-0.09 | SS 47170 17/0.8/20.2; 8/0/0; +0.09/-0.09 | SA 47146 17/0.8/14.1; 0/28/0; +0.04/-0.04 | SS 47277 15/0.7/15.5; 0/3/0; +0.32/-0.10 | SS 47173 13/0.6/12.5; 2/0/0; +0.09/-0.11 | SA 47044 13/0.6/14.2; 0/0/0; -0.18/-0.12 | SA 47096 12/0.6/20.2; 0/18/0; -0.07/-0.12 | SS 47392 10/0.5/17.4; 0/0/0; +0.56/-0.12. Mekanizma: Emirler belirgin işlem görmeden çekildi. Kanıt TB-28: %53, kontrol %34, n=17; anlamlı değil.\n• TUTUYOR (6), trader tipi: belirsiz. VS 47188 41/1.9/21.9; 1/82/0; +0.13/-0.07 | SA 47169 16/0.8/39.3; 0/91/1; +0.09/-0.11 | SA 47104 15/0.7/29.2; 0/47/11; -0.05/-0.10 | SS 47187 11/0.5/13.3; 0/50/0; +0.12/-0.11 | SA 47117 10/0.5/12.7; 0/24/4; -0.02/-0.09 | SS 47206 10/0.5/14.3; 1/47/0; +0.16/-0.12. Mekanizma: Pasif emirler seviyeyi savundu. Kanıt TB-28: %57, kontrol %59, n=14; anlamlı değil.\nTrader tipi: belirsiz — 00:01–00:05 UTC+3 son 5 kapanmış 1dk Oracle vadeli Δ -22.9 BTC = 0.31× medyan (73.9 BTC; eşik ≥2×); fiyat 47175.2→47132.1 (-0.092%). OI 15dk +0.032%. Hiçbir açık trader tipi kuralı karşılanmadı.",
+   "gone_how": "cekildi"
+  },
+  {
+   "id": "WALL-20270103-0006-tutuyor",
+   "time_ms": 1798924000375,
+   "time_utc3": "2027-01-03T00:06:40+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Duvar sonucu",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 47128.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "count": 6,
+    "delta_last5m_btc": -22.9,
+    "median_delta_btc": 73.94,
+    "price_move_pct": -0.092,
+    "oi_15m_pct": 0.032
+   },
+   "mechanism": "Pasif emirler seviyeyi savundu.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "oracle_ids": [
+    26495,
+    26501,
+    26509,
+    26499,
+    26512,
+    26496
+   ],
+   "label": "tutuyor",
+   "side": "ask",
+   "btc": 41.01,
+   "usd": 1934944,
+   "x_median": 21.9,
+   "dist_pct": 0.126,
+   "traded_pct": 1.0,
+   "remaining_pct": 82.3,
+   "refills": 0,
+   "tier": "buyuk",
+   "wall_price": 47188.0,
+   "text_tr": "🧱 Takip edilen büyük duvarlar (00:06 UTC+3, BTCUSDT 47128.7; eşik ≥10× medyan, ≥5 BTC, ±%1) — bilgi, işlem değil.\nBiçim: VA=vadeli alış, VS=vadeli satış, SA=spot alış, SS=spot satış; fiyat, BTC / milyon $ / medyan katı; işlem % / kalan % / dolum; şimdiki uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• BLÖF (12), trader tipi: belirsiz. VS 47240 36/1.7/10.6; 0/31/0; +0.23/-0.07 | VS 47249 34/1.6/11.3; 0/23/0; +0.26/-0.01 | VS 47217 31/1.5/15.4; 0/30/0; +0.19/-0.09 | VA 47053 28/1.3/12.6; 0/22/0; -0.16/-0.07 | SA 47184 23/1.1/28.5; 6/0/0; +0.12/-0.09 | SS 47170 17/0.8/20.2; 8/0/0; +0.09/-0.09 | SA 47146 17/0.8/14.1; 0/28/0; +0.04/-0.04 | SS 47277 15/0.7/15.5; 0/3/0; +0.32/-0.10 | SS 47173 13/0.6/12.5; 2/0/0; +0.09/-0.11 | SA 47044 13/0.6/14.2; 0/0/0; -0.18/-0.12 | SA 47096 12/0.6/20.2; 0/18/0; -0.07/-0.12 | SS 47392 10/0.5/17.4; 0/0/0; +0.56/-0.12. Mekanizma: Emirler belirgin işlem görmeden çekildi. Kanıt TB-28: %53, kontrol %34, n=17; anlamlı değil.\n• TUTUYOR (6), trader tipi: belirsiz. VS 47188 41/1.9/21.9; 1/82/0; +0.13/-0.07 | SA 47169 16/0.8/39.3; 0/91/1; +0.09/-0.11 | SA 47104 15/0.7/29.2; 0/47/11; -0.05/-0.10 | SS 47187 11/0.5/13.3; 0/50/0; +0.12/-0.11 | SA 47117 10/0.5/12.7; 0/24/4; -0.02/-0.09 | SS 47206 10/0.5/14.3; 1/47/0; +0.16/-0.12. Mekanizma: Pasif emirler seviyeyi savundu. Kanıt TB-28: %57, kontrol %59, n=14; anlamlı değil.\nTrader tipi: belirsiz — 00:01–00:05 UTC+3 son 5 kapanmış 1dk Oracle vadeli Δ -22.9 BTC = 0.31× medyan (73.9 BTC; eşik ≥2×); fiyat 47175.2→47132.1 (-0.092%). OI 15dk +0.032%. Hiçbir açık trader tipi kuralı karşılanmadı."
   }
  ],
- "updated_utc3": "2027-01-03T00:01:16+03:00"
+ "updated_utc3": "2027-01-03T00:06:42+03:00"
 }
