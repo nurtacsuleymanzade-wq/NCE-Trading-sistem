@@ -10961,7 +10961,76 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🧪 TEST LONG — TEST Duvar tepkisi (T5)\nTrader tipi: responsif (pasif alış duvarı 46698'de tutuyor)\nGiriş 46735 (piyasa, 20:01 UTC+3) · Stop 46594.8 (%0.30; duvarın %0.05 altı 46674.6'dan minimuma genişletildi) · Hedef 46962.5 (bugünkü POC / 4s HVN)\nR: brüt 1.62R, %0.10 ücret sonrası net 1.29R (ücret 0.333R). +1R = 46875.2; bu seviyeye dokunursa stop girişe çekilir.\nTetik değerleri: Oracle vadeli alış 46698 \"tutuyor\" (32.6 BTC ≈ $1.52M, 1 dolum, fiyata uzaklık %0.08 ≤ %0.10); son 5dk Δ +63 BTC (0.88× medyan); OI 15dk +%0.01, 1s +%0.22; 19:45–20:00 15dk kapanışı 46725 (değer içi, 4s POC 46712.5 üstü).\nYakındaki duvarlar: Oracle 19:56–20:00: alış 46698 tutuyor (32.6 BTC, 1 dolum, %0.08 altta), satış 46746.6 tutuyor (31.1 BTC, %0.02 üstte), satış 46735.7 kırıldı (35 BTC, 30.3 işlem gördü); ≥10× takipli duvar yok. Not: hemen üstte 46746.6'daki satış duvarı tutuyor ve yolu kesiyor.\nMekanizma: büyük pasif alış emri seviyeyi savunuyor, fiyat ondan uzaklaşarak sıradaki hacim seviyesine gidebilir.\nKanıt: veri birikiyor (T5 için kapanmış işlem n=0). TEST defteri şu ana kadar: 16 kapanmış işlem, 5 kazanç, toplam -4.38R net.\nBu yalnızca ölçüm amaçlı bir kağıt test işlemidir. Eşikleri ana kurallardan gevşektir ve işlem önerisi değildir."
+  },
+  {
+   "id": "TEST-20270102-2001-T5-L-BE",
+   "ref_id": "TEST-20270102-2001-T5-L",
+   "book": "test",
+   "time_ms": 1798909788774,
+   "time_utc3": "2027-01-02T20:09+03:00",
+   "type": "stop_move",
+   "direction": "long",
+   "setup_name": "TEST Duvar tepkisi",
+   "combo_groups": [
+    "TEST Duvar tepkisi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 46899.9,
+   "entry": 46735,
+   "stop": 46735,
+   "target": 46962.5,
+   "trigger_values": {
+    "plus_1R": 46875.2,
+    "high_1m_2007": 46920,
+    "low_since_entry": 46691.2,
+    "old_stop": 46594.8,
+    "new_stop": 46735
+   },
+   "mechanism": "+1R görüldü; zarar riskini sıfırlamak için stop girişe çekildi (2 Ocak kuralı 4).",
+   "evidence": "veri birikiyor (n=0)",
+   "text_tr": "🧪 TEST · STOP GİRİŞE (başa baş)\nİşlem: TEST-20270102-2001-T5-L · LONG · TEST Duvar tepkisi\nGiriş 46735 · hedef 46962.5\n+1R seviyesi 46875.2 görüldü (1dk tepe 46920, 20:07; girişten sonra dip 46691.2, eski stop 46594.8 değmedi).\nYeni stop: 46735 (giriş). Stop burada çalışırsa sonuç \"be\": brüt 0R, net −0.33R (komisyon).\nİşlemci tipi: inisiyatif (5dk Δ +253.7 BTC, 3.6× medyan, +%0.33; satış duvarları yendi).\nYakın duvarlar: Takipli büyük duvar: alış 46790 (~387 BTC, $18.1M, 12.2× medyan, fiyatın %0.21 altında, izleniyor – etiket yok). Oracle 20:06–20:07: vadeli satış 46833.5 ve 46808.8 kırıldı; satış 46971 (53.5), 46916.9 (40.1), 46860 (45) blöf; alış 46758.4 (39) blöf.\nNeden: +1R'ye ulaşınca risk sıfırlanıyor (2 Ocak kuralı).\nTest işlemi yalnız ölçüm içindir, ana kurallardan gevşektir, öneri değildir."
+  },
+  {
+   "id": "AKIS-20270102-2009",
+   "time_ms": 1798909788775,
+   "time_utc3": "2027-01-02T20:09+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "A",
+    "C",
+    "D"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 46899.9,
+   "entry": null,
+   "stop": null,
+   "target": 46962.5,
+   "trigger_values": {
+    "delta_5m_btc": 253.7,
+    "median_btc": 70.5,
+    "strength_x": 3.6,
+    "move_pct": 0.326,
+    "bucket_S": 2,
+    "oi_15m_pct": -0.025,
+    "t_vp_46962_5_hit": 34.2,
+    "t_vp_n": 73,
+    "t_vp_ctrl": 32,
+    "t_day_high_47387_5_hit": 34.9,
+    "t_day_high_n": 63,
+    "t_day_high_ctrl": 31.2,
+    "burst_origin": 46753
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif emirlerin doldurduğundan hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.342,
+    "n": 73,
+    "control": 0.32,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) · 20:09\n• A · Agresyon patlaması LONG (S2): 5dk net vadeli Δ +253.7 BTC (~$11.9M), 3.6× 24s medyan (70.5 BTC), fiyat +%0.326, 6 dk aynı yön. Eşik: |Δ| ≥2× medyan ve ≥%0.15 aynı yön. İşlemci tipi: inisiyatif (satış duvarları 46785/46808.8/46833.5 yendi). Önü: ince (LVN/boşluk), değer alanı içi; patlama başlangıcı 46753.\n  Hedefler (60 dk, TB-35 OOS Kas–Ara 2026):\n  – Sıradaki VP/POC 46962.5 (%0.12): %34.2 ulaştı, n=73, kontrol %32.0, ters yön %37.0, ücret sonrası net −%0.10 → zayıf. (Sadece güç kovası: %40.9, n=337, kontrol %37.4.) Uyarı: mesafe %0.12, kova medyanı %0.50 – oran doğrudan uygulanamaz.\n  – S2|ince grubu HVN hedefi: veri birikiyor (n=21).\n  – Gün yükseği 47387.5 (%1.03): %34.9, n=63, kontrol %31.2 → zayıf (mesafe uyarısı: medyan %0.50).\n  TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (tüm patlamalar sonraki HVN %36.8 vs ters %38.9), tüm gruplar ücret sonrası net negatifti; güç yön değil aralık genişlemesi ölçüyor – kanıt en iyi ihtimalle zayıf.\n  Neden: agresif piyasa emirleri defteri pasif emirlerin doldurduğundan hızlı tüketiyor. OI 15dk −%0.025 (yeni pozisyon yok → TEST T3 açılmadı).\n• C · Orta duvarlar (Oracle wall_forward, 19:56–20:08, ≥20 BTC):\n  – Kırıldı (yendi, inisiyatif): vadeli satış 46735.7 (35 BTC, 30.3 işlem), 46785 (50.8), 46808.8 (32.7, 36.7 işlem), 46833.5 (34.8, 48.9 işlem).\n  – Tutuyor (responsif): satış 46746.6 (31.1) – sonra geçildi; alış 46698 (32.6, 1 dolum).\n  – Blöf (çekildi, işlem yok): alış 46719.9 (52.2), 46714.5 (46.7), 46758.4 (39), 46604.6 (37.2); satış 46971 (53.5), 46820.9 (47.5), 46860 (45), 46916.9 (40.1), 46829.3 (41.6).\n  Neden: yukarı agresyonda satış tarafı ya yenildi ya emrini çekti; tutan satış savunması kalmadı. Kanıt: TB-28 duvar çalışması (kırıldı %50 vs kontrol %39 n=12, blöf %53 vs %34 n=17 – anlamlı değil).\n• D · Squeeze radarı normal (long 52.2, short 49.2).\nBağlam: fiyat 46900, bugünkü değer içi (VAL 46625 – POC 46962.5 – VAH 47175), 4s POC 46712.5 üstünde; büyük alış duvarı 46790 (~387 BTC, 12.2×) izleniyor."
   }
  ],
- "updated_utc3": "2027-01-02T20:01:37+03:00"
+ "updated_utc3": "2027-01-02T20:09:50+03:00"
 }
