@@ -11480,7 +11480,34 @@
    "mechanism": "Değer kenarının üstünde kabul; yeni tepede red; agresif satış pasif alıcılarca emildi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (21:34, bilgi — işlem değil)\n• B sonuç — 4s VAH 47450 sondası (21:17): 21:15–21:30 15dk kapanışı 47513.8 → KABUL (seviyenin %0.13 üstünde). Ayrıca bugünkü VAH 47225 üstünde art arda ikinci 15dk kapanışı (47453.7, 47513.8). OI 15dk +%0.32. Mekanizma: değer kenarının üstünde yeni katılımcı bulundu, müzayede fiyatı kabul ediyor. Kanıt: veri birikiyor.\n• B — önceki gün yükseği 47555 sondası: 21:16'da 47700'e kadar (+%0.30) çıktı, 15 dk içinde geri döndü (21:30 kapanış 47513.8) → RED. Mekanizma: yeni tepede alıcı bulunamadı, fiyat geri itildi. Kanıt: veri birikiyor.\n• Satış emilimi (21:25 5dk bar): vadeli Δ −817.5 BTC (~$38.8M; 24s medyanın ~11×) ama fiyat yalnızca −%0.10 (47562→47514); 21:30 footprint PLAIN_ABSORB_15m long (delta_z −2.1) + FP_EXHAUST_15m short. Trader tipi: emilim · responsif (agresif satış ≥2× medyan, fiyat ≤%0.10 ilerledi — pasif alıcılar yuttu). Mekanizma: agresif satıcılar bid'e vurdu, pasif alış limitleri fiyatı düşürtmedi. Kanıt: veri birikiyor.\n• Agresyon takibi: 21:17 A patlaması (ref 47558.9) → 15dk sonra ~47522 (−%0.08); 20:58 A/B (ref 47172.7) → +%0.74; 20:09 A (ref 46899.9) → 1s +%1.3.\n• C Orta duvarlar (Oracle wall_forward, 21:16–21:33): KIRILDI — vadeli alış 47538.8 (30.2 BTC, 114.7 işlem) ve 47544 (36.5, 13.2 işlem); vadeli satış 47559.6 (37.2, 30.3 işlem) ve 47594.2 (55.4, 23.5 işlem); spot satış 47569–47597 ve spot alış 47592.5. BLÖF — vadeli alış 47555 (53.7), 47520.3 (25.4), 47446 (83.7), 47532 (31), 47491 (53.6); vadeli satış 47692.4 (76.4), 47562.9 (39.5), 47610.1 (45.2), 47617.8 (33.6). TUTUYOR — spot alış 47446.2 (16.1, 1 dolum), 47406 (12.4, 3 dolum). ≥10× takipli duvar yok (defter en fazla 3.0×: alış 47500 $4.7M). Kanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — anlamlı değil.\n• D Sıkışma radarı: normal (long 53.2, short 44.8).\nFiyat 47521.7 · bugünkü POC 46987.5, VAH 47225 · gün yükseği 47700."
+  },
+  {
+   "id": "AKIS-20270102-2145",
+   "time_ms": 1798915527889,
+   "time_utc3": "2027-01-02T21:45+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "A Agresyon patlaması",
+    "C Orta duvar"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47445.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "delta_5m_2135_btc": -399.9,
+    "median_btc": 74.4,
+    "strength_x": 5.4,
+    "move_pct": -0.31,
+    "oi_15m_pct": 0.64
+   },
+   "mechanism": "Agresif satış defteri pasif alışlardan hızlı tüketti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (21:45, bilgi — işlem değil)\n• A Agresyon patlaması SHORT (21:35–21:40 5dk bar): vadeli Δ −399.9 BTC (~$19.0M) = 24s medyanın ~5.4× (74.4 BTC; eşik 2×), fiyat 47559.2→47409.7 −%0.31 (eşik %0.15). Trader tipi: inisiyatif (Δ ≥2× medyan, fiyat ≥%0.15 aynı yönde, 21:36'da vadeli alış duvarları 47556/47545/47533/47504 yendi). OI 15dk +%0.64 → yeni short pozisyonlar. aggr_reach_live 21:45'te çalıştı ama pencere artık LONG/eşik altı gösteriyor (Δ +154, 2.07×, +%0.08), bu yüzden bu SHORT patlama için hedef oranı yok: veri birikiyor. Önde: bugünkü VAH 47250, sonra POC 46987.5. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (HVN %36.8 vs ters %38.9), tüm gruplar ücret sonrası net negatif; güç aralık genişlemesini ölçer, yönü değil — kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satış defteri pasif alışlardan hızlı tüketti. \n• C Orta duvarlar (Oracle wall_forward, 21:36–21:44): KIRILDI — vadeli alış 47556 (68.6 BTC), 47545 (64.4), 47533 (50.3) ve 47504 (77.6; 59 işlem) · inisiyatif; vadeli satış 47432.8 (22.3, 29.4 işlem) ve spot satış 47468.3 (14.8) kırıldı (geri alımda). BLÖF — vadeli satış 47615.1 (33.9), 47517 (34.8), 47533.9 (36.1); vadeli alış 47416.1 (53.9). TUTUYOR — spot alış 47288.1 (26.5) ve 47277.9 (9.4, 17 dolum). ≥10× takipli duvar yok. Kanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — anlamlı değil.\n• Takip: 21:34 emilim notu (ref 47521.7) → şimdi 47445.6 (−%0.16, pasif alıcılar sonunda geri çekildi); 20:48 4s VAH kabul (ref 47098.2) → +%0.74.\n• D Sıkışma radarı: normal.\nFiyat 47445.6 · bugünkü VAH 47250 / POC 46987.5 · gün yükseği 47700."
   }
  ],
- "updated_utc3": "2027-01-02T21:34:17+03:00"
+ "updated_utc3": "2027-01-02T21:45:29+03:00"
 }
