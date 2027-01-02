@@ -8046,7 +8046,43 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (06:31 UTC+3) — bilgi amaçlı, işlem değil\n• C · Orta duvar EMİLİM · responsif — spot alış 47210: 49.0 BTC (~$2.31M), 9.0 BTC işlendi (%18), duvar yerinde kaldı, fiyat altına kapanmadı (06:21). Ardından fiyat 47210 → 47303 (+%0.20). Mekanizma: pasif alıcı POC civarında satışları karşıladı. Kanıt: TB-28 emilim %50 vs kontrol %37 (n=2) — veri birikiyor.\n• C · Orta duvarlar KIRILDI · inisiyatif — vadeli satış 47282.7: 39.5 BTC (~$1.87M), 17.6 işlendi (%44), 06:27; vadeli satış 47223.2: 30.9 BTC (~$1.46M), 15.7 işlendi (%51), 06:22; spot satış 47259: 24.8 BTC (~$1.17M), 7.5 işlendi (%30), 06:21. Dolum yok, fiyat geçti (şu an 47303, duvarlar −%0.04–0.17 aşağıda). × medyan: Oracle vermedi. Mekanizma: agresif alışlar satış savunmasını yiyerek fiyatı VAH 47325'e geri taşıdı; son 60 dk short likidasyon $153k. Kanıt: TB-28 kirildi %50 vs kontrol %39 (n=12, anlamlı değil).\nBağlam: fiyat bugünkü VAH 47325'in hemen altında; 06:15 15 dk kapanışı 47281.8 (VAH altı) → TEST T1 tetik yok. 06:25 5 dk barı +%0.14, Δ −0.7 (patlama değil)."
+  },
+  {
+   "id": "AKIS-20270102-0642",
+   "time_ms": 1798861306621,
+   "time_utc3": "2027-01-02T06:42:00+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "B VAH yoklama",
+    "C kırıldı",
+    "C tutuyor"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47322.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 47325,
+   "kind": "probe",
+   "trigger_values": {
+    "vah_today": 47325,
+    "vah_now": 47350,
+    "probe_high": 47369.1,
+    "probe_pct": 0.09,
+    "delta_5m_forming_btc": 79.3,
+    "oi_15m_pct": -0.047,
+    "ask_47325_btc": 25.8,
+    "ask_47310_btc": 21.1,
+    "bid_47245_9_btc": 24.3,
+    "bid_47203_1_btc": 26.9,
+    "spot_bid_47342_9_btc": 23.9
+   },
+   "mechanism": "Kenarda açık artırma ya yeni katılımcı bulur ya fiyatı reddeder.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (06:42 UTC+3) — bilgi amaçlı, işlem değil\n• B · Değer kenarı testi #2: bugünkü VAH (47325, şimdi 47350'ye kaydı) — tepe 47369.1 (+%0.09 / +%0.04), yoklamada oluşan 5 dk Δ +79.3, OI 15 dk −%0.05 (yükselmiyor: yeni pozisyon girişi zayıf). Şu an 47322.2, VAH'ın altına geri döndü. Sonuç (kabul = 15 dk kapanış VAH üstü / red = 15 dk içinde içeri dönüş) bir sonraki mesajda. Mekanizma: kenarda açık artırma ya yeni katılımcı bulur ya fiyatı reddeder. Kanıt: veri birikiyor.\n• C · Orta duvarlar KIRILDI · inisiyatif — vadeli satış 47325: 25.8 BTC (~$1.22M), 4.2 işlendi (%16); vadeli satış 47310: 21.1 BTC (~$1.00M), 10.3 işlendi (%49); 06:37, dolum yok, fiyat geçti. Kanıt: TB-28 kirildi %50 vs kontrol %39 (n=12, anlamlı değil).\n• C · Orta duvarlar TUTUYOR — vadeli alış 47245.9: 24.3 BTC (~$1.15M, fiyat −%0.16); vadeli alış 47203.1: 26.9 BTC (~$1.27M, 1.05 işlendi, −%0.25); spot alış 47342.9: 23.9 BTC (~$1.13M, +%0.04, fiyat şu an altında). Mekanizma: pasif alıcılar geri çekilmelerde seviyeyi savunuyor. Kanıt: TB-28 tutuyor %57 vs kontrol %59 (n=14, anlamlı değil). × medyan: Oracle vermedi."
   }
  ],
- "updated_utc3": "2027-01-02T06:31:52+03:00"
+ "updated_utc3": "2027-01-02T06:41:48+03:00"
 }
