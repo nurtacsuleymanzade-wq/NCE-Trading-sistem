@@ -9397,7 +9397,44 @@
    "mechanism": "Agresif alışlar 47073'teki büyük pasif satıcıya çarptı, fiyat geçemedi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (12:46, BTCUSDT 47012.7) — bilgi amaçlı, işlem/tavsiye değil\nEşik: ±%0.5 içinde ≥20 BTC orta duvar + Oracle wall_forward etiketi. Bağlam: 4s VAH 47025, POC 46937.5; bugün VAH 47150; 12:45 15dk kapanış 47007.8 (4s VAH altında). OI 15dk +%0.035, 1s +%0.13.\n• EMİLİM · responsif — vadeli SATIŞ 47073 (tepe 114 BTC ≈ $5.4M, işlenen 21.4 BTC → %19, yenileme 0, aşılmadı). Fiyat 4s VAH üstüne 47073'e sondaj yaptı, duvarda durdu ve %0.13 geri çekildi (şimdi 47012.7). Ölçüm: 12:40 5dk vadeli Δ +132 BTC alış, fiyat duvarı geçemedi. Mekanizma: agresif alışlar pasif büyük satıcıya çarptı, fiyat ilerleyemedi.\n• KIRILDI (agresif akış yedi, yenilenmedi): vadeli satış 47000 (33.8 BTC, işlenen 49.0), 47044.4 (36.3/8.7); vadeli alış 47000.5 (33/9.1), 46981.2 (23.3/6.7). Tüccar tipi: belirsiz (Δ medyan karşılaştırması yok).\n• BLÖF (vurulmadan çekildi): vadeli alış 46989.6 (29.9), 46948.2 (29.4); spot satış 47067.1 (27.3), 47068.5 (24.6); spot alış 47089 (22.5), 46983.1 (21).\n• TUTUYOR: spot alış 46944 (21 BTC, 1 yenileme) — 4s POC üstünde.\nMekanizma özeti: 47000 çevresindeki savunmalar iki yönde de yenildi; yukarıda 47073'te büyük pasif satıcı var, aşağıda 46937.5 POC mıknatısı.\nKanıt (TB-28, anlamlı değil): emilim %50 vs %37 n=2, kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14."
+  },
+  {
+   "id": "AKIS-20270102-1258",
+   "time_ms": 1798883944041,
+   "time_utc3": "2027-01-02T12:58+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46912.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "blof",
+   "side": "bid",
+   "btc": 59.6,
+   "usd": 2796000,
+   "x_median": null,
+   "dist_pct": -0.05,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "gone_how": "cekildi",
+   "trigger_values": {
+    "bid_blof_count": 11,
+    "ask_blof_count": 3,
+    "bid_kirildi_count": 3,
+    "bid_46961_6_emilim_btc": 27.7,
+    "bid_46961_6_refills": 5,
+    "fut_delta_5m_1255_forming_btc": -117.2,
+    "oi_chg_15m_pct": 0.05
+   },
+   "mechanism": "POC altındaki alış savunması fiyat yaklaştıkça çekiliyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (12:58, BTCUSDT 46912.2) — bilgi amaçlı, işlem/tavsiye değil\nEşik: ±%0.5 içinde ≥20 BTC orta duvar + Oracle wall_forward etiketi. Bağlam: fiyat 4s POC 46937.5'in altına indi (4s VAH 47025 / VAL 46825; bugün VAL 46650). Oluşan 12:55 5dk: vadeli Δ −117 BTC, son 5dk agresif satış $11.2M vs alış $5.3M; OI 15dk +%0.05. Tüccar tipi: belirsiz (hareket −%0.2, inisiyatif eşiği %0.15 aşıldı ama bar kapanmadı, medyan karşılaştırması yok).\n• EMİLİM · responsif → sonra aşıldı: vadeli ALIŞ 46961.6 (27.7 BTC, işlenen 7.6, 5 yenileme) 12:56'da emdi, ardından fiyat altına indi (şimdi −%0.11).\n• KIRILDI (agresif satış yedi, yenilenmedi): vadeli alış 46970.5 (30/7.9), 46950.7 (30.2/7.9), 46998.2 (27.4/5.8, 12:46).\n• BLÖF alışlar (vurulmadan çekildi, 12:46–12:58): vadeli 46937.9 (43.8), 46930.1 (28.8), 46923.3 (31.8), 46914 (40), 46899.7 (35.2), 46893.2 (42.9), 46888.3 (59.6), 46880.7 (29.4), 46853.7 (45.1), 46811.4 (59.3); spot 46975.3 (20.4).\n• BLÖF satışlar: vadeli 47046.9 (47.2); spot 47026.7 (25.8), 47008.4 (23.3).\nMekanizma: POC altındaki alış savunması fiyat yaklaştıkça çekiliyor → 4s VAL 46825'e kadar ince destek; yukarıda 47073 satış emilimi duruyor.\nKanıt (TB-28, anlamlı değil): emilim %50 vs %37 n=2, kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17."
   }
  ],
- "updated_utc3": "2027-01-02T12:46:14+03:00"
+ "updated_utc3": "2027-01-02T12:59:05+03:00"
 }
