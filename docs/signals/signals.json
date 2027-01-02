@@ -12633,7 +12633,234 @@
    "refills": 2,
    "tier": "buyuk",
    "wall_price": 47230
+  },
+  {
+   "time_ms": 1798918782000,
+   "time_utc3": "2027-01-02T22:39:42+03:00",
+   "direction": "short",
+   "combo_groups": [
+    "B"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47220.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "id": "AKIS-20270102-2239-B",
+   "type": "level_test",
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "level": 47250,
+   "kind": "kabul",
+   "trigger_values": {
+    "probe_level": 47250,
+    "probe_low": 47062.3,
+    "through_pct": -0.397,
+    "probe_delta_btc": -181.5,
+    "probe_oi_pct": -0.848,
+    "close_15m_2230": 47114.1,
+    "move_after_close_pct": 0.226
+   },
+   "mechanism": "VAH üstündeki fiyat yeniden değer alanında işlem gördü.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (22:39 UTC+3, BTCUSDT 47220.4) — bilgi amaçlıdır, işlem veya tavsiye değildir. Önceki turdan bekletilen haberleri içerir.\n• B Değer kenarı testi — kabul: 22:17'de fiyat önceki bugünkü VAH 47250'nin altına indi (eşik ≥%0.02); 22:17–22:29 en düşük 47062.3 (−%0.397), vadeli Δ -181.5 BTC, OI −%0.848. 22:30'da kapanan 15dk mum 47114.1, seviyenin altında; fiyat bugünkü değer alanına (46650–47275) döndü. O kapanıştan bu yana +0.226%. Trader tipi: belirsiz. Mekanizma: VAH üstündeki fiyat yeniden değer alanında işlem gördü. Kanıt: veri birikiyor.\n• C Yeni orta alış duvarı 47150 (22:35'te ilk görüldü, 10 USD kova): o an 179 BTC / $8.44M / 5.8× medyan (eşik ≥5×, ≥20 BTC, ±%0.5); şimdi 188.3 BTC / $8.88M / 5.8×, uzaklık -0.149%. Seviye bazında tam işlem ve dolum ölçülemedi; sonuç etiketi yok. Trader tipi: belirsiz. Mekanizma: pasif alış emri bekliyor; büyüklük tek başına niyet göstermez. Kanıt: veri birikiyor.\nDuvar biçimi: başlangıç BTC / milyon $ / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• C KIRILDI (4 duvar: 3 büyük, 1 orta), trader tipi: belirsiz. Agresif emirler pasif savunmayı aştı. TB-28: %50, kontrol %39, n=12; anlamlı değil.\nvadeli satış 47184: 49.3BTC/$2.33M/17.6×; 42/11/0; -0.08/+0.08 | vadeli alış 47184: 46.2BTC/$2.18M/30.3×; 68/0/0; -0.08/+0.08 | vadeli satış 47157: 35.2BTC/$1.66M/21.3×; 96/0/0; -0.13/+0.14 | vadeli satış 47144: 38.5BTC/$1.81M/8.7×; 20/0/0; -0.16/-0.00\n• C BLÖF (16 duvar: 11 büyük, 5 orta), trader tipi: belirsiz. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nvadeli satış 47274: 43.7BTC/$2.07M/11.5×; 0/23/0; +0.11/+0.14 | spot satış 47363: 23.3BTC/$1.10M/15.8×; 0/18/0; +0.30/-0.05 | spot satış 47326: 17.7BTC/$0.84M/18.6×; 0/31/0; +0.22/-0.00 | spot satış 47350: 16.5BTC/$0.78M/11.8×; 0/8/0; +0.27/+0.10 | spot satış 47223: 16.1BTC/$0.76M/18.1×; 6/0/0; +0.01/-0.05 | spot satış 47255: 15.6BTC/$0.74M/17.2×; 0/15/0; +0.07/+0.05 | spot alış 47095: 15.1BTC/$0.71M/16.6×; 0/18/0; -0.27/+0.05 | spot alış 47018: 14.6BTC/$0.69M/18.2×; 0/27/0; -0.43/+0.06 | spot alış 47193: 13.1BTC/$0.62M/13.6×; 0/24/0; -0.06/+0.03 | spot alış 47047: 13.0BTC/$0.61M/16.6×; 0/34/0; -0.37/-0.05 | spot alış 47107: 9.5BTC/$0.45M/18.1×; 0/30/0; -0.24/+0.03 | vadeli satış 47263: 52.3BTC/$2.47M/8.4×; 0/16/0; +0.09/-0.02 | vadeli satış 47200: 43.2BTC/$2.04M/8.5×; 24/0/0; -0.04/+0.02 | vadeli alış 47044: 39.5BTC/$1.86M/5.8×; 0/34/0; -0.37/+0.13 | vadeli satış 47289: 39.0BTC/$1.84M/9.4×; 0/18/0; +0.14/-0.02 | vadeli alış 47112: 29.5BTC/$1.39M/8.1×; 0/35/0; -0.23/+0.04\n• C TUTUYOR (2 duvar: 2 büyük, 0 orta), trader tipi: belirsiz. Pasif emirler seviyeyi savundu. TB-28: %57, kontrol %59, n=14; anlamlı değil.\nspot satış 47192: 21.8BTC/$1.03M/24.4×; 7/112/1; -0.06/+0.06 | spot satış 47510: 17.5BTC/$0.83M/11.5×; 0/47/0; +0.61/+0.06\nTrader tipi: belirsiz — 22:33–22:37 UTC+3 son 5 kapanmış 1dk vadeli Δ +168.2 BTC = 2.32× medyan (72.6 BTC; eşik ≥2×), fiyat 47166.4→47220.4 (+%0.115; inisiyatif eşiği ≥%0.15); OI 15dk −%0.824."
+  },
+  {
+   "time_ms": 1798918782000,
+   "time_utc3": "2027-01-02T22:39:42+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47220.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "id": "AKIS-20270102-2239-Cnew",
+   "type": "wall_new",
+   "setup_name": "Akış haberi C",
+   "trigger_values": {
+    "wall_price": 47150,
+    "x_median": 5.8,
+    "btc": 179
+   },
+   "mechanism": "Pasif alış emri fiyatın altında bekliyor.",
+   "evidence": "veri birikiyor",
+   "label": "yeni",
+   "side": "bid",
+   "btc": 179,
+   "usd": 8440000,
+   "x_median": 5.8,
+   "dist_pct": -0.149,
+   "traded_pct": null,
+   "remaining_pct": 105.2,
+   "refills": null,
+   "tier": "orta",
+   "wall_price": 47150,
+   "text_tr": "📡 Akış haberi (22:39 UTC+3, BTCUSDT 47220.4) — bilgi amaçlıdır, işlem veya tavsiye değildir. Önceki turdan bekletilen haberleri içerir.\n• B Değer kenarı testi — kabul: 22:17'de fiyat önceki bugünkü VAH 47250'nin altına indi (eşik ≥%0.02); 22:17–22:29 en düşük 47062.3 (−%0.397), vadeli Δ -181.5 BTC, OI −%0.848. 22:30'da kapanan 15dk mum 47114.1, seviyenin altında; fiyat bugünkü değer alanına (46650–47275) döndü. O kapanıştan bu yana +0.226%. Trader tipi: belirsiz. Mekanizma: VAH üstündeki fiyat yeniden değer alanında işlem gördü. Kanıt: veri birikiyor.\n• C Yeni orta alış duvarı 47150 (22:35'te ilk görüldü, 10 USD kova): o an 179 BTC / $8.44M / 5.8× medyan (eşik ≥5×, ≥20 BTC, ±%0.5); şimdi 188.3 BTC / $8.88M / 5.8×, uzaklık -0.149%. Seviye bazında tam işlem ve dolum ölçülemedi; sonuç etiketi yok. Trader tipi: belirsiz. Mekanizma: pasif alış emri bekliyor; büyüklük tek başına niyet göstermez. Kanıt: veri birikiyor.\nDuvar biçimi: başlangıç BTC / milyon $ / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• C KIRILDI (4 duvar: 3 büyük, 1 orta), trader tipi: belirsiz. Agresif emirler pasif savunmayı aştı. TB-28: %50, kontrol %39, n=12; anlamlı değil.\nvadeli satış 47184: 49.3BTC/$2.33M/17.6×; 42/11/0; -0.08/+0.08 | vadeli alış 47184: 46.2BTC/$2.18M/30.3×; 68/0/0; -0.08/+0.08 | vadeli satış 47157: 35.2BTC/$1.66M/21.3×; 96/0/0; -0.13/+0.14 | vadeli satış 47144: 38.5BTC/$1.81M/8.7×; 20/0/0; -0.16/-0.00\n• C BLÖF (16 duvar: 11 büyük, 5 orta), trader tipi: belirsiz. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nvadeli satış 47274: 43.7BTC/$2.07M/11.5×; 0/23/0; +0.11/+0.14 | spot satış 47363: 23.3BTC/$1.10M/15.8×; 0/18/0; +0.30/-0.05 | spot satış 47326: 17.7BTC/$0.84M/18.6×; 0/31/0; +0.22/-0.00 | spot satış 47350: 16.5BTC/$0.78M/11.8×; 0/8/0; +0.27/+0.10 | spot satış 47223: 16.1BTC/$0.76M/18.1×; 6/0/0; +0.01/-0.05 | spot satış 47255: 15.6BTC/$0.74M/17.2×; 0/15/0; +0.07/+0.05 | spot alış 47095: 15.1BTC/$0.71M/16.6×; 0/18/0; -0.27/+0.05 | spot alış 47018: 14.6BTC/$0.69M/18.2×; 0/27/0; -0.43/+0.06 | spot alış 47193: 13.1BTC/$0.62M/13.6×; 0/24/0; -0.06/+0.03 | spot alış 47047: 13.0BTC/$0.61M/16.6×; 0/34/0; -0.37/-0.05 | spot alış 47107: 9.5BTC/$0.45M/18.1×; 0/30/0; -0.24/+0.03 | vadeli satış 47263: 52.3BTC/$2.47M/8.4×; 0/16/0; +0.09/-0.02 | vadeli satış 47200: 43.2BTC/$2.04M/8.5×; 24/0/0; -0.04/+0.02 | vadeli alış 47044: 39.5BTC/$1.86M/5.8×; 0/34/0; -0.37/+0.13 | vadeli satış 47289: 39.0BTC/$1.84M/9.4×; 0/18/0; +0.14/-0.02 | vadeli alış 47112: 29.5BTC/$1.39M/8.1×; 0/35/0; -0.23/+0.04\n• C TUTUYOR (2 duvar: 2 büyük, 0 orta), trader tipi: belirsiz. Pasif emirler seviyeyi savundu. TB-28: %57, kontrol %59, n=14; anlamlı değil.\nspot satış 47192: 21.8BTC/$1.03M/24.4×; 7/112/1; -0.06/+0.06 | spot satış 47510: 17.5BTC/$0.83M/11.5×; 0/47/0; +0.61/+0.06\nTrader tipi: belirsiz — 22:33–22:37 UTC+3 son 5 kapanmış 1dk vadeli Δ +168.2 BTC = 2.32× medyan (72.6 BTC; eşik ≥2×), fiyat 47166.4→47220.4 (+%0.115; inisiyatif eşiği ≥%0.15); OI 15dk −%0.824."
+  },
+  {
+   "time_ms": 1798918782000,
+   "time_utc3": "2027-01-02T22:39:42+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47220.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "id": "AKIS-20270102-2239-kirildi",
+   "type": "wall_gone",
+   "setup_name": "Akış haberi C",
+   "trigger_values": {
+    "count": 4,
+    "big_count": 3,
+    "medium_count": 1,
+    "delta_last5m_btc": 168.2,
+    "median_delta_btc": 72.55,
+    "price_move_pct": 0.115,
+    "oi_15m_pct": -0.824
+   },
+   "oracle_ids": [
+    26040,
+    26041,
+    26031,
+    26023
+   ],
+   "mechanism": "Agresif emirler pasif savunmayı aştı.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "label": "kirildi",
+   "side": "ask",
+   "btc": 49.34,
+   "usd": 2327870,
+   "x_median": 17.6,
+   "dist_pct": -0.077,
+   "traded_pct": 42.2,
+   "remaining_pct": 10.9,
+   "refills": 0,
+   "tier": "buyuk",
+   "wall_price": 47184.0,
+   "gone_how": "yendi",
+   "text_tr": "📡 Akış haberi (22:39 UTC+3, BTCUSDT 47220.4) — bilgi amaçlıdır, işlem veya tavsiye değildir. Önceki turdan bekletilen haberleri içerir.\n• B Değer kenarı testi — kabul: 22:17'de fiyat önceki bugünkü VAH 47250'nin altına indi (eşik ≥%0.02); 22:17–22:29 en düşük 47062.3 (−%0.397), vadeli Δ -181.5 BTC, OI −%0.848. 22:30'da kapanan 15dk mum 47114.1, seviyenin altında; fiyat bugünkü değer alanına (46650–47275) döndü. O kapanıştan bu yana +0.226%. Trader tipi: belirsiz. Mekanizma: VAH üstündeki fiyat yeniden değer alanında işlem gördü. Kanıt: veri birikiyor.\n• C Yeni orta alış duvarı 47150 (22:35'te ilk görüldü, 10 USD kova): o an 179 BTC / $8.44M / 5.8× medyan (eşik ≥5×, ≥20 BTC, ±%0.5); şimdi 188.3 BTC / $8.88M / 5.8×, uzaklık -0.149%. Seviye bazında tam işlem ve dolum ölçülemedi; sonuç etiketi yok. Trader tipi: belirsiz. Mekanizma: pasif alış emri bekliyor; büyüklük tek başına niyet göstermez. Kanıt: veri birikiyor.\nDuvar biçimi: başlangıç BTC / milyon $ / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• C KIRILDI (4 duvar: 3 büyük, 1 orta), trader tipi: belirsiz. Agresif emirler pasif savunmayı aştı. TB-28: %50, kontrol %39, n=12; anlamlı değil.\nvadeli satış 47184: 49.3BTC/$2.33M/17.6×; 42/11/0; -0.08/+0.08 | vadeli alış 47184: 46.2BTC/$2.18M/30.3×; 68/0/0; -0.08/+0.08 | vadeli satış 47157: 35.2BTC/$1.66M/21.3×; 96/0/0; -0.13/+0.14 | vadeli satış 47144: 38.5BTC/$1.81M/8.7×; 20/0/0; -0.16/-0.00\n• C BLÖF (16 duvar: 11 büyük, 5 orta), trader tipi: belirsiz. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nvadeli satış 47274: 43.7BTC/$2.07M/11.5×; 0/23/0; +0.11/+0.14 | spot satış 47363: 23.3BTC/$1.10M/15.8×; 0/18/0; +0.30/-0.05 | spot satış 47326: 17.7BTC/$0.84M/18.6×; 0/31/0; +0.22/-0.00 | spot satış 47350: 16.5BTC/$0.78M/11.8×; 0/8/0; +0.27/+0.10 | spot satış 47223: 16.1BTC/$0.76M/18.1×; 6/0/0; +0.01/-0.05 | spot satış 47255: 15.6BTC/$0.74M/17.2×; 0/15/0; +0.07/+0.05 | spot alış 47095: 15.1BTC/$0.71M/16.6×; 0/18/0; -0.27/+0.05 | spot alış 47018: 14.6BTC/$0.69M/18.2×; 0/27/0; -0.43/+0.06 | spot alış 47193: 13.1BTC/$0.62M/13.6×; 0/24/0; -0.06/+0.03 | spot alış 47047: 13.0BTC/$0.61M/16.6×; 0/34/0; -0.37/-0.05 | spot alış 47107: 9.5BTC/$0.45M/18.1×; 0/30/0; -0.24/+0.03 | vadeli satış 47263: 52.3BTC/$2.47M/8.4×; 0/16/0; +0.09/-0.02 | vadeli satış 47200: 43.2BTC/$2.04M/8.5×; 24/0/0; -0.04/+0.02 | vadeli alış 47044: 39.5BTC/$1.86M/5.8×; 0/34/0; -0.37/+0.13 | vadeli satış 47289: 39.0BTC/$1.84M/9.4×; 0/18/0; +0.14/-0.02 | vadeli alış 47112: 29.5BTC/$1.39M/8.1×; 0/35/0; -0.23/+0.04\n• C TUTUYOR (2 duvar: 2 büyük, 0 orta), trader tipi: belirsiz. Pasif emirler seviyeyi savundu. TB-28: %57, kontrol %59, n=14; anlamlı değil.\nspot satış 47192: 21.8BTC/$1.03M/24.4×; 7/112/1; -0.06/+0.06 | spot satış 47510: 17.5BTC/$0.83M/11.5×; 0/47/0; +0.61/+0.06\nTrader tipi: belirsiz — 22:33–22:37 UTC+3 son 5 kapanmış 1dk vadeli Δ +168.2 BTC = 2.32× medyan (72.6 BTC; eşik ≥2×), fiyat 47166.4→47220.4 (+%0.115; inisiyatif eşiği ≥%0.15); OI 15dk −%0.824."
+  },
+  {
+   "time_ms": 1798918782000,
+   "time_utc3": "2027-01-02T22:39:42+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47220.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "id": "AKIS-20270102-2239-blof",
+   "type": "wall_gone",
+   "setup_name": "Akış haberi C",
+   "trigger_values": {
+    "count": 16,
+    "big_count": 11,
+    "medium_count": 5,
+    "delta_last5m_btc": 168.2,
+    "median_delta_btc": 72.55,
+    "price_move_pct": 0.115,
+    "oi_15m_pct": -0.824
+   },
+   "oracle_ids": [
+    26030,
+    26047,
+    26049,
+    26029,
+    26053,
+    26036,
+    26035,
+    26044,
+    26039,
+    26052,
+    26038,
+    26045,
+    26048,
+    26001,
+    26046,
+    26050
+   ],
+   "mechanism": "Emirler belirgin işlem görmeden çekildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "label": "blof",
+   "side": "ask",
+   "btc": 43.73,
+   "usd": 2067331,
+   "x_median": 11.5,
+   "dist_pct": 0.113,
+   "traded_pct": 0.0,
+   "remaining_pct": 22.6,
+   "refills": 0,
+   "tier": "buyuk",
+   "wall_price": 47273.8,
+   "gone_how": "cekildi",
+   "text_tr": "📡 Akış haberi (22:39 UTC+3, BTCUSDT 47220.4) — bilgi amaçlıdır, işlem veya tavsiye değildir. Önceki turdan bekletilen haberleri içerir.\n• B Değer kenarı testi — kabul: 22:17'de fiyat önceki bugünkü VAH 47250'nin altına indi (eşik ≥%0.02); 22:17–22:29 en düşük 47062.3 (−%0.397), vadeli Δ -181.5 BTC, OI −%0.848. 22:30'da kapanan 15dk mum 47114.1, seviyenin altında; fiyat bugünkü değer alanına (46650–47275) döndü. O kapanıştan bu yana +0.226%. Trader tipi: belirsiz. Mekanizma: VAH üstündeki fiyat yeniden değer alanında işlem gördü. Kanıt: veri birikiyor.\n• C Yeni orta alış duvarı 47150 (22:35'te ilk görüldü, 10 USD kova): o an 179 BTC / $8.44M / 5.8× medyan (eşik ≥5×, ≥20 BTC, ±%0.5); şimdi 188.3 BTC / $8.88M / 5.8×, uzaklık -0.149%. Seviye bazında tam işlem ve dolum ölçülemedi; sonuç etiketi yok. Trader tipi: belirsiz. Mekanizma: pasif alış emri bekliyor; büyüklük tek başına niyet göstermez. Kanıt: veri birikiyor.\nDuvar biçimi: başlangıç BTC / milyon $ / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• C KIRILDI (4 duvar: 3 büyük, 1 orta), trader tipi: belirsiz. Agresif emirler pasif savunmayı aştı. TB-28: %50, kontrol %39, n=12; anlamlı değil.\nvadeli satış 47184: 49.3BTC/$2.33M/17.6×; 42/11/0; -0.08/+0.08 | vadeli alış 47184: 46.2BTC/$2.18M/30.3×; 68/0/0; -0.08/+0.08 | vadeli satış 47157: 35.2BTC/$1.66M/21.3×; 96/0/0; -0.13/+0.14 | vadeli satış 47144: 38.5BTC/$1.81M/8.7×; 20/0/0; -0.16/-0.00\n• C BLÖF (16 duvar: 11 büyük, 5 orta), trader tipi: belirsiz. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nvadeli satış 47274: 43.7BTC/$2.07M/11.5×; 0/23/0; +0.11/+0.14 | spot satış 47363: 23.3BTC/$1.10M/15.8×; 0/18/0; +0.30/-0.05 | spot satış 47326: 17.7BTC/$0.84M/18.6×; 0/31/0; +0.22/-0.00 | spot satış 47350: 16.5BTC/$0.78M/11.8×; 0/8/0; +0.27/+0.10 | spot satış 47223: 16.1BTC/$0.76M/18.1×; 6/0/0; +0.01/-0.05 | spot satış 47255: 15.6BTC/$0.74M/17.2×; 0/15/0; +0.07/+0.05 | spot alış 47095: 15.1BTC/$0.71M/16.6×; 0/18/0; -0.27/+0.05 | spot alış 47018: 14.6BTC/$0.69M/18.2×; 0/27/0; -0.43/+0.06 | spot alış 47193: 13.1BTC/$0.62M/13.6×; 0/24/0; -0.06/+0.03 | spot alış 47047: 13.0BTC/$0.61M/16.6×; 0/34/0; -0.37/-0.05 | spot alış 47107: 9.5BTC/$0.45M/18.1×; 0/30/0; -0.24/+0.03 | vadeli satış 47263: 52.3BTC/$2.47M/8.4×; 0/16/0; +0.09/-0.02 | vadeli satış 47200: 43.2BTC/$2.04M/8.5×; 24/0/0; -0.04/+0.02 | vadeli alış 47044: 39.5BTC/$1.86M/5.8×; 0/34/0; -0.37/+0.13 | vadeli satış 47289: 39.0BTC/$1.84M/9.4×; 0/18/0; +0.14/-0.02 | vadeli alış 47112: 29.5BTC/$1.39M/8.1×; 0/35/0; -0.23/+0.04\n• C TUTUYOR (2 duvar: 2 büyük, 0 orta), trader tipi: belirsiz. Pasif emirler seviyeyi savundu. TB-28: %57, kontrol %59, n=14; anlamlı değil.\nspot satış 47192: 21.8BTC/$1.03M/24.4×; 7/112/1; -0.06/+0.06 | spot satış 47510: 17.5BTC/$0.83M/11.5×; 0/47/0; +0.61/+0.06\nTrader tipi: belirsiz — 22:33–22:37 UTC+3 son 5 kapanmış 1dk vadeli Δ +168.2 BTC = 2.32× medyan (72.6 BTC; eşik ≥2×), fiyat 47166.4→47220.4 (+%0.115; inisiyatif eşiği ≥%0.15); OI 15dk −%0.824."
+  },
+  {
+   "time_ms": 1798918782000,
+   "time_utc3": "2027-01-02T22:39:42+03:00",
+   "direction": null,
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47220.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "id": "AKIS-20270102-2239-tutuyor",
+   "type": "wall_new",
+   "setup_name": "Akış haberi C",
+   "trigger_values": {
+    "count": 2,
+    "big_count": 2,
+    "medium_count": 0,
+    "delta_last5m_btc": 168.2,
+    "median_delta_btc": 72.55,
+    "price_move_pct": 0.115,
+    "oi_15m_pct": -0.824
+   },
+   "oracle_ids": [
+    26034,
+    26033
+   ],
+   "mechanism": "Pasif emirler seviyeyi savundu.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "label": "tutuyor",
+   "side": "ask",
+   "btc": 21.76,
+   "usd": 1026726,
+   "x_median": 24.4,
+   "dist_pct": -0.06,
+   "traded_pct": 7.0,
+   "remaining_pct": 111.7,
+   "refills": 1,
+   "tier": "buyuk",
+   "wall_price": 47191.85,
+   "text_tr": "📡 Akış haberi (22:39 UTC+3, BTCUSDT 47220.4) — bilgi amaçlıdır, işlem veya tavsiye değildir. Önceki turdan bekletilen haberleri içerir.\n• B Değer kenarı testi — kabul: 22:17'de fiyat önceki bugünkü VAH 47250'nin altına indi (eşik ≥%0.02); 22:17–22:29 en düşük 47062.3 (−%0.397), vadeli Δ -181.5 BTC, OI −%0.848. 22:30'da kapanan 15dk mum 47114.1, seviyenin altında; fiyat bugünkü değer alanına (46650–47275) döndü. O kapanıştan bu yana +0.226%. Trader tipi: belirsiz. Mekanizma: VAH üstündeki fiyat yeniden değer alanında işlem gördü. Kanıt: veri birikiyor.\n• C Yeni orta alış duvarı 47150 (22:35'te ilk görüldü, 10 USD kova): o an 179 BTC / $8.44M / 5.8× medyan (eşik ≥5×, ≥20 BTC, ±%0.5); şimdi 188.3 BTC / $8.88M / 5.8×, uzaklık -0.149%. Seviye bazında tam işlem ve dolum ölçülemedi; sonuç etiketi yok. Trader tipi: belirsiz. Mekanizma: pasif alış emri bekliyor; büyüklük tek başına niyet göstermez. Kanıt: veri birikiyor.\nDuvar biçimi: başlangıç BTC / milyon $ / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• C KIRILDI (4 duvar: 3 büyük, 1 orta), trader tipi: belirsiz. Agresif emirler pasif savunmayı aştı. TB-28: %50, kontrol %39, n=12; anlamlı değil.\nvadeli satış 47184: 49.3BTC/$2.33M/17.6×; 42/11/0; -0.08/+0.08 | vadeli alış 47184: 46.2BTC/$2.18M/30.3×; 68/0/0; -0.08/+0.08 | vadeli satış 47157: 35.2BTC/$1.66M/21.3×; 96/0/0; -0.13/+0.14 | vadeli satış 47144: 38.5BTC/$1.81M/8.7×; 20/0/0; -0.16/-0.00\n• C BLÖF (16 duvar: 11 büyük, 5 orta), trader tipi: belirsiz. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nvadeli satış 47274: 43.7BTC/$2.07M/11.5×; 0/23/0; +0.11/+0.14 | spot satış 47363: 23.3BTC/$1.10M/15.8×; 0/18/0; +0.30/-0.05 | spot satış 47326: 17.7BTC/$0.84M/18.6×; 0/31/0; +0.22/-0.00 | spot satış 47350: 16.5BTC/$0.78M/11.8×; 0/8/0; +0.27/+0.10 | spot satış 47223: 16.1BTC/$0.76M/18.1×; 6/0/0; +0.01/-0.05 | spot satış 47255: 15.6BTC/$0.74M/17.2×; 0/15/0; +0.07/+0.05 | spot alış 47095: 15.1BTC/$0.71M/16.6×; 0/18/0; -0.27/+0.05 | spot alış 47018: 14.6BTC/$0.69M/18.2×; 0/27/0; -0.43/+0.06 | spot alış 47193: 13.1BTC/$0.62M/13.6×; 0/24/0; -0.06/+0.03 | spot alış 47047: 13.0BTC/$0.61M/16.6×; 0/34/0; -0.37/-0.05 | spot alış 47107: 9.5BTC/$0.45M/18.1×; 0/30/0; -0.24/+0.03 | vadeli satış 47263: 52.3BTC/$2.47M/8.4×; 0/16/0; +0.09/-0.02 | vadeli satış 47200: 43.2BTC/$2.04M/8.5×; 24/0/0; -0.04/+0.02 | vadeli alış 47044: 39.5BTC/$1.86M/5.8×; 0/34/0; -0.37/+0.13 | vadeli satış 47289: 39.0BTC/$1.84M/9.4×; 0/18/0; +0.14/-0.02 | vadeli alış 47112: 29.5BTC/$1.39M/8.1×; 0/35/0; -0.23/+0.04\n• C TUTUYOR (2 duvar: 2 büyük, 0 orta), trader tipi: belirsiz. Pasif emirler seviyeyi savundu. TB-28: %57, kontrol %59, n=14; anlamlı değil.\nspot satış 47192: 21.8BTC/$1.03M/24.4×; 7/112/1; -0.06/+0.06 | spot satış 47510: 17.5BTC/$0.83M/11.5×; 0/47/0; +0.61/+0.06\nTrader tipi: belirsiz — 22:33–22:37 UTC+3 son 5 kapanmış 1dk vadeli Δ +168.2 BTC = 2.32× medyan (72.6 BTC; eşik ≥2×), fiyat 47166.4→47220.4 (+%0.115; inisiyatif eşiği ≥%0.15); OI 15dk −%0.824."
   }
  ],
- "updated_utc3": "2027-01-02T22:35:36+03:00"
+ "updated_utc3": "2027-01-02T22:39:42+03:00"
 }
