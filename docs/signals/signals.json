@@ -9634,7 +9634,39 @@
    "mechanism": "VAH üstünde yeni katılımcı bulunamadı; duvarlar çoğunlukla vurulmadan çekildi",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi — 13:46 (UTC+3) · bilgi, işlem değil\nFiyat 47142.5 · bugünkü değer içinde (VAH 47175 / POC 46937.5 / VAL 46675)\n\n• Değer kenarı takibi (B): 13:30 15dk kapanışı VAH üstündeydi (kabul, 47223.6), ama 13:45 15dk kapanışı 47127.6 ile VAH 47175'in altına döndü; tepe 47293.2'den −%0.35 geri. OI 1s +%0.617, 15dk +%0.273. Tüccar tipi: tuzak (agresif alıcılar VAH üstüne itti, OI ≥%0.3 arttı, fiyat ≥%0.2 geri dönüp değer içinde kapandı; long likidasyonu yalnızca $17K, teyit yok). Mekanizma: VAH üstünde yeni katılımcı bulunamadı, geç longlar sıkıştı. Kanıt: veri birikiyor.\n• Orta duvar (C), Oracle wall_forward etiketleri 13:35–13:45:\n  – KIRILDI vadeli alış 47117.6 (tepe 38.2 BTC, $1.80M, işlem gören 19.85 BTC ≈%52, yenileme 0, uzaklık %-0.05) ve 47124.8 (38.0 BTC, işlem gören 19.85 ≈%52). Tüccar tipi: inisiyatif (agresif satış 13:30–13:35 Δ −79.6/−52.3 BTC). Mekanizma: agresif satıcılar alış emirlerini yedi.\n  – TUTUYOR spot alış 47063.6 (38.8 BTC, $1.83M), 47128.6 (21.1 BTC), 47107.8 (21.5 BTC, 1 yenileme). Mekanizma: pasif alıcılar seviyeyi savunuyor.\n  – BLÖF (dokunulmadan çekildi): vadeli satış 47125 (216.8 BTC, $10.22M, yalnızca 4.83 BTC ≈%2 işlem gördü), 47216.9 (47.1), 47195.2 (32.9), 47245.2 (35.1); spot satış 47343.2 (20.9); vadeli alış 47020 (54.6), 47039.4 (46.2), 47069.3 (37.3), 47095.7 (32.3), 47095 (34.8), 47072.1 (31.3), 47046.7 (31.7); spot alış 47061.8 (22.7). Mekanizma: görünen büyüklük niyet değil, emir vurulmadan kaldırıldı.\n  Kanıt (TB-28 duvar çalışması, 15dk yön): tutuyor %57 / kontrol %59 (n=14), blöf %53 / %34 (n=17), kırıldı %50 / %39 (n=12); hiçbiri anlamlı değil. Medyan katı kayıtçıda yok.\n• Açık 🧪 TEST LONG (T3, giriş 47173.8, stop 47010.5, hedef 47400) sürüyor; stop ve +1R (47337.1) görülmedi.\nKare (squeeze) radarı: long normal 55, short normal 62.5 · Balina: sinyal yok."
+  },
+  {
+   "id": "AKIS-20270102-1400",
+   "time_ms": 1798887662192,
+   "time_utc3": "2027-01-02T14:00+03:00",
+   "type": "level_test",
+   "kind": "probe",
+   "level": 47175,
+   "direction": null,
+   "setup_name": "Akış haberi B+C",
+   "combo_groups": [
+    "B",
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47160.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "vah_today": 47175,
+    "probe_high": 47189.3,
+    "through_pct": 0.03,
+    "close_15m_1400": 47153.5,
+    "fut_delta_5m_1355": -36.7,
+    "oi_chg_15m_pct": 0.211,
+    "bid_47140_emilim_peak": 72.5,
+    "bid_47140_traded": 12.63
+   },
+   "mechanism": "Değer kenarında müzayede kabul ya da red arıyor; 47140 alış emilimi",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 14:00 (UTC+3) · bilgi, işlem değil\nFiyat 47160.6 · bugünkü değer içinde (VAH 47175 / POC 46937.5)\n\n• Değer kenarı testi (B): 13:58'de bugünkü VAH 47175 yeniden sondajlandı, tepe 47189.3 (+%0.03). 14:00 15dk kapanışı 47153.5 ile seviyenin altında. Sondajda vadeli Δ 13:55 barı −36.7 BTC, OI 15dk +%0.211. Tüccar tipi: belirsiz. Sonuç (kabul/red) sonraki çalışmada bildirilecek. Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder. Kanıt: veri birikiyor.\n• Orta duvar (C), Oracle wall_forward:\n  – EMİLİM vadeli alış 47140 (tepe 72.5 BTC ≈ $3.42M, işlem gören 12.63 BTC ≈%17, yenileme 0, uzaklık −%0.04). Tüccar tipi: responsif (satış baskısı Δ −36.7 BTC emildi, fiyat geçemedi). Mekanizma: pasif büyük alıcı satıcıları karşıladı. Kanıt: TB-28 emilim %50 / kontrol %37 (n=2), anlamlı değil.\n  – BLÖF (vurulmadan çekildi) 13:50–14:00: vadeli alış 47102 (54.7), 47057.9 (47.8), 47086.8 (40.3), 47078.4 (33.9), 47046.7 (27.9); spot alış 47079 (28.7); vadeli satış 47241.3 (57.1), 47257.8 (47.9), 47191.4 (38.2), 47183.7 (36.6), 47225.5 (36.2), 47233.5 (34.7), 47161.3 (32.8), 47209.7 (31.2); spot satış 47150.9 (25.3), 47124.1 (23.9), 47167.4 (21.8). Kanıt: TB-28 blöf %53 / kontrol %34 (n=17), anlamlı değil. Mekanizma: görünen büyüklük niyet değil, emir kaldırıldı.\n• Açık 🧪 TEST LONG (T3, giriş 47173.8, stop 47010.5, hedef 47400) sürüyor; stop ve +1R (47337.1) görülmedi.\nKare (squeeze) radarı: long normal 55.8, short normal 61.1 · Balina: sinyal yok."
   }
  ],
- "updated_utc3": "2027-01-02T13:46:32+03:00"
+ "updated_utc3": "2027-01-02T14:01:03+03:00"
 }
