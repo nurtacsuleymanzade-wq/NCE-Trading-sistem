@@ -7999,7 +7999,54 @@
    "mechanism": "Kenarda yeni alıcı bulunamadı, açık artırma fiyatı değere geri itti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (06:19 UTC+3) — bilgi amaçlı, işlem değil\n• A · Agresyon patlaması LONG · inisiyatif — 06:05 5 dk barı 47138.5 → 47309 (+%0.36), vadeli net Δ +294.7 BTC (~$13.9M), 24s medyanın (60.3 BTC) ~4.9 katı. Hedef oranları: veri birikiyor (aggr_reach_live ancak 06:19'da çalıştı, pencere tersine dönmüştü; oran üretilemedi). Sonrası: fiyat 47387.5'e kadar çıktı, şimdi 47164.8 (patlama kapanışından −%0.31). TB-35 notu: güç yön değil aralık genişlemesi ölçer; tüm gruplar ücret sonrası net negatif, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif alışlar satış defterini pasif emirlerin yenileyebileceğinden hızlı tüketti.\n• B · Değer kenarı testi: bugünkü VAH 47325 — tepe 47387.5 (+%0.13), yoklamada Δ +294.7, OI 15 dk +%0.03. SONUÇ: RED — 06:10 ve 15 dk kapanışı 47208.8 ile değerin içine döndü; yoklamadan sonra hareket −%0.47 (47387.5 → 47164.8). Mekanizma: kenarda yeni alıcı bulunamadı, açık artırma fiyatı reddetti. Kanıt: veri birikiyor.\n• C · Orta duvarlar KIRILDI · inisiyatif (Oracle wall_forward): yukarı dalgada vadeli satış 47300 (41.0 BTC, 52.9 işlendi, %129), 47155 (43.4 BTC, %120), 47133.2 (38.1 BTC, %31), 47327.5 (26.3 BTC, %21), 47191.3 (27.1 BTC, %27), spot satış 47187 (20.7 BTC, %48); aşağı dönüşte vadeli alış 47218.6 (32.5 BTC, 31.7 işlendi, %98, 06:15) ve 47235.3 (26.7 BTC, %32, 06:14). Dolum yok, fiyat geçti. × medyan: Oracle vermedi. Mekanizma: duvarlar agresif akışla yenip geçildi; iki yönde de savunma tutmadı (aralıkta dalgalı, iki yönlü akış). Kanıt: TB-28 kirildi %50 vs kontrol %39 (n=12, anlamlı değil).\nTEST: T1 LONG izleme iptal (15 dk VAH üstü kapanış yok); T2 SHORT atlandı — fiyat zaten her iki POC'nin (47212.5 / 47187.5) altında, hedef kalmadı."
+  },
+  {
+   "id": "AKIS-20270102-0631",
+   "time_ms": 1798860711445,
+   "time_utc3": "2027-01-02T06:31:00+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "C Orta duvar emilim",
+    "C Orta duvar kırıldı"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47303,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "kirildi",
+   "side": "ask",
+   "btc": 39.5,
+   "usd": 1867000,
+   "x_median": null,
+   "dist_pct": -0.04,
+   "traded_pct": 44,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "gone_how": "yendi",
+   "trigger_values": {
+    "ask_47282_7_btc": 39.5,
+    "ask_47282_7_traded": 17.57,
+    "ask_47223_2_btc": 30.9,
+    "ask_47223_2_traded": 15.67,
+    "spot_ask_47259_btc": 24.8,
+    "spot_ask_47259_traded": 7.49,
+    "spot_bid_47210_emilim_btc": 49,
+    "spot_bid_47210_traded": 9,
+    "short_liq_60m_usd": 153171
+   },
+   "mechanism": "Agresif alışlar satış savunmasını yiyerek fiyatı VAH'a taşıdı.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (06:31 UTC+3) — bilgi amaçlı, işlem değil\n• C · Orta duvar EMİLİM · responsif — spot alış 47210: 49.0 BTC (~$2.31M), 9.0 BTC işlendi (%18), duvar yerinde kaldı, fiyat altına kapanmadı (06:21). Ardından fiyat 47210 → 47303 (+%0.20). Mekanizma: pasif alıcı POC civarında satışları karşıladı. Kanıt: TB-28 emilim %50 vs kontrol %37 (n=2) — veri birikiyor.\n• C · Orta duvarlar KIRILDI · inisiyatif — vadeli satış 47282.7: 39.5 BTC (~$1.87M), 17.6 işlendi (%44), 06:27; vadeli satış 47223.2: 30.9 BTC (~$1.46M), 15.7 işlendi (%51), 06:22; spot satış 47259: 24.8 BTC (~$1.17M), 7.5 işlendi (%30), 06:21. Dolum yok, fiyat geçti (şu an 47303, duvarlar −%0.04–0.17 aşağıda). × medyan: Oracle vermedi. Mekanizma: agresif alışlar satış savunmasını yiyerek fiyatı VAH 47325'e geri taşıdı; son 60 dk short likidasyon $153k. Kanıt: TB-28 kirildi %50 vs kontrol %39 (n=12, anlamlı değil).\nBağlam: fiyat bugünkü VAH 47325'in hemen altında; 06:15 15 dk kapanışı 47281.8 (VAH altı) → TEST T1 tetik yok. 06:25 5 dk barı +%0.14, Δ −0.7 (patlama değil)."
   }
  ],
- "updated_utc3": "2027-01-02T06:19:59+03:00"
+ "updated_utc3": "2027-01-02T06:31:52+03:00"
 }
