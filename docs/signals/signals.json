@@ -10792,7 +10792,52 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi — 19:21 (UTC+3) · bilgi, işlem değil\nFiyat 46778 · POC 46962.5'in altına indi, bugünkü değerin alt yarısında (VAL 46625; 4s VAL 46450). 19:11'den bu yana −%0.31. OI 15dk +%0.07 (1s −%1.11), funding %0.0014, taker 5dk 0.78 (satış ağır). 60 dk likidasyon: long $969k, short $629k.\n\n• Agresyon ölçümü (A eşiği tutmadı): son 5dk Δ −126 BTC (≈ −$5.9M) = 24s medyanın 1.77 katı (eşik 2×), hareket −%0.28. Patlama yok, uyarı yok. Önde hacim ince (LVN/boşluk); sıradaki VP seviyesi 46225 (%1.2 uzakta). Trader tipi: belirsiz.\n\n• Orta duvar etiketleri (C, Oracle wall_forward, ±%0.5 içinde, ≥20 BTC):\n   19:07 vadeli satış 47000 tutuyor (40.3 BTC ≈ $1.89M, işlem gören %0, dolum 0, uzaklık 0.47%)\n   19:10 vadeli alış 46889.9 blöf (31.5 BTC ≈ $1.48M, işlem gören %0, dolum 0, uzaklık 0.24%)\n   19:13 vadeli alış 46944 blöf (50.1 BTC ≈ $2.35M, işlem gören %0, dolum 0, uzaklık 0.36%)\n   19:13 vadeli alış 46893.2 blöf (33.2 BTC ≈ $1.56M, işlem gören %0, dolum 0, uzaklık 0.25%)\n   19:14 vadeli alış 46981.7 blöf (43 BTC ≈ $2.02M, işlem gören %0, dolum 0, uzaklık 0.44%)\n   19:17 vadeli alış 46844.4 blöf (25.4 BTC ≈ $1.19M, işlem gören %0, dolum 0, uzaklık 0.14%)\n   19:17 vadeli alış 46818.4 blöf (30.6 BTC ≈ $1.43M, işlem gören %0, dolum 0, uzaklık 0.09%)\n   19:18 vadeli alış 46767.1 blöf (52.7 BTC ≈ $2.46M, işlem gören %0, dolum 0, uzaklık -0.02%)\n   19:18 vadeli satış 46852.1 tutuyor (32.9 BTC ≈ $1.54M, işlem gören %0, dolum 1, uzaklık 0.16%)\n   19:20 vadeli alış 46797.1 blöf (26.6 BTC ≈ $1.24M, işlem gören %0, dolum 0, uzaklık 0.04%)\n   19:20 vadeli alış 46760.8 blöf (42.1 BTC ≈ $1.97M, işlem gören %0, dolum 0, uzaklık -0.04%)\n   19:20 vadeli satış 46908.5 blöf (39.2 BTC ≈ $1.84M, işlem gören %0, dolum 0, uzaklık 0.28%)\n   Özet: düşüş boyunca alış tarafındaki büyük emirler dokunulmadan çekildi (blöf), yani aşağıda savunma yok. Satışta 46852 (32.9 BTC, 1 dolum) ve 47000 (40.3 BTC) tutuyor. Bu yüzden fiyat POC'tan aşağı kaydı. Kanıt (TB-28, hiçbiri anlamlı değil): blöf %53 / kontrol %34 (n=17), tutuyor %57 / %59 (n=14).\n\n• Squeeze radarı: long 53.1 · short 45.0 → normal.\n\nAçık işlem yok (ana, TEST, IG). Bu bir bilgi mesajıdır, işlem önerisi değildir."
+  },
+  {
+   "id": "AKIS-20270102-1933",
+   "time_ms": 1798907580000,
+   "time_utc3": "2027-01-02T19:33+03:00",
+   "type": "wall_new",
+   "label": "tutuyor",
+   "side": "ask",
+   "tier": "orta",
+   "btc": 73,
+   "usd": 3418590,
+   "x_median": null,
+   "dist_pct": 0.01,
+   "traded_pct": 0,
+   "remaining_pct": 100,
+   "refills": 0,
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [
+    "C",
+    "D"
+   ],
+   "trader_type": "belirsiz",
+   "price": 46823,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "holding_ask_46830_btc": 73,
+    "holding_ask_46927_btc": 39.9,
+    "holding_ask_47011_btc": 44.1,
+    "bluff_count": 15,
+    "delta_5m_btc": -36.4,
+    "strength_x": 0.5,
+    "oi_15m_pct": 0.001,
+    "taker_5m": 1.865
+   },
+   "mechanism": "Yukarıda pasif satış savunması var, aşağıda kalıcı alıcı yok",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi — 19:33 (UTC+3) · bilgi, işlem değil\nFiyat 46823 · bugünkü değer içinde, POC 46962.5 altında (VAL 46625; 4s VAL 46475). 19:23'te 46695.8 dibinden 46924'e döndü (+%0.49), sonra geri verdi. 19:30 15dk kapanışı 46851 (değer içi). OI 15dk ±%0.00 (1s −%0.94), taker 5dk 1.86. 60 dk likidasyon: long $702k, short $651k. Son 5dk Δ −36 BTC (0.5× medyan): agresyon patlaması yok. Trader tipi: belirsiz.\n\n• Orta duvar etiketleri (C, Oracle wall_forward, ±%0.5 içinde, ≥20 BTC, hiçbirinde dolum yok):\n   19:23 vadeli satış 46830 tutuyor (73 BTC ≈ $3.42M, işlem gören %0, uzaklık 0.01%)\n   19:27 vadeli satış 47011.5 tutuyor (44.1 BTC ≈ $2.07M, işlem gören %0, uzaklık 0.40%)\n   19:28 vadeli satış 46927.1 tutuyor (39.9 BTC ≈ $1.87M, işlem gören %0, uzaklık 0.22%)\n   19:23 vadeli satış 46870.5 blöf (45.6 BTC ≈ $2.14M, işlem gören %0, uzaklık 0.10%)\n   19:24 vadeli satış 46841.9 blöf (41.4 BTC ≈ $1.94M, işlem gören %0, uzaklık 0.04%)\n   19:26 vadeli satış 46879.1 blöf (34.9 BTC ≈ $1.64M, işlem gören %0, uzaklık 0.12%)\n   19:26 vadeli satış 46825.6 blöf (34 BTC ≈ $1.59M, işlem gören %0, uzaklık 0.01%)\n   19:31 vadeli satış 46891.3 blöf (34.3 BTC ≈ $1.61M, işlem gören %0, uzaklık 0.15%)\n   19:30 vadeli satış 46878.4 blöf (29 BTC ≈ $1.36M, işlem gören %0, uzaklık 0.12%)\n   19:23 vadeli alış 46757.8 blöf (35.9 BTC ≈ $1.68M, işlem gören %0, uzaklık -0.14%)\n   19:25 vadeli alış 46648.2 blöf (43 BTC ≈ $2.01M, işlem gören %0, uzaklık -0.37%)\n   19:28 vadeli alış 46869.3 blöf (31.5 BTC ≈ $1.48M, işlem gören %0, uzaklık 0.10%)\n   19:28 vadeli alış 46860.1 blöf (28.8 BTC ≈ $1.35M, işlem gören %0, uzaklık 0.08%)\n   19:28 vadeli alış 46899.1 blöf (28.4 BTC ≈ $1.33M, işlem gören %0, uzaklık 0.16%)\n   19:29 vadeli alış 46741.6 blöf (29.4 BTC ≈ $1.37M, işlem gören %0, uzaklık -0.17%)\n   19:30 vadeli alış 46749.2 blöf (29.1 BTC ≈ $1.36M, işlem gören %0, uzaklık -0.16%)\n   19:31 vadeli alış 46782.4 blöf (37.6 BTC ≈ $1.76M, işlem gören %0, uzaklık -0.09%)\n   19:32 vadeli alış 46809.8 blöf (32.9 BTC ≈ $1.54M, işlem gören %0, uzaklık -0.03%)\n   Özet: satış tarafında 46830 (73 BTC), 46927 ve 47011 tuttu. Dönüşü POC altında bunlar durdurdu. Alıştaki büyük emirlerin hepsi dokunulmadan çekildi. Mekanizma: yukarıda pasif satıcı savunması var, aşağıda kalıcı alıcı yok; fiyat iki kenar arasında dönüyor. Kanıt (TB-28, hiçbiri anlamlı değil): tutuyor %57 / kontrol %59 (n=14), blöf %53 / %34 (n=17).\n\n• Squeeze radarı: long 53.9 · short 43.9 → normal.\n\nAçık işlem yok (ana, TEST, IG). Bu bir bilgi mesajıdır, işlem önerisi değildir."
   }
  ],
- "updated_utc3": "2027-01-02T19:22:04+03:00"
+ "updated_utc3": "2027-01-02T19:33:39+03:00"
 }
