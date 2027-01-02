@@ -11136,7 +11136,50 @@
    "mechanism": "Kalıcı pasif savunma yok; duvarlar yeniyor ya da çekiliyor.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) · 20:22\n• C · Orta duvarlar (Oracle wall_forward, 20:10–20:21, ≥20 BTC, vadeli):\n  – Kırıldı (yendi, inisiyatif): satış 46950 (62.2 BTC, işlem 141.8), 46985.1 (57.4, işlem 92.6), 46973.9 (39.2, işlem 38.2) – yukarı agresyonda satış tarafı yenildi; sonra alış 46985 (32.0, işlem 46.6), 46996.2 (26.4), 46971.3 (35.5), 46976.2 (27.0) kırıldı – 47000 üstünden geri çekilirken alışlar yenildi.\n  – Blöf (çekildi, işlem yok/az): alış 46958.2 (47.7), 46816.2 (46.6), 46886.5 (44.3), 46893 (39.6), 46851.1 (36.2), 46809.5 (34.3), 46937.4 (30.4).\n  – Takipli büyük alış duvarı 46790 (~387 BTC, 14.5×) 20:16'da blöf (ayrı bildirildi).\n  Neden: seviyelerde kalıcı pasif savunma yok; her iki tarafta da duvarlar ya yeniyor ya çekiliyor, fiyat POC çevresinde dönüyor.\n  Kanıt: TB-28 (kırıldı %50 vs kontrol %39 n=12, blöf %53 vs %34 n=17 – anlamlı değil).\n• D · Squeeze radarı normal (long 52.2, short 49.8).\nBağlam: fiyat 46958 = bugünkü POC 46962.5; 20:13 tepe 47029.8, 20:18 alt tepe 47015.2. 5dk Δ azalıyor (+213 → +171 → +108 BTC), OI 15dk +%0.04. 4s VAH 47100 ve bugünkü VAH 47175 yukarıda."
+  },
+  {
+   "id": "AKIS-20270102-2035",
+   "time_ms": 1798911332393,
+   "time_utc3": "2027-01-02T20:35+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "C",
+    "D",
+    "A-sonuc"
+   ],
+   "trader_type": "responsif",
+   "price": 46967.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "tutuyor",
+   "side": "bid",
+   "btc": 24.7,
+   "usd": null,
+   "x_median": null,
+   "dist_pct": -0.13,
+   "traded_pct": 4.6,
+   "remaining_pct": null,
+   "refills": 10,
+   "tier": "orta",
+   "trigger_values": {
+    "holding_bid_px": 46907.1,
+    "holding_ask_px": 47000,
+    "broken_count": 8,
+    "bluff_count": 5,
+    "a_outcome_15m_pct": 0.1
+   },
+   "mechanism": "46907 pasif alış ve 47000 pasif satış arasında POC'ta denge.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) · 20:35\n• C · Orta duvarlar (Oracle wall_forward, 20:25–20:34, ≥20 BTC):\n  – Tutuyor (responsif): vadeli alış 46907.1 (24.7 BTC, 10 dolum, işlem 1.1) – fiyat 46918.7'de döndü; spot satış 47000 (20.1 BTC) – 47000 üstü 20:23/20:31'de yine geçilemedi.\n  – Kırıldı (yendi): vadeli satış 46945.3 (33.4), 46958.9 (31.1), 46962.8 (35.6, işlem 26.2), 46990.2 (34.2, işlem 24.6), 46998.8 (40.1, işlem 18.3); vadeli alış 46937.9 (33.5), 46950.6 (25.5, işlem 21.8), 46965.4 (33.4).\n  – Blöf (çekildi, işlem yok): vadeli alış 46957.1 (105.6), 46945.6 (86.3), 46851.4 (48.6), 46883.2 (41.4); vadeli satış 47017.5 (56.1).\n  Neden: alıcılar 46907'de pasif savunuyor, 47000'de satış savunması var; arada POC (46962.5) çevresinde iki yönlü yenme ve çekilme – denge.\n  Kanıt: TB-28 (tutuyor %57 vs kontrol %59 n=14, kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17 – anlamlı değil).\n• D · Squeeze radarı normal (long 51.6, short 50.7).\n• A sonuç (20:09 patlaması, ref 46899.9): 15dk sonra 46948 (+%0.10); hedef 46962.5'e 20:13'te ulaşıldı (tepe 47029.8). 1s sonucu 21:09'da.\nBağlam: fiyat 46968, bugünkü POC'ta; 47000–47017 direnç (3 ret), 4s VAH 47050; 5dk Δ +86 BTC, OI 15dk +%0.05."
   }
  ],
- "updated_utc3": "2027-01-02T20:22:03+03:00"
+ "updated_utc3": "2027-01-02T20:35:34+03:00"
 }
