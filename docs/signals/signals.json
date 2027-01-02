@@ -7384,7 +7384,38 @@
    "book": "test",
    "rules_v": "2027-01-02",
    "text_tr": "🧪 TEST LONG — TEST Tükenme dönüşü (T4) · 03:19 (UTC+3)\nTrader tipi: tükenme (−%1.45 itişten sonra 03:15'te footprint satıcı tükenmesi FP_EXHAUST_5m; oluşan 5dk barda Δ +42.7 BTC'ye döndü; long likidasyon 60 dk $1.10M → $0.58M söndü).\nGiriş 46895.6 (piyasa) · Stop 46645.7 (itiş dibi 46669'un %0.05 altı; mesafe %0.53) · Hedef 47762.5 (4s POC, en yakın POC bu yönde)\nR: brüt 3.47R, ücret 0.19R, net 3.28R\nTetikler: itiş 47354 → 46669 (−%1.45 ≥%0.3), 03:10 barı Δ −1528.3 BTC, tükenme izi değer kenarında (bugünkü VAL 46650 / dünkü dip 47000.6 altı), OI 15dk −%0.063.\nYakındaki duvarlar: ≥10× takipli / ≥5× defter duvarı yok (defter ≤2.8×); Oracle 03:17: vadeli alış 46819.8 36.8 BTC tutuyor, spot alış 46899.1 15.5 BTC tutuyor, vadeli satış 46996 41.5 BTC blöf.\nMekanizma: itici tarafın (satıcıların) yakıtı bitti, likidasyonlar söndü; fiyat değere geri dönmeye eğilimli.\nKanıt: veri birikiyor (T4 kapanmış n=1, 0 kazanç). Not: 03:10 satış patlaması için T3 SHORT izlemesi vardı (giriş yolu 'devam' tutmadı: oluşan barda Δ ters yönde); TEST defterinde ters yönlü eş zamanlı işlem kuralı gereği T3 SHORT artık açılmayacak.\nTest işlemleri yalnızca ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
+  },
+  {
+   "id": "TEST-20270102-0319-T4-L-close",
+   "ref_id": "TEST-20270102-0319-T4-L",
+   "time_ms": 1798849592110,
+   "time_utc3": "2027-01-02T03:24:00+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "TEST Tükenme dönüşü",
+   "combo_groups": [
+    "TEST Tükenme dönüşü"
+   ],
+   "trader_type": "tukenme",
+   "price": 46476.8,
+   "entry": 46895.6,
+   "stop": 46645.7,
+   "target": 47762.5,
+   "result": "loss",
+   "pnl_pct": -0.53,
+   "trigger_values": {
+    "low_1m_0324": 46520,
+    "high_since_entry": 46949.9
+   },
+   "mechanism": "Tükenme izi tutmadı; satış yeniden hızlandı.",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   },
+   "book": "test",
+   "rules_v": "2027-01-02",
+   "text_tr": "🧪 TEST KAPANIŞ — TEST Tükenme dönüşü (T4) LONG · stop\nGiriş 46895.6 → çıkış 46645.7 (stop, 03:24 1dk mumu dibi 46520). İşlem sonrası en yüksek 46949.9 (+1R = 47145.5'e ulaşmadı, başabaş taşıma olmadı).\nSonuç: brüt −1R, ücret sonrası -1.19R.\nTEST defteri toplamı: -2.45R (11 kapanmış işlem). T4 sicili: 0/2 kazanç. Kanıt: veri birikiyor (n=2).\nNe oldu: 03:15'teki satıcı tükenmesi izi tutmadı; 03:20 barında satış yeniden hızlandı (Δ ≈ −519 BTC, ~9.4× medyan, −%0.76) ve fiyat 46410'a kadar yeni dip yaptı.\nYakındaki duvarlar: ≥10× takipli duvar yok (defter ≤3.1×); Oracle 03:25: 46766–46784 vadeli alışlar (34–53 BTC) dokunulmadan çekildi (blöf).\nTest işlemleri yalnızca ölçüm içindir, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T03:19:43+03:00"
+ "updated_utc3": "2027-01-02T03:26:33+03:00"
 }
