@@ -11549,7 +11549,47 @@
    "refills": 0,
    "tier": "buyuk",
    "text_tr": "🧱 Büyük duvar sonucu — BLÖF (çekildi)\n21:49 UTC+3 · vadeli satış 47412 · Oracle etiketi: blöf (geçilirken iptal).\nKalınlık: zirvede 1088.1 BTC (~$51.6M), güncel defter medyanına göre yaklaşık 29× (fiyat 21:50 defterinden hesaplandı).\nİşlem gören: 47.4 BTC (%4.4) · kalan miktar: Oracle bildirmiyor, güncel defterin en büyük satış seviyeleri arasında yok · yeniden dolum: 0.\nFiyata uzaklık: şimdi 47427.7, duvar fiyatın %0.033 altında. 21:45 bar kapanışına (47430.2) göre fiyat değişimi −%0.005; etiketin tam anındaki fiyat bilinmiyor.\nTrader tipi: belirsiz (21:45 5dk vadeli Δ −208.3 BTC, bar içi hareket −%0.03).\nMekanizma: büyük satış emri, fiyat seviyeyi yukarı geçerken iptal edildi; satış savunması ortadan kalktı.\nKanıt (TB-28): blöf %53, kontrol %34, n=17 — anlamlı değil. Bilgi amaçlıdır."
+  },
+  {
+   "id": "AKIS-20270102-2159",
+   "time_ms": 1798916349935,
+   "time_utc3": "2027-01-02T21:59+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "C Orta duvar"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47395.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "broken_count": 10,
+    "bluff_count": 44,
+    "holding_count": 6,
+    "delta_5m_2150_btc": 56.2,
+    "median_btc": 74.4,
+    "oi_15m_pct": 0.278,
+    "squeeze_long": 55.3,
+    "squeeze_short": 47
+   },
+   "mechanism": "İki taraftaki duvarlar kırıldı veya çekildi; fiyat 4s değer alanı içinde iki yönlü işlem görüyor.",
+   "evidence": "veri birikiyor",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 89.75,
+   "usd": 4254599,
+   "x_median": 23.7,
+   "dist_pct": 0.021,
+   "traded_pct": 77.8,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "text_tr": "📡 Akış haberi (21:59 UTC+3, BTCUSDT 47395.1 — bilgi, işlem değil)\n• C Orta duvar — KIRILDI (10 duvar, 21:46–21:58): 21:46 vadeli alış 47405: 89.8 BTC ($4.25M, Oracle medyanının 23.7×'i), işlem %78, kalan %0, dolum 0, fiyata uzaklık +%0.02, etiket sonrası fiyat +%0.02; 21:47 vadeli satış 47339.4: 44.9 BTC ($2.13M, Oracle medyanının 6.3×'i), işlem %327, kalan %0, dolum 0, fiyata uzaklık −%0.12, etiket sonrası fiyat −%0.02; 21:52 vadeli satış 47435.2: 52.8 BTC ($2.51M, Oracle medyanının 13.4×'i), işlem %75, kalan %0, dolum 0, fiyata uzaklık +%0.08, etiket sonrası fiyat −%0.10. Diğerleri: spot alış 47427.8, vadeli alış 47394, vadeli alış 47372.4, vadeli alış 47352.3, vadeli satış 47420.3, vadeli alış 47400, spot alış 47406.9. Trader tipi: belirsiz. Mekanizma: seviyedeki pasif emirler tüketildi ve fiyat geçti. Kanıt: TB-28: kırıldı %50, kontrol %39, n=12; anlamlı değil.\n• C Orta duvar — BLÖF (44 duvar, 21:46–21:58): 21:47 vadeli satış 47484.7: 53.3 BTC ($2.53M, Oracle medyanının 10.6×'i), işlem %0, kalan %26, dolum 0, fiyata uzaklık +%0.19, etiket sonrası fiyat −%0.02; 21:49 vadeli satış 47526.7: 47.4 BTC ($2.25M, Oracle medyanının 8.9×'i), işlem %0, kalan %32, dolum 0, fiyata uzaklık +%0.28, etiket sonrası fiyat −%0.02; 21:56 vadeli alış 47339.8: 41.5 BTC ($1.97M, Oracle medyanının 7.8×'i), işlem %0, kalan %16, dolum 0, fiyata uzaklık −%0.12, etiket sonrası fiyat −%0.01. Diğer 41 duvar da blöf (10 vadeli, 31 spot). Trader tipi: belirsiz. Mekanizma: emir belirgin işlem görmeden çekildi ve o taraftaki görünür likidite azaldı. Kanıt: TB-28: blöf %53, kontrol %34, n=17; anlamlı değil.\n• C Orta duvar — TUTUYOR (6 duvar, 21:46–21:58): 21:49 spot alış 47216.9: 18.1 BTC ($0.85M, Oracle medyanının 11.4×'i), işlem %0, kalan %65, dolum 4, fiyata uzaklık −%0.38, etiket sonrası fiyat −%0.08; 21:53 spot alış 47440.8: 11.8 BTC ($0.56M, Oracle medyanının 16.2×'i), işlem %0, kalan %46, dolum 0, fiyata uzaklık +%0.10, etiket sonrası fiyat −%0.12; 21:56 spot alış 47336.5: 20.1 BTC ($0.95M, Oracle medyanının 11.6×'i), işlem %0, kalan %58, dolum 6, fiyata uzaklık −%0.12, etiket sonrası fiyat −%0.07. Diğerleri: spot alış 47416.1, spot alış 47413.4, spot satış 47441.6. Trader tipi: belirsiz. Mekanizma: pasif emirler etiketlendiği anda seviyeyi korudu. Kanıt: TB-28: tutuyor %57, kontrol %59, n=14; anlamlı değil.\n• Trader tipi ölçümü: 21:50–21:55 vadeli Δ +56.2 BTC, 24s medyanın 0.76×'i (74.4 BTC; eşik 2×), fiyat +%0.02 → belirsiz; bu tip için kendi ölçümüm veri birikiyor (n=6 kapanmış belirsiz işlem).\n• Agresyon patlaması veya yeni değer kenarı sondası yok. Sıkışma radarı normal: long 55.3, short 47.0 (değişiklik yok).\nFiyat bugünkü VAH 47250 üstünde, 4s değer alanı 46550–47600 içinde; aşağıda HVN 47387.5 ve POC 46987.5, yukarıda HVN 47537.5."
   }
  ],
- "updated_utc3": "2027-01-02T21:51:14+03:00"
+ "updated_utc3": "2027-01-02T21:59:19+03:00"
 }
