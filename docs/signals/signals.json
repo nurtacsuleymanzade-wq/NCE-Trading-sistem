@@ -11589,7 +11589,37 @@
    "refills": 0,
    "tier": "orta",
    "text_tr": "📡 Akış haberi (21:59 UTC+3, BTCUSDT 47395.1 — bilgi, işlem değil)\n• C Orta duvar — KIRILDI (10 duvar, 21:46–21:58): 21:46 vadeli alış 47405: 89.8 BTC ($4.25M, Oracle medyanının 23.7×'i), işlem %78, kalan %0, dolum 0, fiyata uzaklık +%0.02, etiket sonrası fiyat +%0.02; 21:47 vadeli satış 47339.4: 44.9 BTC ($2.13M, Oracle medyanının 6.3×'i), işlem %327, kalan %0, dolum 0, fiyata uzaklık −%0.12, etiket sonrası fiyat −%0.02; 21:52 vadeli satış 47435.2: 52.8 BTC ($2.51M, Oracle medyanının 13.4×'i), işlem %75, kalan %0, dolum 0, fiyata uzaklık +%0.08, etiket sonrası fiyat −%0.10. Diğerleri: spot alış 47427.8, vadeli alış 47394, vadeli alış 47372.4, vadeli alış 47352.3, vadeli satış 47420.3, vadeli alış 47400, spot alış 47406.9. Trader tipi: belirsiz. Mekanizma: seviyedeki pasif emirler tüketildi ve fiyat geçti. Kanıt: TB-28: kırıldı %50, kontrol %39, n=12; anlamlı değil.\n• C Orta duvar — BLÖF (44 duvar, 21:46–21:58): 21:47 vadeli satış 47484.7: 53.3 BTC ($2.53M, Oracle medyanının 10.6×'i), işlem %0, kalan %26, dolum 0, fiyata uzaklık +%0.19, etiket sonrası fiyat −%0.02; 21:49 vadeli satış 47526.7: 47.4 BTC ($2.25M, Oracle medyanının 8.9×'i), işlem %0, kalan %32, dolum 0, fiyata uzaklık +%0.28, etiket sonrası fiyat −%0.02; 21:56 vadeli alış 47339.8: 41.5 BTC ($1.97M, Oracle medyanının 7.8×'i), işlem %0, kalan %16, dolum 0, fiyata uzaklık −%0.12, etiket sonrası fiyat −%0.01. Diğer 41 duvar da blöf (10 vadeli, 31 spot). Trader tipi: belirsiz. Mekanizma: emir belirgin işlem görmeden çekildi ve o taraftaki görünür likidite azaldı. Kanıt: TB-28: blöf %53, kontrol %34, n=17; anlamlı değil.\n• C Orta duvar — TUTUYOR (6 duvar, 21:46–21:58): 21:49 spot alış 47216.9: 18.1 BTC ($0.85M, Oracle medyanının 11.4×'i), işlem %0, kalan %65, dolum 4, fiyata uzaklık −%0.38, etiket sonrası fiyat −%0.08; 21:53 spot alış 47440.8: 11.8 BTC ($0.56M, Oracle medyanının 16.2×'i), işlem %0, kalan %46, dolum 0, fiyata uzaklık +%0.10, etiket sonrası fiyat −%0.12; 21:56 spot alış 47336.5: 20.1 BTC ($0.95M, Oracle medyanının 11.6×'i), işlem %0, kalan %58, dolum 6, fiyata uzaklık −%0.12, etiket sonrası fiyat −%0.07. Diğerleri: spot alış 47416.1, spot alış 47413.4, spot satış 47441.6. Trader tipi: belirsiz. Mekanizma: pasif emirler etiketlendiği anda seviyeyi korudu. Kanıt: TB-28: tutuyor %57, kontrol %59, n=14; anlamlı değil.\n• Trader tipi ölçümü: 21:50–21:55 vadeli Δ +56.2 BTC, 24s medyanın 0.76×'i (74.4 BTC; eşik 2×), fiyat +%0.02 → belirsiz; bu tip için kendi ölçümüm veri birikiyor (n=6 kapanmış belirsiz işlem).\n• Agresyon patlaması veya yeni değer kenarı sondası yok. Sıkışma radarı normal: long 55.3, short 47.0 (değişiklik yok).\nFiyat bugünkü VAH 47250 üstünde, 4s değer alanı 46550–47600 içinde; aşağıda HVN 47387.5 ve POC 46987.5, yukarıda HVN 47537.5."
+  },
+  {
+   "id": "STOP-20270102-2206-T4-S",
+   "ref_id": "TEST-20270102-2122-T4-S",
+   "time_ms": 1798916776087,
+   "time_utc3": "2027-01-02T22:06:16+03:00",
+   "type": "stop_move",
+   "book": "test",
+   "direction": "short",
+   "setup_name": "TEST Tükenme dönüşü",
+   "combo_groups": [
+    "TEST Tükenme dönüşü"
+   ],
+   "trader_type": "tukenme",
+   "price": 47290.9,
+   "entry": 47516,
+   "stop": 47516,
+   "target": 46987.5,
+   "trigger_values": {
+    "plus_1R": 47308.1,
+    "low_since_last_run": 47184.4,
+    "old_stop": 47723.9,
+    "new_stop": 47516
+   },
+   "mechanism": "Fiyat lehte +1R'ye ulaştı; stop giriş fiyatına çekilerek kalan fiyat riski azaltılır.",
+   "evidence": {
+    "n": 3,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST SHORT — stop başabaşa çekildi (TEST Tükenme dönüşü)\nİşlem 21:22 UTC+3'te 47516'dan açıldı. 22:00 UTC+3'te fiyat +1R seviyesine (47308.1) ulaştı; son 15 dakikanın dibi 47184.4.\nStop: 47723.9 → 47516 (giriş fiyatı). Hedef aynı: 46987.5. Güncel fiyat: 47290.9.\nStop girişten tetiklenirse sonuç 0R brüt, komisyon sonrası −0.23R olur.\nTrader tipi (açılışta): tükenme; güncel akış: inisiyatif (22:00–22:05 vadeli Δ −249.1 BTC, 3.29× medyan, fiyat −%0.24).\nYakın duvarlar: Orta alış duvarı 47260–47270: 206.1 BTC ($9.74M, 7× medyan, fiyatın %0.057 altında), yeni – izleniyor. ≥10× takipli duvar yok (güncel defter). 22:00–22:01 arasında vadeli alış 47373.9, 47355.1, 47298.2 ve 47231 kırıldı.\nMekanizma: yeni stop, fiyatın lehte hareketinden sonra kalan fiyat riskini azaltır.\nKanıt: veri birikiyor (n=3).\nTEST işlemleri ana kurallardan daha gevşektir, yalnızca ölçüm amaçlıdır; tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T21:59:19+03:00"
+ "updated_utc3": "2027-01-02T22:06:17+03:00"
 }
