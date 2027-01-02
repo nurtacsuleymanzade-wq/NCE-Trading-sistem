@@ -11448,7 +11448,39 @@
    },
    "text_tr": "🧪 TEST SHORT — TEST Tükenme dönüşü\nTrader tipi: tükenme (46918.7→47700 itiş +%1.67; itiş ortalaması 5dk Δ +81 BTC → 21:15 barında Δ −440 BTC = ≤%50 eşiği; 21:20 footprint DIV short, delta_z −1.24; OI 15dk −%0.29)\nGiriş 47516 (piyasa) · Stop 47723.9 (itiş tepesi 47700 + %0.05; mesafe %0.44) · Hedef 46987.5 (bugünkü POC, daha yakın olan)\nR: brüt 2.54R, ücret 0.229R → net 2.31R · +1R seviyesi 47308.1\nYakındaki duvarlar: Oracle 21:19–21:20: vadeli satış 47541.4 (32 BTC) tutuyor; vadeli alış 47532 (31), 47491 (53.6) ve spot satış 47543.8 (20.3) blöf (geçilirken iptal); ≥10× takipli duvar yok (defter en fazla 2.1×).\nMekanizma: Yukarı itişin yakıtı bitti: fiyat gün yükseğine çıkarken agresif alım negatife döndü (Δ −440), short kapatma yakıtı tükeniyor.\nKanıt: veri birikiyor (n=3). Not: 60dk short likidasyon toplamı $1.33M (21:16 tepesinde arttı, sonrasında sönüyor).\nTest işlemleri yalnızca ölçümdür, ana kurallardan gevşektir, öneri değildir.",
    "rules_v": "2027-01-02"
+  },
+  {
+   "id": "AKIS-20270102-2134",
+   "time_ms": 1798914855643,
+   "time_utc3": "2027-01-02T21:34+03:00",
+   "type": "level_test",
+   "kind": "kabul",
+   "level": 47450,
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "B Değer kenarı testi",
+    "C Orta duvar",
+    "emilim"
+   ],
+   "trader_type": "responsif",
+   "price": 47521.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "vah_4h": 47450,
+    "close_15m_2115": 47513.8,
+    "prior_high": 47555,
+    "probe_high": 47700,
+    "delta_5m_2125_btc": -817.5,
+    "move_5m_2125_pct": -0.1,
+    "oi_15m_pct": 0.317
+   },
+   "mechanism": "Değer kenarının üstünde kabul; yeni tepede red; agresif satış pasif alıcılarca emildi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (21:34, bilgi — işlem değil)\n• B sonuç — 4s VAH 47450 sondası (21:17): 21:15–21:30 15dk kapanışı 47513.8 → KABUL (seviyenin %0.13 üstünde). Ayrıca bugünkü VAH 47225 üstünde art arda ikinci 15dk kapanışı (47453.7, 47513.8). OI 15dk +%0.32. Mekanizma: değer kenarının üstünde yeni katılımcı bulundu, müzayede fiyatı kabul ediyor. Kanıt: veri birikiyor.\n• B — önceki gün yükseği 47555 sondası: 21:16'da 47700'e kadar (+%0.30) çıktı, 15 dk içinde geri döndü (21:30 kapanış 47513.8) → RED. Mekanizma: yeni tepede alıcı bulunamadı, fiyat geri itildi. Kanıt: veri birikiyor.\n• Satış emilimi (21:25 5dk bar): vadeli Δ −817.5 BTC (~$38.8M; 24s medyanın ~11×) ama fiyat yalnızca −%0.10 (47562→47514); 21:30 footprint PLAIN_ABSORB_15m long (delta_z −2.1) + FP_EXHAUST_15m short. Trader tipi: emilim · responsif (agresif satış ≥2× medyan, fiyat ≤%0.10 ilerledi — pasif alıcılar yuttu). Mekanizma: agresif satıcılar bid'e vurdu, pasif alış limitleri fiyatı düşürtmedi. Kanıt: veri birikiyor.\n• Agresyon takibi: 21:17 A patlaması (ref 47558.9) → 15dk sonra ~47522 (−%0.08); 20:58 A/B (ref 47172.7) → +%0.74; 20:09 A (ref 46899.9) → 1s +%1.3.\n• C Orta duvarlar (Oracle wall_forward, 21:16–21:33): KIRILDI — vadeli alış 47538.8 (30.2 BTC, 114.7 işlem) ve 47544 (36.5, 13.2 işlem); vadeli satış 47559.6 (37.2, 30.3 işlem) ve 47594.2 (55.4, 23.5 işlem); spot satış 47569–47597 ve spot alış 47592.5. BLÖF — vadeli alış 47555 (53.7), 47520.3 (25.4), 47446 (83.7), 47532 (31), 47491 (53.6); vadeli satış 47692.4 (76.4), 47562.9 (39.5), 47610.1 (45.2), 47617.8 (33.6). TUTUYOR — spot alış 47446.2 (16.1, 1 dolum), 47406 (12.4, 3 dolum). ≥10× takipli duvar yok (defter en fazla 3.0×: alış 47500 $4.7M). Kanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — anlamlı değil.\n• D Sıkışma radarı: normal (long 53.2, short 44.8).\nFiyat 47521.7 · bugünkü POC 46987.5, VAH 47225 · gün yükseği 47700."
   }
  ],
- "updated_utc3": "2027-01-02T21:21:43+03:00"
+ "updated_utc3": "2027-01-02T21:34:17+03:00"
 }
