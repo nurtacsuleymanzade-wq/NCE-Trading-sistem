@@ -9960,7 +9960,37 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🧪 TEST KAPANIŞ — LONG · TEST Agresyon takibi (T3) · STOP\nGiriş 47173.8 (13:25) → çıkış 47010.5 (stop, 15:30 1dk dip 46965.2). Sonuç: −1R brüt, ücret sonrası −1.29R (ücret 0.29R).\nTüccar tipi (açılış): inisiyatif. Kapanış nedeni: 15:25 5dk vadeli Δ −291.2 BTC (agresif satış patlaması, −%0.25), alış duvarları 47110/47080.6/47071.9 kırıldı; fiyat POC 47162.5 altından 4s VAL 47000'in altına indi. +1R (47337.1) hiç görülmedi (tepe 47293.2).\nMekanizma: yeni pozisyonlu agresif alım 13:15'te defteri tüketti ama devam gelmedi; ters yönlü agresif satış stopu aldı.\nYakındaki duvarlar: ≥10× takipli yok; Oracle: hepsi blöf (vadeli alış 46983.7 39 BTC, 46965 39.6, 46929.1 41.2; vadeli satış 47110.2 39.5, 47142.3 43.9).\nTEST defteri toplamı: -4.40R (14 kapalı işlem, 4 kazanç). T3 kaydı: 7 işlemde 3 kazanç — kanıt: veri birikiyor (n=7).\nTest işlemleri yalnızca ölçümdür, ana kurallardan gevşektir, öneri değildir."
+  },
+  {
+   "id": "AKIS-20270102-1539",
+   "time_ms": 1798893560000,
+   "time_utc3": "2027-01-02T15:39+03:00",
+   "type": "level_test",
+   "level": 47000,
+   "kind": "probe",
+   "direction": "short",
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "combo_groups": [
+    "B",
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 46989.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "val_4h": 47000,
+    "probe_low": 46941.3,
+    "probe_pct": -0.12,
+    "fut_delta_5m_1525_btc": -291.2,
+    "fut_delta_5m_1530_btc": -162.1,
+    "oi_chg_15m_pct": -0.055
+   },
+   "mechanism": "Değer kenarında müzayede yeni satıcı buluyor ya da fiyatı reddediyor",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 15:39 (UTC+3) · bilgi, işlem değil\nFiyat 46989.8 · POC 47162.5'in altında; bugünkü değer alanı içinde (VAL 46850).\n\n• Değer kenarı testi (B) — 4s VAL 47000: fiyat 15:30'dan beri altında, dip 46941.3 (−%0.12 ötesinde; eşik ≥%0.02). Sondaj sırasında vadeli 5dk Δ: 15:25 −291.2 BTC, 15:30 −162.1 BTC; OI 15dk −%0.055 (düşüyor, yani yeni short az, uzun pozisyon kapanışı ağırlıklı). Footprint 15:30: PLAIN_MOM_5m short (delta_z −2.32). Sonuç 15:45 15dk kapanışıyla bildirilecek: kabul (47000 altında kapanış) ya da red (15 dk içinde geri). Tüccar tipi: belirsiz (son 5dk hareket −%0.08, eşik altında). Mekanizma: değer kenarında müzayede ya yeni satıcı buluyor (kabul) ya da fiyatı reddediyor (red). Kanıt: veri birikiyor.\n• 15:29 Agresyon patlaması (SHORT, 47065) takibi: şu an 46989.8 (−%0.16); hedef −%0.25 (46947.5) ve VP 46937.5 henüz görülmedi (dip 46941.3). 15 dk sonucu 15:44'te.\n• Orta duvar (C) 15:35–15:38: yalnızca blöfler — vadeli alış 46920.2 (47.7), 46956.3 (40.8), 46938.1 (36.4), 46912.5 (32); vadeli satış 47095.2 (38.9), 47137.7 (37.3), 47080.5 (36.7). Kanıt: TB-28 blöf %53 / kontrol %34 (n=17), anlamlı değil.\nAçık işlem yok (ana, TEST, IG). Kare radarı: long normal 53.7, short normal 60.4 · Balina: sinyal yok."
   }
  ],
- "updated_utc3": "2027-01-02T15:35:39+03:00"
+ "updated_utc3": "2027-01-02T15:39:22+03:00"
 }
