@@ -11507,7 +11507,49 @@
    "mechanism": "Agresif satış defteri pasif alışlardan hızlı tüketti.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (21:45, bilgi — işlem değil)\n• A Agresyon patlaması SHORT (21:35–21:40 5dk bar): vadeli Δ −399.9 BTC (~$19.0M) = 24s medyanın ~5.4× (74.4 BTC; eşik 2×), fiyat 47559.2→47409.7 −%0.31 (eşik %0.15). Trader tipi: inisiyatif (Δ ≥2× medyan, fiyat ≥%0.15 aynı yönde, 21:36'da vadeli alış duvarları 47556/47545/47533/47504 yendi). OI 15dk +%0.64 → yeni short pozisyonlar. aggr_reach_live 21:45'te çalıştı ama pencere artık LONG/eşik altı gösteriyor (Δ +154, 2.07×, +%0.08), bu yüzden bu SHORT patlama için hedef oranı yok: veri birikiyor. Önde: bugünkü VAH 47250, sonra POC 46987.5. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (HVN %36.8 vs ters %38.9), tüm gruplar ücret sonrası net negatif; güç aralık genişlemesini ölçer, yönü değil — kanıt en iyi ihtimalle zayıf. Mekanizma: agresif satış defteri pasif alışlardan hızlı tüketti. \n• C Orta duvarlar (Oracle wall_forward, 21:36–21:44): KIRILDI — vadeli alış 47556 (68.6 BTC), 47545 (64.4), 47533 (50.3) ve 47504 (77.6; 59 işlem) · inisiyatif; vadeli satış 47432.8 (22.3, 29.4 işlem) ve spot satış 47468.3 (14.8) kırıldı (geri alımda). BLÖF — vadeli satış 47615.1 (33.9), 47517 (34.8), 47533.9 (36.1); vadeli alış 47416.1 (53.9). TUTUYOR — spot alış 47288.1 (26.5) ve 47277.9 (9.4, 17 dolum). ≥10× takipli duvar yok. Kanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — anlamlı değil.\n• Takip: 21:34 emilim notu (ref 47521.7) → şimdi 47445.6 (−%0.16, pasif alıcılar sonunda geri çekildi); 20:48 4s VAH kabul (ref 47098.2) → +%0.74.\n• D Sıkışma radarı: normal.\nFiyat 47445.6 · bugünkü VAH 47250 / POC 46987.5 · gün yükseği 47700."
+  },
+  {
+   "id": "WALL-20270102-2149-47412-A",
+   "time_ms": 1798915873049,
+   "time_utc3": "2027-01-02T21:51+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Duvar sonucu",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 47427.7,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "wall_px": 47412,
+    "peak_btc": 1088.1,
+    "traded_btc": 47.4,
+    "traded_pct": 4.4,
+    "x_median_approx": 29.3,
+    "delta_5m_2145_btc": -208.3,
+    "close_5m_2145": 47430.2
+   },
+   "mechanism": "Büyük satış emri, fiyat seviyeyi yukarı geçerken büyük ölçüde iptal edildi; satış tarafındaki savunma ortadan kalktı.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "ask",
+   "btc": 1088.1,
+   "usd": 51588997,
+   "x_median": 29.3,
+   "dist_pct": -0.033,
+   "traded_pct": 4.4,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "buyuk",
+   "text_tr": "🧱 Büyük duvar sonucu — BLÖF (çekildi)\n21:49 UTC+3 · vadeli satış 47412 · Oracle etiketi: blöf (geçilirken iptal).\nKalınlık: zirvede 1088.1 BTC (~$51.6M), güncel defter medyanına göre yaklaşık 29× (fiyat 21:50 defterinden hesaplandı).\nİşlem gören: 47.4 BTC (%4.4) · kalan miktar: Oracle bildirmiyor, güncel defterin en büyük satış seviyeleri arasında yok · yeniden dolum: 0.\nFiyata uzaklık: şimdi 47427.7, duvar fiyatın %0.033 altında. 21:45 bar kapanışına (47430.2) göre fiyat değişimi −%0.005; etiketin tam anındaki fiyat bilinmiyor.\nTrader tipi: belirsiz (21:45 5dk vadeli Δ −208.3 BTC, bar içi hareket −%0.03).\nMekanizma: büyük satış emri, fiyat seviyeyi yukarı geçerken iptal edildi; satış savunması ortadan kalktı.\nKanıt (TB-28): blöf %53, kontrol %34, n=17 — anlamlı değil. Bilgi amaçlıdır."
   }
  ],
- "updated_utc3": "2027-01-02T21:45:29+03:00"
+ "updated_utc3": "2027-01-02T21:51:14+03:00"
 }
