@@ -8757,7 +8757,43 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 09:28\n• C Orta duvarlar (Oracle, 09:16–09:28):\n  – Vadeli SATIŞ kırıldı: 46993.7 (20.9 BTC; işlenen 22.9), 46999.9 (21.4; işlenen 20.5); spot satış 46980.2 kırıldı\n  – Vadeli ALIŞ kırıldı: 46975.4 (21.9), 46989.3 (33.9) — 09:17 geri çekilmede\n  – Vadeli SATIŞ blöf: 46973.9 (75.1), 47002.4 (30.6), 47018.9 (26.3), 47025 (35.7), 47025.1 (60.6), 47038.9 (38.8), 47041.3 (48.7); spot satış 47135.1 (20.2) blöf\n  – Vadeli ALIŞ blöf: 46814.8 (65.4), 46878.7 (28.8), 46904.8 (37.3)\n  – Tutuyor: 47006.9 vadeli SATIŞ 33.1 BTC (işlenen 3.5, 1 yenileme — responsif); spot alışlar 46854.9 (7 yenileme), 46973, 46992.9\n  Trader tipi: responsif (47000–47040 bandında satış limitleri fiyatı tutuyor; büyük emirler fiyat yaklaşınca çekiliyor).\n  Mekanizma: her iki tarafta büyük limitler yaklaşınca çekiliyor; 47007'deki satış duvarı yenileniyor ve 47038 tepesini savunuyor.\n  Kanıt: TB-28 tutuyor %57 vs %59 (n=14), kırıldı %50 vs %39 (n=12), blöf %53 vs %34 (n=17) — anlamlı değil.\n• A takibi — 08:25 SHORT patlaması (1 saat): fiyat 46853 → 47001 (+%0.32, ters yönde); +%0.25 hedefi 46672.9 ve VP/gün dibi 46375.3 ulaşılmadı (en düşük 46709). TB-35 uyarısıyla uyumlu: güç yönü değil aralığı ölçer.\n• Bağlam: fiyat 47001, 4s POC 46987.5 (4s VAL 46750–VAH 47200) üstünde; günlük POC 47162.5. OI 15dk −%0.107, 60dk short liq $177k > long liq $80k. Short squeeze 69 \"yaklaşıyor\" (değişmedi)."
+  },
+  {
+   "id": "AKIS-20270102-0939",
+   "time_ms": 1798871996000,
+   "time_utc3": "2027-01-02T09:39:56+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "responsif",
+   "price": 46920.3,
+   "label": "emilim",
+   "side": "bid",
+   "btc": 61.6,
+   "usd": 2889000,
+   "x_median": null,
+   "dist_pct": -0.04,
+   "traded_pct": 12.8,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "bid_46901_peak_btc": 61.6,
+    "bid_46901_traded_btc": 7.86,
+    "low_0933": 46900.4,
+    "reaction_pct": 0.04,
+    "oi_chg_15m_pct": -0.032
+   },
+   "mechanism": "46900'de pasif alıcı satışları emdi.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 2,
+    "control": 0.37,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 09:39\n• C Orta duvarlar (Oracle, 09:31–09:39):\n  – EMİLİM · responsif: 46901.4 vadeli ALIŞ 61.6 BTC (~$2.9M), işlenen 7.9 BTC, fiyat geçemedi (09:33 dip 46900.4); fiyat şimdi 46920 (+%0.04 tepki)\n  – 46906.9 vadeli alış (24.3 BTC) kırıldı\n  – Alış blöf: 46825.8 (25.0), 46845.2 (27.8), 46851.2 (48.8), 46851.5 (57.7), 46881.4 (40.6), 46890.2 (28.0)\n  – Satış blöf: 46969 (30.8), 46988.6 (47.0), 46988.8 (37.0), 47027 (43.1), 47033.9 (33.7), 47043.7 (49.5), 47054.7 (29.4), 47058.7 (41.9), 47064.6 (42.0), 47077.1 (34.3); spot satış 46950.2 (24.1) blöf\n  Mekanizma: 46900'de pasif alıcı satışları emdi; iki taraftaki büyük emirlerin çoğu fiyat yaklaşmadan çekiliyor (niyet değil, iz).\n  Kanıt: TB-28 emilim %50 vs %37 (n=2), blöf %53 vs %34 (n=17) — anlamlı değil, veri birikiyor.\n• Bağlam: günlük profil güncellendi — POC 46937.5, VAL 46650; 4s POC 46987.5 (VAL 46750–VAH 47175). Fiyat 46900–47008 dar aralıkta; OI 15dk −%0.032; short squeeze 69.1 \"yaklaşıyor\" (değişmedi).\n• TEST notu: 46901 emilimi T5 LONG adayıydı, ancak %0.30 min. stop (46759.8) ile sıradaki VP 46987.5 sadece 0.62R verdiği için açılmadı."
   }
  ],
- "updated_utc3": "2027-01-02T09:29:12+03:00"
+ "updated_utc3": "2027-01-02T09:40:15+03:00"
 }
