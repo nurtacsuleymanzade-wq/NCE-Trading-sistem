@@ -7897,7 +7897,35 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (05:28) — bilgi amaçlıdır, işlem sinyali değildir\n• Oracle duvar sonuçları 05:19–05:21 (yukarı deneme): vadeli SATIŞ 47288 KIRILDI (29.5 BTC, 43.6 işlendi, tip inisiyatif), spot satış 47292.3 ve 47258.7 kırıldı (5.8 / 3.3 BTC işlendi). Üstteki satış duvarları BLÖF: vadeli 47341.8 (45.0 BTC), 47370 (44.4), spot 47427.7 (21.0); ayrıca vadeli alış 47131.9 (33.0) blöf. Mekanizma: alıcılar 47290'a kadar satıcıları tüketti, üstteki satış emirleri çekildi.\n• Oracle duvar sonuçları 05:26–05:27 (geri dönüş): vadeli ALIŞ 47200 KIRILDI (61.9 BTC, 73.5 işlendi), vadeli alış 47239.9 ve 47223.3 KIRILDI (27–29 BTC, 69.9 işlendi), spot alış 47251.1 / 47225.3 kırıldı. Tip: inisiyatif (satış tarafı agresif: oluşan 05:25 5dk Δ −224 BTC, fiyat 47303→47182). Mekanizma: gün tepesi 47375 altında ikinci deneme de reddedildi, satıcılar alış emirlerini yiyerek fiyatı POC'a indirdi.\n• Değer alanı kaydı: bugünkü değer alanı yukarı taşındı (POC 46862→47162.5, VAH 47325, VAL 46775); fiyat 47189.6 artık değer içinde, POC üzerinde.\nKanıt (TB-28): kırıldı %50 / kontrol %39 (n=12), blöf %53 / %34 (n=17); anlamlı değil. Bağlam: OI 15dk +%0.15, short squeeze 69.5 (yaklaşıyor, değişmedi)."
+  },
+  {
+   "id": "AKIS-20270102-0541",
+   "time_ms": 1798857660000,
+   "time_utc3": "2027-01-02T05:41:00+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "B Değer kenarı testi",
+    "Oracle emilim",
+    "Oracle blöf"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47264.9,
+   "level": 47325,
+   "kind": "red",
+   "trigger_values": {
+    "vah_today": 47325,
+    "probe_high": 47337,
+    "probe_pct": 0.025,
+    "close_0535": 47266.7,
+    "fut_delta_5m_0535": -2.5,
+    "oi_15m_pct": 0.043
+   },
+   "mechanism": "VAH üstünde yeni alıcı çıkmadı; fiyat değere döndü.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (05:41) — bilgi amaçlıdır, işlem sinyali değildir\n• B · Değer kenarı testi → RED: 05:35 mumunda fiyat bugünkü VAH 47325'in %0.025 üstüne çıktı (tepe 47337.0), aynı mumda değerin içine döndü (kapanış 47266.7; şimdi 47264.9). Yoklama sırasında 5dk Δ −2.5 BTC, OI 15dk +%0.04. Eşik: ≥%0.02 seviye ötesi; red = 15 dk içinde değer içine dönüş. Tip: belirsiz. Mekanizma: VAH üstünde yeni alıcı çıkmadı, açık artırma fiyatı reddetti. Kanıt: veri birikiyor.\n• Oracle emilim · responsif: 05:31 vadeli ALIŞ 47226.3 (57.7 BTC, 9.0 işlendi) — POC-VAH arasında alıcı pasif emirle karşıladı. Kanıt (TB-28): emilim %50 / kontrol %37 (n=2), anlamlı değil.\n• Oracle blöfler 05:29–05:39 (işlem görmeden çekildi): alış 47150 (vadeli 66.7 + spot 38.5 BTC), 47150.9 (50.2), 47188.2 (38.6), 47207.2 (37.5), 47220.5 (41.7); satış 47254.4 (38.1), 47315.0 (39.3), 47332.5 (54.6), 47338.9 (41.8), 47374.3 (44.9); 47273.2 ve 47297.0 satışları fiyat geçerken iptal edildi. Mekanizma: görünen duvarların çoğu niyet değil; 47150–47375 arasında iki taraf da emir gösterip çekiyor → denge/aralık. Kanıt (TB-28): blöf %53 / kontrol %34 (n=17), anlamlı değil.\nBağlam: fiyat değer içinde (POC 47162.5, VAH 47325, gün tepesi 47375); OI 1s +%0.53; short squeeze 69.8 (yaklaşıyor, değişmedi)."
   }
  ],
- "updated_utc3": "2027-01-02T05:28:23+03:00"
+ "updated_utc3": "2027-01-02T05:41:06+03:00"
 }
