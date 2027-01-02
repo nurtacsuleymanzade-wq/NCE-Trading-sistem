@@ -7657,7 +7657,66 @@
     "level": "veri_birikiyor"
    },
    "text_tr": "🧪 TEST LONG — TEST Tek kapanış kabulü (T1)\nİşlemci tipi: inisiyatif (04:25 barı Δ +561.5 BTC ~9.7× medyan, +%0.29; karşı satış duvarları 47126 kırıldı, 47130/47162/47178 çekildi)\nGiriş: 47114.9 (piyasa, 04:35) · Stop: 46973.6 (%0.30 asgari) · Hedef: 47312.5 (4s HVN; arada 47212.5 LVN boşluğu)\nR: brüt 1.4R, ücret 0.33R, net 1.07R\nTetik: 04:15 15dk kapanış 47105.4 > bugünkü VAH 47050 (şimdi 47075); OI 15dk −%0.019 (eşik ≥−%0.02), 1s +%0.28; son kapalı 5dk (04:30) vadeli Δ +203.1 BTC.\nYakın duvarlar: ≥10× takipli duvar yok (defter ≤2.4×); Oracle 04:34: 47162.5 spot alış tutuyor (10.1 BTC), 47230.7 spot satış tutuyor (23.3 BTC), 47161.9/47178.4 vadeli satışlar blöf\nMekanizma: açık artırma VAH ötesindeki fiyatı kabul etmeye başlıyor; önde ince hacim (LVN) var.\nKanıt: veri birikiyor (T1 kapanmış n=2, 1 kazanç; tüm TEST kapanmış n=11).\nNot: TEST defteri yalnızca ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
+  },
+  {
+   "id": "TEST-20270102-0435-T1-L-BE",
+   "ref_id": "TEST-20270102-0435-T1-L",
+   "time_ms": 1798854138661,
+   "time_utc3": "2027-01-02T04:42:00+03:00",
+   "type": "stop_move",
+   "book": "test",
+   "direction": "long",
+   "setup_name": "TEST Tek kapanış kabulü",
+   "combo_groups": [
+    "TEST Tek kapanış kabulü"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47165.9,
+   "entry": 47114.9,
+   "stop": 47114.9,
+   "target": 47312.5,
+   "trigger_values": {
+    "high_1m_0438": 47273.8,
+    "plus_1R": 47256.2,
+    "old_stop": 46973.6
+   },
+   "mechanism": "+1R görüldü; başabaş kuralı (2 Oca 2027).",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST STOP GÜNCELLEME — TEST Tek kapanış kabulü (T1) LONG\nİşlem TEST-20270102-0435-T1-L: giriş 47114.9, ilk stop 46973.6. Fiyat 04:38'de 47273.8'e çıkarak +1R seviyesine (47256.2) dokundu → stop girişe (47114.9, başabaş) taşındı. Hedef 47312.5 değişmedi. Şimdi 47165.9.\nStop başabaşta vurulursa sonuç \"be\": brüt 0R, net −0.33R (ücret).\nYakın duvarlar: ≥10× takipli duvar yok; Oracle 04:40: 47327.8 spot satış tutuyor (20.6 BTC), 47176.5 vadeli alış blöf, 47240.1 spot alış kırıldı.\nNot: TEST defteri yalnızca ölçümdür, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270102-0442",
+   "time_ms": 1798854138662,
+   "time_utc3": "2027-01-02T04:42:00+03:00",
+   "type": "level_test",
+   "kind": "kabul",
+   "level": 47050,
+   "direction": "long",
+   "setup_name": "Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 47165.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "vah_today": 47050,
+    "close_15m_0415": 47105.4,
+    "high_after": 47273.8,
+    "move_after_pct": 0.48,
+    "bar_0425_fut_delta_btc": 561.5,
+    "bar_0435_fut_delta_btc": 270.5,
+    "median_abs_delta_btc": 58,
+    "oracle_ask_broken_47200_btc": 41.7,
+    "oi_chg_1h_pct": 0.406
+   },
+   "mechanism": "Kenarda yeni alıcılar bulundu, VAH üstü kabul görüyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 04:42 (UTC+3)\n• Değer kenarı testi SONUCU — bugünkü VAH 47050: KABUL. 04:28'de 47184.4'e yoklandı, 04:15 15dk barı 47105.4'te VAH üstünde kapandı (eşik: 15dk kapanış seviye ötesinde). Sonrası tepe 47273.8 (VAH'tan +%0.48), şimdi 47165.9 (VAH 47075 üstü). OI 1s +%0.41. Mekanizma: kenarda yeni alıcılar bulundu, açık artırma VAH üstünü kabul ediyor. Kanıt: veri birikiyor.\n• Agresyon patlaması LONG: 04:25 barı vadeli Δ +561.5 BTC (~9.7× 24s medyan 58), +%0.29 (46971→47105.4); 04:35 barı Δ +270.5 BTC (~4.7×), +%0.17 (47150.1→47232). Eşik: |Δ| ≥2× medyan ve ≥%0.15 aynı yön. İşlemci tipi: inisiyatif (Oracle 47200 vadeli satış duvarı 41.7 BTC kırıldı — 29.2 BTC işlendi; 47126 spot satış kırıldı, 47130/47162/47178/47263 satışlar çekildi). Hedef oranı bu patlamalar için ölçülmedi: veri birikiyor. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta ulaştı (HVN %36.8 vs ters %38.9), her grup %0.10 ücret sonrası net negatif — güç yön değil aralık genişlemesi ölçüyor. Mekanizma: agresif alışlar satış tarafını pasif emirlerin yenilediğinden hızlı tüketti.\n• Squeeze radarı: short 73.5 \"yaklasiyor\" (değişmedi)."
   }
  ],
- "updated_utc3": "2027-01-02T04:35:55+03:00"
+ "updated_utc3": "2027-01-02T04:42:19+03:00"
 }
