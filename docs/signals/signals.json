@@ -13281,7 +13281,168 @@
    "tier": "buyuk",
    "wall_price": 47155.79,
    "text_tr": "🧱 Takip edilen büyük duvarlar (22:54 UTC+3, BTCUSDT 47089.9; eşik ≥10× medyan, ≥5 BTC, ±%1) — bilgi, işlem değil.\nBiçim: başlangıç BTC / değer / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• BLÖF (14), trader tipi: tükenme. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nVadeli satış 47217: 41.8 BTC / 1.97 milyon $ / 11.0×; 0/21/0; +0.27/-0.03 | Vadeli alış 47144: 29.7 BTC / 1.40 milyon $ / 11.7×; 19/0/0; +0.12/-0.10 | Spot satış 47192: 20.5 BTC / 0.97 milyon $ / 17.2×; 0/24/0; +0.22/+0.00 | Spot satış 47204: 19.6 BTC / 0.93 milyon $ / 16.9×; 0/34/0; +0.24/-0.07 | Spot alış 47111: 18.9 BTC / 0.89 milyon $ / 21.7×; 0/29/0; +0.04/-0.07 | Spot alış 47137: 17.8 BTC / 0.84 milyon $ / 30.4×; 1/0/0; +0.10/-0.09 | Spot satış 47229: 17.2 BTC / 0.81 milyon $ / 17.2×; 0/18/0; +0.29/-0.09 | Spot alış 47046: 16.5 BTC / 0.78 milyon $ / 42.8×; 0/27/0; -0.09/-0.04 | Spot alış 47074: 16.4 BTC / 0.77 milyon $ / 21.1×; 0/4/0; -0.03/-0.09 | Spot alış 47162: 16.2 BTC / 0.76 milyon $ / 34.5×; 1/0/0; +0.15/-0.14 | Spot alış 47143: 15.1 BTC / 0.71 milyon $ / 14.4×; 8/0/0; +0.11/-0.08 | Spot alış 47033: 14.1 BTC / 0.66 milyon $ / 20.6×; 0/13/0; -0.12/-0.12 | Spot alış 47127: 14.0 BTC / 0.66 milyon $ / 19.0×; 1/0/0; +0.08/-0.07 | Spot alış 47045: 12.3 BTC / 0.58 milyon $ / 35.0×; 0/19/0; -0.10/-0.13\n• TUTUYOR (4), trader tipi: tükenme. Pasif emirler seviyeyi savundu. TB-28: %57, kontrol %59, n=14; anlamlı değil.\nSpot alış 47156: 17.4 BTC / 0.82 milyon $ / 37.6×; 0/58/0; +0.14/-0.14 | Spot alış 47089: 13.8 BTC / 0.65 milyon $ / 35.8×; 1/55/0; -0.00/-0.02 | Spot satış 47154: 10.9 BTC / 0.52 milyon $ / 10.0×; 1/41/0; +0.14/-0.12 | Spot alış 47118: 9.9 BTC / 0.47 milyon $ / 15.6×; 0/46/0; +0.06/-0.07\nTrader tipi: tükenme — 22:36–22:46 düşüş 47230.2→47039.7 (−%0.403; eşik ≥%0.3); 22:50 FP_EXHAUST_5m long (47116.5); son 5 kapanmış 1dk (22:49–22:53) long tasfiyesi $0 (düşüşte $6,872), agresif satış 240 BTC, düşüş ortalaması 291 BTC/5dk. Son 5 kapanmış 1dk vadeli Δ −28.7 BTC = 0.39× medyan (73.9 BTC), fiyat −%0.087. Tükenme kanıtı: veri birikiyor."
+  },
+  {
+   "id": "AKIS-20270102-2300-emilim",
+   "time_ms": 1798919997000,
+   "time_utc3": "2027-01-02T22:59:57+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47111,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "count": 1,
+    "big_count": 1,
+    "medium_count": 0,
+    "delta_last5m_btc": -52.8,
+    "median_delta_btc": 73.92,
+    "price_move_pct": 0.01,
+    "oi_15m_pct": -0.209
+   },
+   "oracle_ids": [
+    26143
+   ],
+   "mechanism": "Pasif limit alışları agresif satışları karşıladı.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 2,
+    "control": 0.37,
+    "level": "zayif"
+   },
+   "label": "emilim",
+   "side": "bid",
+   "btc": 15.72,
+   "usd": 740233,
+   "x_median": 23.1,
+   "dist_pct": -0.034,
+   "traded_pct": 21.5,
+   "remaining_pct": 45.4,
+   "refills": 0,
+   "tier": "buyuk",
+   "wall_price": 47095.08,
+   "text_tr": "📡 Akış haberi (22:59 UTC+3, BTCUSDT 47111) — bilgi amaçlıdır, işlem veya tavsiye değildir. Önceki turdan bekletilen haberleri içerir.\nBiçim: başlangıç BTC / değer / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• C EMİLİM (1: 1 büyük, 0 orta), trader tipi: emilim · belirsiz. Pasif limit alışları agresif satışları karşıladı. TB-28: %50, kontrol %37, n=2; anlamlı değil.\nSpot alış 47095: 15.7 BTC / 0.74 milyon $ / 23.1×; 22/45/0; -0.03/+0.00\n• C KIRILDI (1: 0 büyük, 1 orta), trader tipi: belirsiz. Agresif emirler pasif savunmayı aştı. TB-28: %50, kontrol %39, n=12; anlamlı değil.\nVadeli alış 47125: 20.7 BTC / 0.98 milyon $ / 6.0×; 75/0/0; +0.03/+0.01\n• C BLÖF (19: 6 büyük, 13 orta), trader tipi: belirsiz. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nVadeli satış 47102: 136.3 BTC / 6.42 milyon $ / 79.2×; 0/11/0; -0.02/+0.05 | Vadeli satış 47202: 67.9 BTC / 3.20 milyon $ / 31.3×; 0/28/0; +0.19/+0.02 | Vadeli satış 47183: 51.5 BTC / 2.43 milyon $ / 9.6×; 0/32/0; +0.15/+0.02 | Vadeli alış 46990: 41.4 BTC / 1.95 milyon $ / 11.3×; 0/33/0; -0.26/+0.04 | Vadeli alış 47022: 39.8 BTC / 1.87 milyon $ / 9.9×; 0/34/0; -0.19/+0.07 | Vadeli satış 47202: 37.7 BTC / 1.78 milyon $ / 8.6×; 0/27/0; +0.19/-0.06 | Vadeli satış 47233: 33.9 BTC / 1.60 milyon $ / 6.5×; 0/23/0; +0.26/-0.03 | Vadeli satış 47163: 31.8 BTC / 1.50 milyon $ / 8.4×; 0/27/0; +0.11/+0.06 | Vadeli alış 47043: 31.3 BTC / 1.47 milyon $ / 9.1×; 0/34/0; -0.14/-0.03 | Vadeli alış 47067: 29.0 BTC / 1.37 milyon $ / 9.1×; 0/29/0; -0.09/-0.01 | Vadeli alış 47055: 28.7 BTC / 1.35 milyon $ / 8.1×; 0/32/0; -0.12/+0.00 | Vadeli alış 47076: 27.2 BTC / 1.28 milyon $ / 7.5×; 0/13/0; -0.07/+0.01 | Vadeli alış 47112: 26.5 BTC / 1.25 milyon $ / 7.9×; 0/25/0; +0.00/-0.06 | Vadeli alış 47029: 24.9 BTC / 1.17 milyon $ / 6.3×; 0/31/0; -0.17/+0.02 | Spot satış 47172: 23.0 BTC / 1.09 milyon $ / 8.2×; 0/21/0; +0.13/-0.11 | Vadeli satış 47148: 21.2 BTC / 1.00 milyon $ / 6.4×; 0/30/0; +0.08/-0.05 | Spot alış 47017: 14.7 BTC / 0.69 milyon $ / 23.4×; 0/29/0; -0.20/-0.03 | Spot satış 47266: 14.5 BTC / 0.68 milyon $ / 13.6×; 0/1/0; +0.33/-0.03 | Spot satış 47288: 11.3 BTC / 0.53 milyon $ / 10.6×; 0/7/0; +0.37/+0.03\nTrader tipi: belirsiz — 22:53–22:57 UTC+3 son 5 kapanmış 1dk Oracle vadeli Δ −52.8 BTC = 0.71× medyan (73.9 BTC; eşik ≥2×), fiyat 47101.9→47106.4 (+%0.010); agresif satış 170.1 BTC, önceki −%0.403 düşüşün ortalamasının %58'si (tükenme eşiği ≤%50); son 5dk tasfiye $0; OI 15dk −%0.209."
+  },
+  {
+   "id": "AKIS-20270102-2300-kirildi",
+   "time_ms": 1798919997000,
+   "time_utc3": "2027-01-02T22:59:57+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47111,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "count": 1,
+    "big_count": 0,
+    "medium_count": 1,
+    "delta_last5m_btc": -52.8,
+    "median_delta_btc": 73.92,
+    "price_move_pct": 0.01,
+    "oi_15m_pct": -0.209
+   },
+   "oracle_ids": [
+    26129
+   ],
+   "mechanism": "Agresif emirler pasif savunmayı aştı.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "label": "kirildi",
+   "side": "bid",
+   "btc": 20.71,
+   "usd": 975762,
+   "x_median": 6,
+   "dist_pct": 0.029,
+   "traded_pct": 74.8,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "wall_price": 47124.6,
+   "text_tr": "📡 Akış haberi (22:59 UTC+3, BTCUSDT 47111) — bilgi amaçlıdır, işlem veya tavsiye değildir. Önceki turdan bekletilen haberleri içerir.\nBiçim: başlangıç BTC / değer / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• C EMİLİM (1: 1 büyük, 0 orta), trader tipi: emilim · belirsiz. Pasif limit alışları agresif satışları karşıladı. TB-28: %50, kontrol %37, n=2; anlamlı değil.\nSpot alış 47095: 15.7 BTC / 0.74 milyon $ / 23.1×; 22/45/0; -0.03/+0.00\n• C KIRILDI (1: 0 büyük, 1 orta), trader tipi: belirsiz. Agresif emirler pasif savunmayı aştı. TB-28: %50, kontrol %39, n=12; anlamlı değil.\nVadeli alış 47125: 20.7 BTC / 0.98 milyon $ / 6.0×; 75/0/0; +0.03/+0.01\n• C BLÖF (19: 6 büyük, 13 orta), trader tipi: belirsiz. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nVadeli satış 47102: 136.3 BTC / 6.42 milyon $ / 79.2×; 0/11/0; -0.02/+0.05 | Vadeli satış 47202: 67.9 BTC / 3.20 milyon $ / 31.3×; 0/28/0; +0.19/+0.02 | Vadeli satış 47183: 51.5 BTC / 2.43 milyon $ / 9.6×; 0/32/0; +0.15/+0.02 | Vadeli alış 46990: 41.4 BTC / 1.95 milyon $ / 11.3×; 0/33/0; -0.26/+0.04 | Vadeli alış 47022: 39.8 BTC / 1.87 milyon $ / 9.9×; 0/34/0; -0.19/+0.07 | Vadeli satış 47202: 37.7 BTC / 1.78 milyon $ / 8.6×; 0/27/0; +0.19/-0.06 | Vadeli satış 47233: 33.9 BTC / 1.60 milyon $ / 6.5×; 0/23/0; +0.26/-0.03 | Vadeli satış 47163: 31.8 BTC / 1.50 milyon $ / 8.4×; 0/27/0; +0.11/+0.06 | Vadeli alış 47043: 31.3 BTC / 1.47 milyon $ / 9.1×; 0/34/0; -0.14/-0.03 | Vadeli alış 47067: 29.0 BTC / 1.37 milyon $ / 9.1×; 0/29/0; -0.09/-0.01 | Vadeli alış 47055: 28.7 BTC / 1.35 milyon $ / 8.1×; 0/32/0; -0.12/+0.00 | Vadeli alış 47076: 27.2 BTC / 1.28 milyon $ / 7.5×; 0/13/0; -0.07/+0.01 | Vadeli alış 47112: 26.5 BTC / 1.25 milyon $ / 7.9×; 0/25/0; +0.00/-0.06 | Vadeli alış 47029: 24.9 BTC / 1.17 milyon $ / 6.3×; 0/31/0; -0.17/+0.02 | Spot satış 47172: 23.0 BTC / 1.09 milyon $ / 8.2×; 0/21/0; +0.13/-0.11 | Vadeli satış 47148: 21.2 BTC / 1.00 milyon $ / 6.4×; 0/30/0; +0.08/-0.05 | Spot alış 47017: 14.7 BTC / 0.69 milyon $ / 23.4×; 0/29/0; -0.20/-0.03 | Spot satış 47266: 14.5 BTC / 0.68 milyon $ / 13.6×; 0/1/0; +0.33/-0.03 | Spot satış 47288: 11.3 BTC / 0.53 milyon $ / 10.6×; 0/7/0; +0.37/+0.03\nTrader tipi: belirsiz — 22:53–22:57 UTC+3 son 5 kapanmış 1dk Oracle vadeli Δ −52.8 BTC = 0.71× medyan (73.9 BTC; eşik ≥2×), fiyat 47101.9→47106.4 (+%0.010); agresif satış 170.1 BTC, önceki −%0.403 düşüşün ortalamasının %58'si (tükenme eşiği ≤%50); son 5dk tasfiye $0; OI 15dk −%0.209.",
+   "gone_how": "yendi"
+  },
+  {
+   "id": "AKIS-20270102-2300-blof",
+   "time_ms": 1798919997000,
+   "time_utc3": "2027-01-02T22:59:57+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47111,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "count": 19,
+    "big_count": 6,
+    "medium_count": 13,
+    "delta_last5m_btc": -52.8,
+    "median_delta_btc": 73.92,
+    "price_move_pct": 0.01,
+    "oi_15m_pct": -0.209
+   },
+   "oracle_ids": [
+    26147,
+    26151,
+    26148,
+    26145,
+    26140,
+    26118,
+    26131,
+    26146,
+    26132,
+    26126,
+    26113,
+    26130,
+    26121,
+    26135,
+    26123,
+    26116,
+    26149,
+    26150,
+    26144
+   ],
+   "mechanism": "Emirler belirgin işlem görmeden çekildi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "label": "blof",
+   "side": "ask",
+   "btc": 136.29,
+   "usd": 6419579,
+   "x_median": 79.2,
+   "dist_pct": -0.019,
+   "traded_pct": 0,
+   "remaining_pct": 11.2,
+   "refills": 0,
+   "tier": "buyuk",
+   "wall_price": 47102,
+   "text_tr": "📡 Akış haberi (22:59 UTC+3, BTCUSDT 47111) — bilgi amaçlıdır, işlem veya tavsiye değildir. Önceki turdan bekletilen haberleri içerir.\nBiçim: başlangıç BTC / değer / medyan katı; işlem % / kalan % / dolum; uzaklık % / etiketten sonra tepki %. Etiketler Oracle'dan.\n• C EMİLİM (1: 1 büyük, 0 orta), trader tipi: emilim · belirsiz. Pasif limit alışları agresif satışları karşıladı. TB-28: %50, kontrol %37, n=2; anlamlı değil.\nSpot alış 47095: 15.7 BTC / 0.74 milyon $ / 23.1×; 22/45/0; -0.03/+0.00\n• C KIRILDI (1: 0 büyük, 1 orta), trader tipi: belirsiz. Agresif emirler pasif savunmayı aştı. TB-28: %50, kontrol %39, n=12; anlamlı değil.\nVadeli alış 47125: 20.7 BTC / 0.98 milyon $ / 6.0×; 75/0/0; +0.03/+0.01\n• C BLÖF (19: 6 büyük, 13 orta), trader tipi: belirsiz. Emirler belirgin işlem görmeden çekildi. TB-28: %53, kontrol %34, n=17; anlamlı değil.\nVadeli satış 47102: 136.3 BTC / 6.42 milyon $ / 79.2×; 0/11/0; -0.02/+0.05 | Vadeli satış 47202: 67.9 BTC / 3.20 milyon $ / 31.3×; 0/28/0; +0.19/+0.02 | Vadeli satış 47183: 51.5 BTC / 2.43 milyon $ / 9.6×; 0/32/0; +0.15/+0.02 | Vadeli alış 46990: 41.4 BTC / 1.95 milyon $ / 11.3×; 0/33/0; -0.26/+0.04 | Vadeli alış 47022: 39.8 BTC / 1.87 milyon $ / 9.9×; 0/34/0; -0.19/+0.07 | Vadeli satış 47202: 37.7 BTC / 1.78 milyon $ / 8.6×; 0/27/0; +0.19/-0.06 | Vadeli satış 47233: 33.9 BTC / 1.60 milyon $ / 6.5×; 0/23/0; +0.26/-0.03 | Vadeli satış 47163: 31.8 BTC / 1.50 milyon $ / 8.4×; 0/27/0; +0.11/+0.06 | Vadeli alış 47043: 31.3 BTC / 1.47 milyon $ / 9.1×; 0/34/0; -0.14/-0.03 | Vadeli alış 47067: 29.0 BTC / 1.37 milyon $ / 9.1×; 0/29/0; -0.09/-0.01 | Vadeli alış 47055: 28.7 BTC / 1.35 milyon $ / 8.1×; 0/32/0; -0.12/+0.00 | Vadeli alış 47076: 27.2 BTC / 1.28 milyon $ / 7.5×; 0/13/0; -0.07/+0.01 | Vadeli alış 47112: 26.5 BTC / 1.25 milyon $ / 7.9×; 0/25/0; +0.00/-0.06 | Vadeli alış 47029: 24.9 BTC / 1.17 milyon $ / 6.3×; 0/31/0; -0.17/+0.02 | Spot satış 47172: 23.0 BTC / 1.09 milyon $ / 8.2×; 0/21/0; +0.13/-0.11 | Vadeli satış 47148: 21.2 BTC / 1.00 milyon $ / 6.4×; 0/30/0; +0.08/-0.05 | Spot alış 47017: 14.7 BTC / 0.69 milyon $ / 23.4×; 0/29/0; -0.20/-0.03 | Spot satış 47266: 14.5 BTC / 0.68 milyon $ / 13.6×; 0/1/0; +0.33/-0.03 | Spot satış 47288: 11.3 BTC / 0.53 milyon $ / 10.6×; 0/7/0; +0.37/+0.03\nTrader tipi: belirsiz — 22:53–22:57 UTC+3 son 5 kapanmış 1dk Oracle vadeli Δ −52.8 BTC = 0.71× medyan (73.9 BTC; eşik ≥2×), fiyat 47101.9→47106.4 (+%0.010); agresif satış 170.1 BTC, önceki −%0.403 düşüşün ortalamasının %58'si (tükenme eşiği ≤%50); son 5dk tasfiye $0; OI 15dk −%0.209.",
+   "gone_how": "cekildi"
   }
  ],
- "updated_utc3": "2027-01-02T22:55:00+03:00"
+ "updated_utc3": "2027-01-02T22:59:57+03:00"
 }
