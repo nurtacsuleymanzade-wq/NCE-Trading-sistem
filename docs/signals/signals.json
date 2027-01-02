@@ -9593,7 +9593,48 @@
    "mechanism": "Açık artırma VAH üstünde yeni katılımcı buldu.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (13:31, BTCUSDT 47220) — bilgi amaçlı, işlem/tavsiye değil\n• B) DEĞER KENARI SONUCU: KABUL — 13:17 sondajı (tepe 47269) sonrası 13:30 15dk kapanışı 47223.6: bugün VAH 47175'in %0.10, 4s VAH 47025'in %0.42 üstünde. Sondajdan bu yana OI 15dk +%0.153 (1s +%0.285), 1s vadeli Δ +861 BTC. Hareket: sondaj seviyesi 47150'den +%0.15. Mekanizma: açık artırma VAH üstünde yeni katılımcı buldu, değer yukarı kayıyor. Kanıt: veri birikiyor.\n• C) ORTA DUVARLAR (13:22–13:30):\n – KIRILDI (agresif alış yedi): vadeli satış 47160.8 (41.6 BTC, işlenen 44.6), 47218.5 (34.3/10.5). Tüccar tipi: inisiyatif.\n – TUTUYOR: vadeli alış 46985.6 (40.5 BTC), spot satış 47221.7 (24.5).\n – BLÖF alışlar: vadeli 47125.3 (51.4), 47129 (41.7), 47087.5 (39.6), 47078.2 (32.9); spot 47231.6 (25.1), 47220 (25.5), 47139.6 (21.2), 47088.7 (24.1).\n – BLÖF satışlar: vadeli 47227.7 (39.4), 47241.9 (32), 47284.3 (47.1); spot 47185.1 (22.4), 47199.9 (21.6), 47264.7 (22.5), 47337.1 (21.9).\n Mekanizma: satış tarafı VAH üstünde yenildi, derin emirler her iki tarafta fiyat yaklaşınca çekiliyor. Kanıt (TB-28, anlamlı değil): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14.\nNot: 🧪 TEST T1 (tek kapanış kabulü) tetiklendi ama atlandı — giriş 47220, min stop %0.30 (47078.3), hedef gün yükseği 47400 → net 0.94R < 1.0R. Açık TEST LONG (T3, 47173.8) sürüyor."
+  },
+  {
+   "id": "AKIS-20270102-1346",
+   "time_ms": 1798886791175,
+   "time_utc3": "2027-01-02T13:46+03:00",
+   "type": "wall_gone",
+   "gone_how": "cekildi",
+   "label": "blof",
+   "side": "ask",
+   "tier": "orta",
+   "btc": 216.8,
+   "usd": 10216700,
+   "x_median": null,
+   "dist_pct": -0.04,
+   "traded_pct": 2.2,
+   "remaining_pct": 0,
+   "refills": 0,
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar (+B takip)",
+   "combo_groups": [
+    "B",
+    "C"
+   ],
+   "trader_type": "tuzak",
+   "price": 47142.5,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "close_15m_1345": 47127.6,
+    "vah_today": 47175,
+    "probe_high": 47293.2,
+    "oi_chg_15m_pct": 0.273,
+    "oi_chg_1h_pct": 0.617,
+    "long_liq_60m_usd": 17078,
+    "bid_47117_6_kirildi_traded": 19.85,
+    "ask_47125_blof_peak": 216.8
+   },
+   "mechanism": "VAH üstünde yeni katılımcı bulunamadı; duvarlar çoğunlukla vurulmadan çekildi",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 13:46 (UTC+3) · bilgi, işlem değil\nFiyat 47142.5 · bugünkü değer içinde (VAH 47175 / POC 46937.5 / VAL 46675)\n\n• Değer kenarı takibi (B): 13:30 15dk kapanışı VAH üstündeydi (kabul, 47223.6), ama 13:45 15dk kapanışı 47127.6 ile VAH 47175'in altına döndü; tepe 47293.2'den −%0.35 geri. OI 1s +%0.617, 15dk +%0.273. Tüccar tipi: tuzak (agresif alıcılar VAH üstüne itti, OI ≥%0.3 arttı, fiyat ≥%0.2 geri dönüp değer içinde kapandı; long likidasyonu yalnızca $17K, teyit yok). Mekanizma: VAH üstünde yeni katılımcı bulunamadı, geç longlar sıkıştı. Kanıt: veri birikiyor.\n• Orta duvar (C), Oracle wall_forward etiketleri 13:35–13:45:\n  – KIRILDI vadeli alış 47117.6 (tepe 38.2 BTC, $1.80M, işlem gören 19.85 BTC ≈%52, yenileme 0, uzaklık %-0.05) ve 47124.8 (38.0 BTC, işlem gören 19.85 ≈%52). Tüccar tipi: inisiyatif (agresif satış 13:30–13:35 Δ −79.6/−52.3 BTC). Mekanizma: agresif satıcılar alış emirlerini yedi.\n  – TUTUYOR spot alış 47063.6 (38.8 BTC, $1.83M), 47128.6 (21.1 BTC), 47107.8 (21.5 BTC, 1 yenileme). Mekanizma: pasif alıcılar seviyeyi savunuyor.\n  – BLÖF (dokunulmadan çekildi): vadeli satış 47125 (216.8 BTC, $10.22M, yalnızca 4.83 BTC ≈%2 işlem gördü), 47216.9 (47.1), 47195.2 (32.9), 47245.2 (35.1); spot satış 47343.2 (20.9); vadeli alış 47020 (54.6), 47039.4 (46.2), 47069.3 (37.3), 47095.7 (32.3), 47095 (34.8), 47072.1 (31.3), 47046.7 (31.7); spot alış 47061.8 (22.7). Mekanizma: görünen büyüklük niyet değil, emir vurulmadan kaldırıldı.\n  Kanıt (TB-28 duvar çalışması, 15dk yön): tutuyor %57 / kontrol %59 (n=14), blöf %53 / %34 (n=17), kırıldı %50 / %39 (n=12); hiçbiri anlamlı değil. Medyan katı kayıtçıda yok.\n• Açık 🧪 TEST LONG (T3, giriş 47173.8, stop 47010.5, hedef 47400) sürüyor; stop ve +1R (47337.1) görülmedi.\nKare (squeeze) radarı: long normal 55, short normal 62.5 · Balina: sinyal yok."
   }
  ],
- "updated_utc3": "2027-01-02T13:31:30+03:00"
+ "updated_utc3": "2027-01-02T13:46:32+03:00"
 }
