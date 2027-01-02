@@ -9067,7 +9067,65 @@
    "mechanism": "Orta duvarların sonucu: kırılanlar agresif akışla yendi, blöfler vurulmadan çekildi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (10:48, BTCUSDT 46817.1) — bilgi amaçlı, işlem/tavsiye değil\nEşik: ±%0.5 içinde ≥20 BTC orta duvar + Oracle wall_forward etiketi. Tüccar tipi: belirsiz (son 5dk vadeli Δ −21.3 BTC, <2× medyan).\n• 10:38–10:41 Orta duvar KIRILDI · belirsiz — 46848.0 vadeli satış, 32.6 BTC (~1.53M$), işlenen 12.4 BTC, fiyata uzaklık +0.07%. Mekanizma: agresif emirler seviyeyi yedi, pasif taraf yenilemedi. Kanıt: TB-28: %50 vs kontrol %39, n=12 (anlamlı değil).\n• 10:38–10:41 Orta duvar KIRILDI · belirsiz — 46830.4 spot alış, 22.1 BTC (~1.03M$), işlenen 21.1 BTC, fiyata uzaklık +0.03%. Mekanizma: agresif emirler seviyeyi yedi, pasif taraf yenilemedi. Kanıt: TB-28: %50 vs kontrol %39, n=12 (anlamlı değil).\n• 10:42 Orta duvar TUTUYOR · belirsiz — 47008.6 vadeli satış, 23 BTC (~1.08M$), işlenen 0 BTC, fiyata uzaklık +0.41%, 9 yenileme. Mekanizma: pasif emir defalarca yenilenerek seviyeyi savunuyor. Kanıt: TB-28: %57 vs kontrol %59, n=14 (anlamlı değil).\n• 10:43 Orta duvar BLÖF · belirsiz — 46916.2 vadeli satış, 40.9 BTC (~1.92M$), işlenen 0 BTC, fiyata uzaklık +0.21%. Mekanizma: emir kimse vurmadan çekildi (niyet değil, iz). Kanıt: TB-28: %53 vs kontrol %34, n=17 (anlamlı değil).\n• 10:43 Orta duvar BLÖF · belirsiz — 46888.6 vadeli satış, 28.5 BTC (~1.34M$), işlenen 0 BTC, fiyata uzaklık +0.15%. Mekanizma: emir kimse vurmadan çekildi (niyet değil, iz). Kanıt: TB-28: %53 vs kontrol %34, n=17 (anlamlı değil).\n• 10:44 Orta duvar KIRILDI · belirsiz — 46882.3 vadeli satış, 28.7 BTC (~1.35M$), işlenen 11.88 BTC, fiyata uzaklık +0.14%. Mekanizma: agresif emirler seviyeyi yedi, pasif taraf yenilemedi. Kanıt: TB-28: %50 vs kontrol %39, n=12 (anlamlı değil).\n• 10:45 Orta duvar BLÖF · belirsiz — 46943.9 vadeli satış, 34.8 BTC (~1.63M$), işlenen 0 BTC, fiyata uzaklık +0.27%. Mekanizma: emir kimse vurmadan çekildi (niyet değil, iz). Kanıt: TB-28: %53 vs kontrol %34, n=17 (anlamlı değil).\n• 10:47 Orta duvar BLÖF · belirsiz — 46734.5 vadeli alış, 43.3 BTC (~2.02M$), işlenen 0 BTC, fiyata uzaklık -0.18%. Mekanizma: emir kimse vurmadan çekildi (niyet değil, iz). Kanıt: TB-28: %53 vs kontrol %34, n=17 (anlamlı değil).\n• 10:47 Orta duvar KIRILDI · belirsiz — 46814.8 vadeli alış, 21.8 BTC (~1.02M$), işlenen 51.91 BTC, fiyata uzaklık -0.00%. Mekanizma: agresif emirler seviyeyi yedi, pasif taraf yenilemedi. Kanıt: TB-28: %50 vs kontrol %39, n=12 (anlamlı değil).\nÖzet: 46880–46945 arası satış duvarları çekildi/kırıldı, ama 46814.8 ve 46830 alışları da yendi; fiyat 4s VAL 46775 üstünde, değer içinde (POC 46937.5). OI 15dk −%0.10, fonlama +%0.0004, squeeze normal (short 61.3 / long 54.7)."
+  },
+  {
+   "id": "AKIS-20270102-1104",
+   "time_ms": 1798877137899,
+   "time_utc3": "2027-01-02T11:04:50+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Akış haberi A: Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46905.2,
+   "entry": null,
+   "stop": null,
+   "target": 46937.5,
+   "trigger_values": {
+    "delta_btc": 310.1,
+    "median_abs_delta_btc": 71.3,
+    "strength_mult": 4.35,
+    "move_pct": 0.28,
+    "oi_chg_15m_pct": -0.119,
+    "t_hvn_poc": 46937.5,
+    "t_p025": 47020,
+    "t_p05": 47137.2,
+    "burst_origin": 46771.7
+   },
+   "mechanism": "Agresif piyasa alışları defteri pasif emirlerin yenilediğinden hızlı tüketti.",
+   "evidence": {
+    "hit_rate": 0.394,
+    "n": 188,
+    "control": 0.349,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (11:04, BTCUSDT 46905.2) — bilgi amaçlı, işlem/tavsiye değil\n• A) AGRESYON PATLAMASI LONG · inisiyatif — son 5dk vadeli net Δ +310.1 BTC (~14.5M$), 24s medyanın 4.35× (medyan 71.3 BTC), fiyat +%0.28 (7 ardışık alıcı 1dk), kova S3, önü ince (LVN/boşluk). Eşik: |Δ| ≥2× medyan ve aynı yönde ≥%0.15. 46799–46889 arası vadeli satış duvarları yendi. Not: OI 15dk −%0.119 düşüyor → büyük ihtimalle short kapanışı (yeni pozisyon değil). Hedefler (TB-35 OOS Kas–Ara 2026, 60dk): sıradaki HVN/POC 46937.5 (%0.07) — S3|ince grubunda veri birikiyor (n=29); yalnız güce göre %39.4 vs kontrol %34.9 (ters yön %35.1), n=188, ücret sonrası −%0.08, zayıf (mesafe uyarısı: geçmiş medyan %0.30). +%0.25 = 47020: %37.1 vs kontrol %38.4, n=498, kanıt yok. +%0.5 = 47137.2: %19.5 vs %21.2, n=498, kanıt yok. TB-35 uyarısı: patlamalar aynı mesafeye ters yönde de aşağı yukarı aynı sıklıkla ulaştı (sıradaki HVN'e %36.8 vs ters %38.9) ve tüm gruplar 0.10% ücret sonrası negatif; güç yönü değil, aralık genişlemesini ölçüyor. Mekanizma: agresif piyasa emirleri defteri pasif emirlerin yenilediğinden hızlı tüketiyor.\n• B) DEĞER KENARI TESTİ — 4s VAL 46775 / 4s dip 46700: 10:50–10:51 prob, dip 46678.5 (VAL'in %0.21 altı), Δ 10:50 5dk −132.6 BTC, OI 15dk −%0.11. Sonuç: RED — 11:00 15dk kapanışı 46771.8 (seviyenin sadece %0.007 altı, ≥%0.02 değil), ~11:01'de değerin içine döndü; sonrasında +%0.29 (46905). Öncesinde 10:55 FP_EXHAUST_5m ve 11:00 FP_EXHAUST_15m (satıcı tükenmesi, long) izleri. Mekanizma: kenar yeni satıcı bulamadı, fiyat değere döndü. Kanıt: veri birikiyor.\n• C) ORTA DUVARLAR 10:48–11:04 (≥20 BTC, ±%0.5, Oracle etiketi) · düşüşte (10:52–10:53) alışlar yendi: 46744.4 alış KIRILDI (73.8 BTC, işlenen 67.0), 46723.5 alış KIRILDI (38.5/20.8), 46713.3 alış KIRILDI (36/50.7); satış tarafında 46750.9 (49.4/66.6), 46719.6 (32/37.3), 46769.5 (26.5/14.2) KIRILDI; 46831.5 (34) ve 46851.6 (33.6) satış BLÖF. Dönüşte (10:55–11:04) vadeli satışlar art arda KIRILDI: 46786.2 (30.4/17.5), 46799.2 (38.9/31.4), 46804.2 (23/28.6), 46806.8 (29.7/5.9), 46816.2 (33.5/48.9), 46823.1 (52.1/24.4), 46831.1 (26.5/19.0), 46849.2 (28.5/70.7), 46889.5 (29.1/29.0); 46772 vadeli alış KIRILDI (33.8/14.1); 46869.7 spot satış BLÖF (27.7, geçilip iptal); 46827 spot alış TUTUYOR (21.5). Mekanizma: kırıldı = agresif akış yedi, pasif yenilemedi; blöf = vurulmadan çekildi. Kanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — hiçbiri anlamlı değil.\nBağlam: 4s POC 46937.5 hemen üstte (mıknatıs), 4s VAH 47050; squeeze normal (short 59.8), fonlama +%0.0004."
+  },
+  {
+   "id": "AKIS-20270102-1104-B",
+   "time_ms": 1798877137899,
+   "time_utc3": "2027-01-02T11:04:50+03:00",
+   "type": "level_test",
+   "direction": null,
+   "setup_name": "Akış haberi B: Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46905.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 46775,
+   "kind": "red",
+   "trigger_values": {
+    "probe_low": 46678.5,
+    "probe_pct": 0.21,
+    "close_15m_1100": 46771.8,
+    "move_after_pct": 0.29
+   },
+   "mechanism": "Kenar yeni satıcı bulamadı, fiyat değere döndü.",
+   "evidence": "veri birikiyor",
+   "text_tr": ""
   }
  ],
- "updated_utc3": "2027-01-02T10:49:22+03:00"
+ "updated_utc3": "2027-01-02T11:05:39+03:00"
 }
