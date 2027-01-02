@@ -10021,7 +10021,49 @@
    "mechanism": "Değer kenarında yeni satıcı katılımı sınırlı; satış yakıtı azalıyor.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi — 15:50 (UTC+3) · BTCUSDT 47009.8\nBilgi amaçlıdır, işlem sinyali değildir.\n\n• B sonucu — 4s VAL 47000 sondajı (15:30): KABUL (kural gereği). 15:30–15:45 15dk mumu 46984.1'de, seviyenin %0.03 altında kapandı. Sondaj dibi 46925.3 (−%0.16). Sonrasında fiyat 15:49'da 47009.8 ile seviyenin üstüne döndü (+%0.055). Yani kabul zayıf: aşağıda kalıcılık yok. OI 15dk −%0.144 (long pozisyonlar kapanıyor, yeni short girmiyor). Mekanizma: değer kenarında yeni satıcı katılımı sınırlı kaldı. Kanıt: veri birikiyor.\n• A sonucu — 15:29 Agresyon patlaması SHORT (47065.2), 15dk kontrolü: 15:44'te 46984.1 (−%0.17). Dip 46925.3 ile 46947.5 ve 46937.5 hedeflerine ulaşıldı, 46829.9'a ulaşılmadı. 1 saatlik kontrol 16:29'da. (TB-35 uyarısı: güç, yönü değil aralık genişlemesini ölçer.)\n• Tükenme izi (trader tipi: tükenme). 47225→46925 arası −%0.64'lük düşüşten sonra 15:40 5dk vadeli Δ −40 BTC oldu. Bu, düşüşün ortalamasının (≈−192 BTC/5dk) %50'sinin altında. Footprint 15:45'te FP_EXHAUST_5m (long) verdi, 46984.1'de satıcı tükenmesi. Mekanizma: satış yakıtı azaldı. TEST T4 koşulu oluştu ama işlem açılmadı: %0.30 minimum stopla (46868.8) en yakın POC hedefi 47137.5/47162.5 ücret sonrası 1R'nin altında kalıyor.\n• C duvarlar (Oracle wall_forward):\n – EMİLİM · responsif — vadeli satış 46985.2, 37.6 BTC (≈$1.77M). İşlem gören %8.9, 2 dolum. Sonra fiyat üstüne çıktı (+%0.05).\n – EMİLİM · responsif — vadeli satış 47043.7, 23.9 BTC (≈$1.12M). İşlem gören %8, 11 dolum. Fiyatın %0.07 üstünde, direnç olarak duruyor.\n – TUTUYOR (15:39) — vadeli satış 46994.3, 33.4 BTC. Fiyat şimdi %0.03 üstünde; ≥%0.05 geçmediği için henüz kırılmış sayılmaz.\n – BLÖF (çekildi, işlem yok) — satış tarafında 46998.9 (37.4), 47019.7 (33.8), 47034 (38.4), 47050.6 (36.5), 47062.5 (39.3), 47085.7 (43), 47106.5 (29.5), 47123.6 (46.8) BTC; alış tarafında 46860.2 (51.7 BTC).\n Kanıt (TB-28): tutuyor %57 / kontrol %59 (n=14), blöf %53 / %34 (n=17), emilim %50 / %37 (n=2). Hiçbiri anlamlı değil.\nBağlam: fiyat bugünkü değerin içinde (VAL 46850 – POC 47162.5 – VAH 47325). Fonlama −%0.0016, long/short 2.16, squeeze normal (short 60.6, long 53.5), balina sinyali yok."
+  },
+  {
+   "id": "AKIS-20270102-1604",
+   "time_ms": 1798895056443,
+   "time_utc3": "2027-01-02T16:04:00+03:00",
+   "type": "wall_gone",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "tier": "orta",
+   "btc": 26.3,
+   "usd": 1236000,
+   "x_median": null,
+   "dist_pct": -0.003,
+   "traded_pct": 35,
+   "remaining_pct": null,
+   "refills": 0,
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47012,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "wall_px": 47010.5,
+    "peak_btc": 26.3,
+    "traded_btc": 9.28,
+    "fut_delta_5m_1558_usd": 3080117,
+    "oi_chg_15m_pct": -0.022
+   },
+   "mechanism": "Alıcılar satış duvarını tüketti; savunma kalmadı.",
+   "evidence": {
+    "hit_rate": 0.5,
+    "n": 12,
+    "control": 0.39,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi — 16:04 (UTC+3) · BTCUSDT 47012\nBilgi amaçlıdır, işlem sinyali değildir.\n\n• C — KIRILDI · trader tipi belirsiz: vadeli satış duvarı 47010.5, 26.3 BTC (≈$1.24M). Kırılma 16:03'te.\n – İşlem gören: 9.28 BTC (%35), yeniden dolum yok. Duvar yenip geçildi.\n – Fiyat şu an seviyenin hemen üstünde (+%0.003), henüz gerçek bir tepki yok.\n – 15:58 5dk vadeli Δ: +$3.08M (≈+65 BTC). Bu değer 2× medyan eşiğinin altında, o yüzden \"inisiyatif\" demek için yeterli değil.\n – Mekanizma: alıcılar satış emrini tüketti, duvarın savunması kalmadı.\n• C — TUTUYOR: spot satış duvarı 47012.5, 20.6 BTC (15:54). İşlem gören 0.54 BTC (%2.6). Fiyat bu seviyenin hemen altında, direnç sürüyor.\n• C — BLÖF: işlem görmeden çekilen emirler.\n – 15:54–16:03 satış: 47020.7 (39.3), 47021 (29.7), 47041.6 (33.2), 47055.4 (37.1), 47071.6 (41.1), 47087 (38) BTC.\n – 15:54–16:03 alış: 46880.4 (31.5), 46883.5 (42.1), 46887.5 (49.1), 46912 (28.5), 46926 (37.2), 46930 (32.8) BTC.\n – Spot: 46977.3 satış (22.4 BTC, fiyat geldi, emir iptal edildi) ve 46900.5 alış (20.9 BTC).\n – Mekanizma: her iki tarafta da büyük emirler fiyat yaklaşmadan çekiliyor; bu bir niyet izi, taahhüt değil.\nKanıt (TB-28): kırıldı %50 / kontrol %39 (n=12), tutuyor %57 / %59 (n=14), blöf %53 / %34 (n=17). Hiçbiri anlamlı değil.\nBağlam: bugünün değeri aşağı kaydı. POC 46987.5 (önce 47162.5), VAH 47175, VAL 46700. Fiyat POC'un hemen üstünde, değerin içinde, dengede. 15dk aralık 46936–47019. OI 15dk −%0.022. Squeeze normal, balina sinyali yok."
   }
  ],
- "updated_utc3": "2027-01-02T15:50:50+03:00"
+ "updated_utc3": "2027-01-02T16:04:18+03:00"
 }
