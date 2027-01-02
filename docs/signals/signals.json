@@ -8391,7 +8391,47 @@
     "level": "zayif"
    },
    "text_tr": "🧱 Büyük duvar · BLÖF (08:16 UTC+3)\nVadeli ALIŞ duvarı 47050: 475.6 BTC (~$22.4M), takip eşiği 10× medyan; 08:15'te ~15× medyan ölçüldü. Fiyattan −%0.04 uzaktaydı.\nİşlem gören: %0 · kalan: %0 · refill: 0. Fiyat değmeden emir çekildi (Oracle wall_forward etiketi: bluff).\nFiyat tepkisi: 08:15'te 47072.4 → şimdi 47050 (−%0.05).\nTrader tipi: belirsiz.\nMekanizma: büyük alış emri fiyat yaklaşırken iptal edildi. Bu bir savunma niyeti değildi, yalnızca iz bıraktı; 4s VAL 47075 civarında alıcı desteği zayıf kalabilir.\nKanıt: TB-28 blöf %53, kontrol %34 (n=17, anlamlı değil).\nYakındaki takipli duvarlar: yok (defterdeki en büyük seviye 46940 alış, 2.3×)."
+  },
+  {
+   "id": "AKIS-20270102-0821",
+   "time_ms": 1798867321413,
+   "time_utc3": "2027-01-02T08:21:00+03:00",
+   "type": "wall_gone",
+   "gone_how": "cekildi",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46960.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "blof",
+   "side": "ask",
+   "btc": 63,
+   "usd": 2960000,
+   "x_median": null,
+   "dist_pct": 0.17,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "fut_ask_47042_blof_btc": 63,
+    "fut_bid_46943_blof_btc": 47.4,
+    "fut_bid_46951_holding_btc": 27.6,
+    "move_from_high_pct": -0.29,
+    "oi_chg_15m_pct": -0.029
+   },
+   "mechanism": "Büyük emirler fiyat yaklaşınca çekiliyor; savunma zayıf.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (08:21 UTC+3) — bilgi amaçlıdır, işlem sinyali değildir\nFiyat 46960.1 · 4s VAL 47100 (değerin altında) · günlük HVN 47012.5 · günlük VAL 46850 · POC 47162.5 · OI 15dk −%0.03\n\n• Bağlam: 08:16'da 47050'deki 475.6 BTC'lik alış duvarı çekildi (blöf). Ardından fiyat 47095.1 tepesinden 46960'a indi (−%0.29). Barlar henüz patlama eşiğinde değil: 08:15 Δ +41.1 BTC, 08:20 barı oluşuyor.\n• C BLÖF (çekildi): vadeli satış 47042 (63 BTC); vadeli alış 46943.4 (47.4), 47022.9 (45.8; fiyat geçince iptal) ve 47012.5 (46.3; 9.2 işlendi, iptal); spot alış 47015.5 (25.2); spot satış 47067.3 (24.3), 47022.2 (20.7) ve 47110 (20.3). Kanıt: TB-28 blöf %53, kontrol %34 (n=17, anlamlı değil).\n• C TUTUYOR: vadeli alış 46951.5 (27.6 BTC, 3 refill, 08:18). Fiyattan −%0.02 uzakta ve şu an test ediliyor. Mekanizma: pasif alıcı seviyede emrini yeniliyor. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\nTrader tipi: belirsiz (5dk Δ 2× medyan ve %0.15 eşiklerinin altında).\nMekanizma: her iki taraftaki büyük emirler de fiyat yaklaşınca çekiliyor; savunma zayıf, fiyat kısa vadede değerin altında serbestçe dolaşıyor."
   }
  ],
- "updated_utc3": "2027-01-02T08:17:26+03:00"
+ "updated_utc3": "2027-01-02T08:22:02+03:00"
 }
