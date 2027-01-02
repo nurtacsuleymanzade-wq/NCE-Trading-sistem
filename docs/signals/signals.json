@@ -10923,7 +10923,45 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi — 19:55 (UTC+3) · bilgi, işlem değil\nFiyat 46697 · bugünkü değer içinde, 4s POC 46712.5'in hemen altında (VAL 46625). 60 dk durumu: değer içinde dengeli. OI 15dk +%0.02 (1s −%0.64). 60 dk likidasyon: long $188k, short $103k. Son 5dk Δ −20 BTC (0.29× medyan): agresyon patlaması yok. Trader tipi: belirsiz.\n\n• Orta duvar etiketleri (C, Oracle wall_forward, ±%0.5 içinde, ≥20 BTC):\n   19:53 vadeli satış 46756.6 kırıldı (29.6 BTC ≈ $1.38M, işlem gören 9.05 BTC = %31, uzaklık 0.13%)\n   19:53 vadeli satış 46747.3 blöf (37.4 BTC ≈ $1.75M, işlem gören 9.34 BTC = %25, uzaklık 0.11%)\n   19:44 vadeli satış 46840.7 blöf (32.9 BTC ≈ $1.54M, işlem gören 0 BTC = %0, uzaklık 0.31%)\n   19:45 vadeli satış 46820.9 blöf (28.9 BTC ≈ $1.35M, işlem gören 0 BTC = %0, uzaklık 0.27%)\n   19:46 vadeli satış 46800.8 blöf (41.4 BTC ≈ $1.94M, işlem gören 0 BTC = %0, uzaklık 0.22%)\n   19:47 vadeli satış 46775.2 blöf (31.8 BTC ≈ $1.49M, işlem gören 0 BTC = %0, uzaklık 0.17%)\n   19:53 vadeli satış 46783.6 blöf (35.7 BTC ≈ $1.67M, işlem gören 0 BTC = %0, uzaklık 0.19%)\n   19:54 vadeli satış 46846 blöf (29.7 BTC ≈ $1.39M, işlem gören 0 BTC = %0, uzaklık 0.32%)\n   19:44 vadeli alış 46750.8 blöf (36.8 BTC ≈ $1.72M, işlem gören 0 BTC = %0, uzaklık 0.12%)\n   19:45 vadeli alış 46728.6 blöf (32.6 BTC ≈ $1.52M, işlem gören 0 BTC = %0, uzaklık 0.07%)\n   19:45 vadeli alış 46710.1 blöf (29.6 BTC ≈ $1.38M, işlem gören 0 BTC = %0, uzaklık 0.03%)\n   19:46 vadeli alış 46745.5 blöf (33.7 BTC ≈ $1.58M, işlem gören 0 BTC = %0, uzaklık 0.10%)\n   19:46 vadeli alış 46685.4 blöf (20.4 BTC ≈ $0.95M, işlem gören 0 BTC = %0, uzaklık -0.02%)\n   19:47 vadeli alış 46708 blöf (34.9 BTC ≈ $1.63M, işlem gören 0 BTC = %0, uzaklık 0.02%)\n   19:47 vadeli alış 46759.2 blöf (24.3 BTC ≈ $1.14M, işlem gören 0 BTC = %0, uzaklık 0.13%)\n   19:52 vadeli alış 46657.3 blöf (42.4 BTC ≈ $1.98M, işlem gören 0 BTC = %0, uzaklık -0.08%)\n   19:53 vadeli alış 46669.3 blöf (34.6 BTC ≈ $1.61M, işlem gören 0 BTC = %0, uzaklık -0.06%)\n   19:53 vadeli alış 46648.4 blöf (33.4 BTC ≈ $1.56M, işlem gören 0 BTC = %0, uzaklık -0.10%)\n   19:54 vadeli alış 46695 blöf (38.8 BTC ≈ $1.81M, işlem gören 0 BTC = %0, uzaklık -0.00%)\n   Özet: satışta 46757 kırıldı olarak etiketlendi (%31'i işlem gördü). Fiyat bu seviyeye kısa süre çıktı, sonra geri döndü. Diğer 18 büyük emir her iki tarafta dokunulmadan ya da çok az işlemle çekildi. Tutan seviye yok. Mekanizma: savunma olmadığı için fiyat 4s POC çevresinde sıkışıyor. Kanıt (TB-28, hiçbiri anlamlı değil): kırıldı %50 / kontrol %39 (n=12), blöf %53 / %34 (n=17).\n\n• Squeeze radarı: long 53.2 · short 45.0 → normal.\n\nAçık işlem yok (ana, TEST, IG). Bu bir bilgi mesajıdır, işlem önerisi değildir."
+  },
+  {
+   "id": "TEST-20270102-2001-T5-L",
+   "time_ms": 1798909260000,
+   "time_utc3": "2027-01-02T20:01+03:00",
+   "type": "trade_open",
+   "book": "test",
+   "direction": "long",
+   "setup_name": "TEST Duvar tepkisi",
+   "combo_groups": [
+    "TEST Duvar tepkisi"
+   ],
+   "trader_type": "responsif",
+   "price": 46735,
+   "entry": 46735,
+   "stop": 46594.8,
+   "target": 46962.5,
+   "trigger_values": {
+    "wall_px": 46698,
+    "wall_btc": 32.6,
+    "wall_label": "tutuyor",
+    "wall_refills": 1,
+    "wall_dist_pct": 0.081,
+    "delta_5m_btc": 62.7,
+    "strength_x": 0.88,
+    "oi_15m_pct": 0.007,
+    "oi_1h_pct": 0.215,
+    "close_15m_1945": 46725,
+    "poc_4h": 46712.5,
+    "poc_today": 46962.5,
+    "stop_pct": 0.3
+   },
+   "mechanism": "Büyük pasif alış emri 46698'i savunuyor; fiyat bu seviyeden uzaklaşıp bir sonraki VP seviyesine gidebilir",
+   "evidence": {
+    "n": 0,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST LONG — TEST Duvar tepkisi (T5)\nTrader tipi: responsif (pasif alış duvarı 46698'de tutuyor)\nGiriş 46735 (piyasa, 20:01 UTC+3) · Stop 46594.8 (%0.30; duvarın %0.05 altı 46674.6'dan minimuma genişletildi) · Hedef 46962.5 (bugünkü POC / 4s HVN)\nR: brüt 1.62R, %0.10 ücret sonrası net 1.29R (ücret 0.333R). +1R = 46875.2; bu seviyeye dokunursa stop girişe çekilir.\nTetik değerleri: Oracle vadeli alış 46698 \"tutuyor\" (32.6 BTC ≈ $1.52M, 1 dolum, fiyata uzaklık %0.08 ≤ %0.10); son 5dk Δ +63 BTC (0.88× medyan); OI 15dk +%0.01, 1s +%0.22; 19:45–20:00 15dk kapanışı 46725 (değer içi, 4s POC 46712.5 üstü).\nYakındaki duvarlar: Oracle 19:56–20:00: alış 46698 tutuyor (32.6 BTC, 1 dolum, %0.08 altta), satış 46746.6 tutuyor (31.1 BTC, %0.02 üstte), satış 46735.7 kırıldı (35 BTC, 30.3 işlem gördü); ≥10× takipli duvar yok. Not: hemen üstte 46746.6'daki satış duvarı tutuyor ve yolu kesiyor.\nMekanizma: büyük pasif alış emri seviyeyi savunuyor, fiyat ondan uzaklaşarak sıradaki hacim seviyesine gidebilir.\nKanıt: veri birikiyor (T5 için kapanmış işlem n=0). TEST defteri şu ana kadar: 16 kapanmış işlem, 5 kazanç, toplam -4.38R net.\nBu yalnızca ölçüm amaçlı bir kağıt test işlemidir. Eşikleri ana kurallardan gevşektir ve işlem önerisi değildir."
   }
  ],
- "updated_utc3": "2027-01-02T19:55:32+03:00"
+ "updated_utc3": "2027-01-02T20:01:37+03:00"
 }
