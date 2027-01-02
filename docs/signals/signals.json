@@ -8922,7 +8922,43 @@
     "short_squeeze_prev": 65.6
    },
    "mechanism": "Short kalabalığı baskısı azaldı."
+  },
+  {
+   "id": "AKIS-20270102-1027",
+   "time_ms": 1798874860545,
+   "time_utc3": "2027-01-02T10:27:40+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 47016.4,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "broken_bid_46965_btc": 29.5,
+    "broken_bid_46965_traded_btc": 10.5,
+    "bluff_ask_47067_btc": 50.5,
+    "bluff_bid_47011_btc": 46.7,
+    "fut_delta_5m_1022_usd": 3684594,
+    "oi_chg_15m_pct": -0.034
+   },
+   "mechanism": "Satış duvarları çekiliyor, direnç zayıf; OI düşüşü short kapanışına işaret ediyor.",
+   "evidence": "veri birikiyor",
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "ask",
+   "btc": 50.5,
+   "usd": 2376884,
+   "x_median": null,
+   "dist_pct": 0.11,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "text_tr": "📡 Akış haberi (10:27, bilgi amaçlı — işlem değil)\nFiyat 47016.4 · POC 46937.5 üstünde, değer içi (gün VAH 47200, 4s VAH 47075'e doğru). 1dk tepe 47048.1. Son iki 5dk vadeli Δ +4.82M$ / +3.68M$ (alıcılar önde), OI 15dk −%0.034 (yükseliş short kapanışıyla, yeni pozisyonla değil).\n• Orta duvarlar 10:16–10:26 (eşik ≥5× medyan & ≥20 BTC; Oracle wall_forward):\n – KIRILDI (vadeli alış, 10:16): 46965.2 (29.5 BTC, işlenen 10.5) ve 46953.1 (20.9, işlenen 7.1) — sonra fiyat geri yukarı döndü, şimdi ~%+0.11 üstünde. Trader tipi: belirsiz.\n – BLÖF (dokunulmadan çekildi): satış 47029.1 (40.6), 47057.6 (31.2), 47067 (50.5), 47073.8 (40.5); alış 47011 (46.7), 46934.7 (41.8), 46914.2 (30.2), 46889.7 (36.7).\n Mekanizma: yukarıdaki satış duvarları fiyat gelmeden çekiliyor → direnç zayıf; ama OI düşüyor, yükseliş yeni alıcıdan çok short kapanışı.\n Kanıt: TB-28 — blöf %53 vs kontrol %34 (n=17), kırıldı %50 vs %39 (n=12); anlamlı değil.\nSıkışma radarı normal (short 62.4). Bilgi amaçlıdır, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T10:16:08+03:00"
+ "updated_utc3": "2027-01-02T10:27:42+03:00"
 }
