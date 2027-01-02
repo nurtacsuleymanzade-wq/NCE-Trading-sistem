@@ -9666,7 +9666,38 @@
    "mechanism": "Değer kenarında müzayede kabul ya da red arıyor; 47140 alış emilimi",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi — 14:00 (UTC+3) · bilgi, işlem değil\nFiyat 47160.6 · bugünkü değer içinde (VAH 47175 / POC 46937.5)\n\n• Değer kenarı testi (B): 13:58'de bugünkü VAH 47175 yeniden sondajlandı, tepe 47189.3 (+%0.03). 14:00 15dk kapanışı 47153.5 ile seviyenin altında. Sondajda vadeli Δ 13:55 barı −36.7 BTC, OI 15dk +%0.211. Tüccar tipi: belirsiz. Sonuç (kabul/red) sonraki çalışmada bildirilecek. Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder. Kanıt: veri birikiyor.\n• Orta duvar (C), Oracle wall_forward:\n  – EMİLİM vadeli alış 47140 (tepe 72.5 BTC ≈ $3.42M, işlem gören 12.63 BTC ≈%17, yenileme 0, uzaklık −%0.04). Tüccar tipi: responsif (satış baskısı Δ −36.7 BTC emildi, fiyat geçemedi). Mekanizma: pasif büyük alıcı satıcıları karşıladı. Kanıt: TB-28 emilim %50 / kontrol %37 (n=2), anlamlı değil.\n  – BLÖF (vurulmadan çekildi) 13:50–14:00: vadeli alış 47102 (54.7), 47057.9 (47.8), 47086.8 (40.3), 47078.4 (33.9), 47046.7 (27.9); spot alış 47079 (28.7); vadeli satış 47241.3 (57.1), 47257.8 (47.9), 47191.4 (38.2), 47183.7 (36.6), 47225.5 (36.2), 47233.5 (34.7), 47161.3 (32.8), 47209.7 (31.2); spot satış 47150.9 (25.3), 47124.1 (23.9), 47167.4 (21.8). Kanıt: TB-28 blöf %53 / kontrol %34 (n=17), anlamlı değil. Mekanizma: görünen büyüklük niyet değil, emir kaldırıldı.\n• Açık 🧪 TEST LONG (T3, giriş 47173.8, stop 47010.5, hedef 47400) sürüyor; stop ve +1R (47337.1) görülmedi.\nKare (squeeze) radarı: long normal 55.8, short normal 61.1 · Balina: sinyal yok."
+  },
+  {
+   "id": "AKIS-20270102-1416",
+   "time_ms": 1798888553657,
+   "time_utc3": "2027-01-02T14:16+03:00",
+   "type": "level_test",
+   "kind": "red",
+   "level": 47175,
+   "direction": "short",
+   "setup_name": "Akış haberi B+C",
+   "combo_groups": [
+    "B",
+    "C"
+   ],
+   "trader_type": "responsif",
+   "price": 47128,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "vah_today": 47175,
+    "probe_high": 47205.1,
+    "close_15m_1400": 47153.5,
+    "close_15m_1415": 47117.1,
+    "move_after_pct": -0.1,
+    "fut_delta_5m_1410": -65.2,
+    "oi_chg_15m_pct": 0.071
+   },
+   "mechanism": "VAH üstünde yeni katılımcı bulunamadı, fiyat değere dönüyor",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 14:16 (UTC+3) · bilgi, işlem değil\nFiyat 47128 · bugünkü değer içinde (VAH 47175 / POC 46937.5); 4s değer alanı 46725–47075\n\n• Değer kenarı sonucu (B): 13:58'de başlayan bugün VAH 47175 sondajı (tepe 47205.1, 14:09) → RED. 14:00 (47153.5) ve 14:15 (47117.1) 15dk kapanışları seviyenin altında. Sondaj sonrası hareket −%0.10 (47175 → 47128). 14:10 5dk barı vadeli Δ −65.2 BTC (önceki bar +135), OI 15dk +%0.071, long likidasyonu 0. Tüccar tipi: responsif (VAH üstünde alıcılar pasif satıcılara takıldı). Mekanizma: VAH üstünde yeni katılımcı bulunamadı, müzayede fiyatı değere geri itiyor. Kanıt: veri birikiyor.\n• Orta duvar (C), Oracle wall_forward 14:01–14:15:\n  – KIRILDI alış: vadeli 47133.1 (tepe 29.3 BTC, işlem gören 18.21 ≈%62), vadeli 47165.7 (24.3 BTC, 3.99 işlem), spot 47166.4 (20.4 BTC, 6.59 işlem ≈%32). Tüccar tipi: inisiyatif (agresif satış). Mekanizma: agresif satıcılar alış emirlerini yedi. Kanıt: TB-28 kırıldı %50 / kontrol %39 (n=12), anlamlı değil.\n  – BLÖF (vurulmadan çekildi): vadeli alış 47123.7 (62.9, 7.07 işlem), 47085.2 (48.2), 47089.9 (46.2), 47064.4 (32.2), 47084.1 (31.4), 47150 (29.2); spot alış 47150.2 (24.3), 47207.8 (20.8), 47014.8 (22); vadeli satış 47218.5 (58.5), 47260.6 (48.9), 47259 (48.5), 47261.6 (43.4), 47293.9 (41.4), 47239 (41.2), 47250.7 (36). Kanıt: TB-28 blöf %53 / kontrol %34 (n=17), anlamlı değil.\n• 🧪 TEST T2 (Değer kenarı reddi, SHORT) tetiklendi ama açılmadı: TEST defterinde açık LONG var (ters yön kuralı).\n• Açık 🧪 TEST LONG (T3, giriş 47173.8, stop 47010.5, hedef 47400) sürüyor; stop ve +1R görülmedi.\nKare (squeeze) radarı: long normal 54.6, short normal 61.7 · Balina: sinyal yok."
   }
  ],
- "updated_utc3": "2027-01-02T14:01:03+03:00"
+ "updated_utc3": "2027-01-02T14:15:55+03:00"
 }
