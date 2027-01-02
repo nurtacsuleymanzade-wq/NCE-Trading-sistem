@@ -9165,7 +9165,44 @@
    "mechanism": "Orta duvar sonuçları: kırılanlar agresif akışla yendi, blöfler çekildi, 46789–46803 alışları yenilenerek tutuyor.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (11:18, BTCUSDT 46867.3) — bilgi amaçlı, işlem/tavsiye değil\nEşik: ±%0.5 içinde ≥20 BTC orta duvar + Oracle wall_forward etiketi. Tüccar tipi: belirsiz (son kapanan 5dk vadeli Δ +40.8 BTC, <2× medyan).\n• 11:05–11:08 yükselişte: 46929.6 vadeli satış BLÖF (62.2 BTC, işlenen 4.1) ve 46937.9 vadeli satış BLÖF (51, 0) — POC üstündeki satışlar vurulmadan çekildi; 46982.1 vadeli satış KIRILDI (29.7, işlenen 131.5).\n• 11:11–11:14 geri çekilmede vadeli alışlar KIRILDI: 46977 (30.1/9.1), 46956 (27.8/23.4), 46929.2 (20.1/8.4), 46898.1 (26/31.3); BLÖF alışlar: 46881.4 (51.8), 46891.7 (38.2), 46860.3 (44.6), 46847 (30.3), 46811.5 (35.6), 46820.5 (46.7); 46998.2 spot alış BLÖF (24).\n• 11:16–11:18: 46931.1 vadeli satış BLÖF (44.6); spot satış BLÖF 46875.9 (23.1), 46907.1 (24.3), 47033.5 (21).\n• TUTUYOR: 46803.1 vadeli alış (24.1 BTC, 4 yenileme, fiyata −%0.14) ve 46788.6 vadeli alış (26.7 BTC, 6 yenileme, −%0.17) — 4s VAL 46800 hemen altında pasif alıcı savunması.\nMekanizma: kırıldı = agresif akış yedi, pasif yenilemedi; blöf = vurulmadan çekildi (niyet değil iz); tutuyor = pasif emir yenilenerek seviyeyi savunuyor.\nKanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — hiçbiri anlamlı değil.\nTakip: 11:04 Agresyon LONG (@46905.2) ilk hedef 46937.5'e 11:06'da ulaştı (tepe 47006.9), 47020'ye ulaşmadı; 15dk sonra fiyat 46867 (−%0.08). Bağlam: 4s POC 46937.5, VAH 47050, VAL 46800; OI 15dk +%0.05; squeeze normal."
+  },
+  {
+   "id": "AKIS-20270102-1135",
+   "time_ms": 1798878959627,
+   "time_utc3": "2027-01-02T11:35:40+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46854.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "blof",
+   "side": "bid",
+   "btc": 48.7,
+   "usd": 2277129,
+   "x_median": null,
+   "dist_pct": -0.21,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "gone_how": "cekildi",
+   "trigger_values": {
+    "bid_46882_8_kirildi": 30.4,
+    "bid_46866_kirildi": 24.7,
+    "bid_46840_5_kirildi": 24.2,
+    "bid_blof_count": 11,
+    "ask_blof_count": 5,
+    "bid_46851_4_tutuyor": 29.2,
+    "a_short_1037_1h_move_pct": 0.11
+   },
+   "mechanism": "İki taraf da derin emirleri fiyata yaklaşınca çekiyor; POC–VAL arasında gerçek savunma yok.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (11:35, BTCUSDT 46854.8) — bilgi amaçlı, işlem/tavsiye değil\nEşik: ±%0.5 içinde ≥20 BTC orta duvar + Oracle wall_forward etiketi. Tüccar tipi: belirsiz (11:30 5dk vadeli Δ −116.8 BTC, <2× medyan; hareket −%0.14).\n• KIRILDI (agresif akış yedi, pasif yenilemedi): vadeli alışlar 46882.8 (30.4 BTC, işlenen 32.9), 46866 (24.7/6.7), 46840.5 (24.2/23.5).\n• BLÖF alışlar (vurulmadan çekildi) 11:25–11:35: 46833.1 (37.4), 46807.1 (41.6), 46786.4 (37.1), 46776.4 (47.8), 46769.5 (38.4), 46768.7 (38.8), 46764.9 (35.7), 46758.3 (48.7), 46743.2 (40.1); spot 46868.3 (20.8), 46828.9 (24.7). 4s VAL 46800 altındaki alış savunması tekrar tekrar çekiliyor.\n• BLÖF satışlar: vadeli 46931.7 (32), 46940.7 (29.5), 46957.9 (49.2), 46973.5 (39.2); spot 46881.3 (21.7).\n• TUTUYOR: 46851.4 vadeli alış (29.2 BTC, işlenen 1.4) — fiyat tam üzerinde.\nMekanizma: her iki taraf da derin emirleri fiyata yaklaşınca çekiyor → POC 46937.5 ile VAL 46800 arasında sıkışma; gerçek savunma yok. Kanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — anlamlı değil.\nTakip: 10:37 Agresyon SHORT (@46804.3) 1 saat sonra: ilk hedef 46702 10:51'de görüldü (dip 46678.5), 46584.9'a ulaşmadı; 1s sonra fiyat ~46855 (+%0.11, ters yönde). Bağlam: 4s POC 46937.5, VAH 47025, VAL 46800; OI 15dk −%0.03; squeeze normal."
   }
  ],
- "updated_utc3": "2027-01-02T11:18:49+03:00"
+ "updated_utc3": "2027-01-02T11:36:01+03:00"
 }
