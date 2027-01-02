@@ -7284,7 +7284,70 @@
    "mechanism": "Agresif alışlar defteri tüketti ama OI düşüşü short kapatmayı gösteriyor; yeni alıcı gelmedi.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi — 03:04 (UTC+3) · bilgi amaçlı, işlem değil\n• A) Agresyon patlaması LONG (bekletilmişti: 02:47 LONG uyarısından sonra 15 dk soğuma) — 02:45 5dk vadeli barı: net taker Δ +324.1 BTC (~$15.3M) ≈ 24s medyanın 6.2× (medyan ~52 BTC; eşik ≥2×), fiyat 47309.6 → 47394.3 (+%0.18; eşik ≥%0.15).\n  Trader tipi: inisiyatif (Δ ~6.2× medyan, +%0.18 aynı yön, karşı satış duvarları çekildi), ama OI 15dk −%0.24 düştü → yeni alış değil, büyük ölçüde short kapatma.\n  Sonuç: fiyat 03:04'te 47265.4, yani patlama barının kapanışının %0.27 altında ve açılışının (47309.6) altına geri döndü; patlama devam etmedi. Oracle 03:03: 47309 ve 47382'deki vadeli satış duvarları (29–39 BTC) ile 47191/47208'deki alış duvarları (33–40 BTC) blöf (dokunulmadan çekildi).\n  Kanıt: veri birikiyor (bu bar için hedef oranları ölçülmedi). TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla ulaştı (sıradaki HVN'e %36.8 vs ters yön %38.9), ücret sonrası tüm gruplar negatif.\n  Mekanizma: agresif alışlar defteri tüketti, fakat OI düşüşü bunun kapanan shortlardan geldiğini gösteriyor; yeni alıcı gelmeyince fiyat geri verdi."
+  },
+  {
+   "id": "AKIS-20270102-0314",
+   "time_ms": 1798848877037,
+   "time_utc3": "2027-01-02T03:14:05+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Akış haberi A · Agresyon patlaması",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46708.1,
+   "entry": null,
+   "stop": null,
+   "target": 46617.2,
+   "trigger_values": {
+    "delta_5m_btc": -1702.9,
+    "median_abs_delta_btc": 54.4,
+    "delta_mult": 31.33,
+    "move_5m_pct": -0.977,
+    "bar_0305_delta_btc": -149.2,
+    "oi_chg_15m_pct": 0.064,
+    "long_liq_60m_usd": 1102427,
+    "t_025": 46617.2,
+    "t_025_hit": 0.515,
+    "t_05": 46500.3,
+    "t_05_hit": 0.35,
+    "t_1": 46266.7,
+    "t_1_hit": 0.272
+   },
+   "mechanism": "Agresif piyasa satışları defteri pasif alışların yenileyebileceğinden hızlı tüketiyor.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi — 03:14 (UTC+3) · bilgi amaçlı, işlem değil\n• A) Agresyon patlaması SHORT — son 5 dk (03:10 barı, henüz kapanmadı): net taker Δ −1702.9 BTC (~$80M) = 24s medyanın 31.3× (medyan 54.4 BTC; eşik ≥2×), fiyat −%0.98 (eşik ≥%0.15); kova S3, önü ince (LVN/boşluk). Önceki kapanmış 03:05 barı da Δ −149.2 BTC (2.9×), −%0.20. Oracle 03:13: 47000 spot alış (113.7 BTC), 47050 vadeli alış (81.3 BTC), 47008.6/47103.4 spot alışlar dokunulmadan çekildi (blöf). Long likidasyon 60 dk: $1.10M (short $0.13M).\n  Trader tipi: inisiyatif (Δ 31× medyan, −%0.98 aynı yön, karşı alış duvarları çekildi). OI 15dk +%0.064 (yeni short pozisyon açılıyor).\n  Hedefler (TB-35 OOS Kas–Ara 2026, S3|ince, 60 dk içinde):\n   – −%0.25 → 46617.2: %51.5 (n=103), kontrol %47.8, ters yön %64.1, ücret sonrası −%0.131 · zayıf\n   – −%0.5 → 46500.3: %35.0 (n=103), kontrol %27.1, ters %40.8 · zayıf\n   – −%1.0 → 46266.7 (240 dk): %27.2 (n=103), kontrol %19.8, ters %33.0 · zayıf\n  TB-35 uyarısı: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkla (burada daha sık) ulaştı (tüm patlamalar sıradaki HVN'e %36.8 vs ters %38.9), her grup %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesini ölçüyor — kanıt en iyi ihtimalle \"zayıf\".\n  Mekanizma: agresif piyasa satışları defteri pasif alışların yenileyebileceğinden hızlı tüketiyor.\n• B) Değer kenarı testi — dünkü gün dibi 47000.6 aşağı kırıldı: dip 46674.5 (−%0.69 öteye), şimdi 46708.1; 4s VAL (47100–47175) da aşağıda kaldı. Δ probe boyunca −1703 BTC, OI 15dk +%0.064. Sonuç (kabul = 15dk kapanış seviye altında / red = 15 dk içinde geri dönüş) sonraki turda bildirilecek. Kanıt: veri birikiyor.\n  Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder (red).\nBağlam: fiyat 24s değerin (VAL 48300) çok altında; kalabalık long (global L/S ~2.1); short squeeze radarı \"yaklasiyor\" (72.9, değişmedi)."
+  },
+  {
+   "id": "AKIS-20270102-0314-B",
+   "time_ms": 1798848877037,
+   "time_utc3": "2027-01-02T03:14:05+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Akış haberi B · Değer kenarı testi",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46708.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 47000.6,
+   "kind": "probe",
+   "trigger_values": {
+    "level_prior_day_low": 47000.6,
+    "probe_extreme": 46674.5,
+    "probe_depth_pct": -0.69,
+    "val_4h": 47100,
+    "oi_chg_15m_pct": 0.064
+   },
+   "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur ya da fiyatı reddeder.",
+   "evidence": "veri birikiyor",
+   "text_tr": "(yukarıdaki Akış haberinin B maddesi)"
   }
  ],
- "updated_utc3": "2027-01-02T03:04:42+03:00"
+ "updated_utc3": "2027-01-02T03:14:38+03:00"
 }
