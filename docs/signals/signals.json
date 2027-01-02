@@ -11179,7 +11179,42 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) · 20:35\n• C · Orta duvarlar (Oracle wall_forward, 20:25–20:34, ≥20 BTC):\n  – Tutuyor (responsif): vadeli alış 46907.1 (24.7 BTC, 10 dolum, işlem 1.1) – fiyat 46918.7'de döndü; spot satış 47000 (20.1 BTC) – 47000 üstü 20:23/20:31'de yine geçilemedi.\n  – Kırıldı (yendi): vadeli satış 46945.3 (33.4), 46958.9 (31.1), 46962.8 (35.6, işlem 26.2), 46990.2 (34.2, işlem 24.6), 46998.8 (40.1, işlem 18.3); vadeli alış 46937.9 (33.5), 46950.6 (25.5, işlem 21.8), 46965.4 (33.4).\n  – Blöf (çekildi, işlem yok): vadeli alış 46957.1 (105.6), 46945.6 (86.3), 46851.4 (48.6), 46883.2 (41.4); vadeli satış 47017.5 (56.1).\n  Neden: alıcılar 46907'de pasif savunuyor, 47000'de satış savunması var; arada POC (46962.5) çevresinde iki yönlü yenme ve çekilme – denge.\n  Kanıt: TB-28 (tutuyor %57 vs kontrol %59 n=14, kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17 – anlamlı değil).\n• D · Squeeze radarı normal (long 51.6, short 50.7).\n• A sonuç (20:09 patlaması, ref 46899.9): 15dk sonra 46948 (+%0.10); hedef 46962.5'e 20:13'te ulaşıldı (tepe 47029.8). 1s sonucu 21:09'da.\nBağlam: fiyat 46968, bugünkü POC'ta; 47000–47017 direnç (3 ret), 4s VAH 47050; 5dk Δ +86 BTC, OI 15dk +%0.05."
+  },
+  {
+   "id": "AKIS-20270102-2048",
+   "time_ms": 1798912112679,
+   "time_utc3": "2027-01-02T20:48+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "B",
+    "A-aday",
+    "C",
+    "D"
+   ],
+   "trader_type": "tukenme",
+   "price": 47098.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 47050,
+   "kind": "red",
+   "trigger_values": {
+    "probe_high": 47162.9,
+    "probe_pct": 0.24,
+    "back_inside_px": 46988,
+    "back_inside_time_min": 4,
+    "oi_15m_pct": -0.196,
+    "a_delta_btc": 543.5,
+    "a_strength_x": 7.7,
+    "reprobe_high": 47118,
+    "close_15m_2030": 47004.9
+   },
+   "mechanism": "Değer kenarında yeni katılımcı gelmedi; short kapatma sıçraması geri verildi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) · 20:48\n• B · Değer kenarı testi – 4s VAH 47050: 20:38'de yukarı sonda, tepe 47162.9 (+%0.24), bugünkü VAH 47175'e değmedi. Sonuç: RED – 20:42'de 46988 ile 15 dk içinde değer içine döndü (tepeden −%0.37). Sonda boyunca OI 15dk −%0.20 (yeni alım değil, short kapatma). Ancak 20:47'de fiyat yeniden 47118'e çıktı (4s VAH 47075'e kaydı); 20:45 15dk kapanışı 47004.9 (içeride) → kabul yok. Neden: değer kenarında yeni katılımcı gelmezse müzayede fiyatı reddeder. Kanıt: veri birikiyor.\n• A · Agresyon adayı LONG (20:35 5dk barı): net vadeli Δ +543.5 BTC (~7.7× 24s medyanı 70.5), fiyat 47162.9'a sıçradı. aggr_reach_live 20:43'te ölçtüğünde hareket geri verilmişti (pencere Δ 423.7 BTC, fiyat −%0.05) → patlama teyit edilmedi, hedef oranı yok: veri birikiyor. İşlemci tipi: tükenme (itme sonrası agresyon tersine döndü, 20:40 barı Δ −112.6 BTC; OI düştüğü için tuzak değil). Neden: short kapatma emirleri defteri tüketti ama yeni pozisyon açılmadığı için hareket sürmedi. TB-35 notu: güç aralık genişlemesini ölçer, yönü kanıtlamaz (tüm patlamalar sonraki HVN %36.8 vs ters %38.9; ücret sonrası hepsi net negatif).\n• C · Orta duvarlar (Oracle, 20:35–20:47, ≥20 BTC, vadeli):\n  – Kırıldı: yükselişte satış 47038.8 (100.3 BTC, işlem 45.1), 47049 (46.2), 46987.2 (28.5); düşüşte alış 47000 (85.4, işlem 58.6), 47033.9, 47015.5 (37.1), 46990.2 (33.7); yeniden yükselişte satış 47044.2 (32.4, işlem 21.7), 47101.1 (54.6, işlem 24.9).\n  – Blöf (çekildi): alış 46953.3 (123), 46922.1 (103.1), 46990.7 (47.8), 46912.2 (45), 46961.7 (40.6), 47030.2 (33.2); satış 47109 (52.7), 47143.6 (41.7), 47057.7 (36.4), 47042.5 (33), 46999.9 (46).\n  Neden: iki yönde de kalıcı pasif savunma yok; büyük emirler değilmeden çekiliyor, fiyat agresif emirlerle hızla iki yöne gidiyor.\n  Kanıt: TB-28 (kırıldı %50 vs kontrol %39 n=12, blöf %53 vs %34 n=17 – anlamlı değil).\n• D · Squeeze radarı normal (long 50.3, short 50.0).\nBağlam: fiyat 47098, 4s VAH 47075 üstünde, bugünkü VAH 47175 ve 47200 satış kümesi (4× medyan) yukarıda; OI 15dk −%0.22, 4s −%1.19 – yükselişler short kapatmayla."
   }
  ],
- "updated_utc3": "2027-01-02T20:35:34+03:00"
+ "updated_utc3": "2027-01-02T20:48:34+03:00"
 }
