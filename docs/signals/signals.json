@@ -9298,7 +9298,33 @@
    "mechanism": "Değer kenarında açık artırma ya kabul ya red bulur.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (12:00–12:12 TSİ+3) — bilgi amaçlıdır, işlem sinyali değildir.\n• Değer kenarı testi (B): 4s VAH 46975 aşıldı — 12:03 tepe 46995,4 (+%0,04), 12:10'da 47028 (+%0,11). Sonda 46980,2. Prob sırasında 5dk vadeli Δ +66,4 / +81,7 / +20,5 BTC, OI 15dk +%0,06. Sonuç (kabul = 15dk kapanış 46975 üstü, red = 15 dk içinde geri dönüş) sonraki mesajda. Yatırımcı tipi: belirsiz. Mekanizma: değer kenarında açık artırma ya yeni katılımcı bulur (kabul) ya da fiyatı reddeder. Kanıt: veri birikiyor.\n• Agresyon A LONG 11:04 (@46905,2) 1 saat sonucu: 12:04'te 46973,9 → +%0,15 sinyal yönünde.\n• Orta duvarlar (≥5× medyan, ≥20 BTC) — Oracle etiketleri:\n  – KIRILDI vadeli satış: 46950 (29,3 BTC, işlem 26,9), 46982,8 (30,7 / 5,4), 47000 (57,6 BTC ≈2,71M$, işlem 30,9) → agresif alış satış duvarlarını yedi (inisiyatif izi, tam kural teyidi yok → belirsiz).\n  – KIRILDI vadeli alış: 47024,6 (33,8 / 23,4), 47000 (36,9 / 14,6) → 47028 tepesinden geri dönüşte alışlar yenildi.\n  – TUTUYOR vadeli alış: 46949,9 (28,4 BTC).\n  – BLÖF (dokunulmadan çekildi): vadeli satış 47049,8 (54,2), 47028,7 (52,8), 47021,9 (36,4); vadeli alış 46921,2 (34,9), 46907,3 (39,4), 46898,2 (34,5), 46874,7 (27,5), 46869 (42,9), 46856,8 (36,2), 46837 (40,8); spot 47100,6 (22,8), 47048,4 (22,5), 46946,2 (25,3), 46890,6 (22,6).\nKanıt (TB-28): kırıldı %50 vs kontrol %39 (n=12), blöf %53 vs %34 (n=17), tutuyor %57 vs %59 (n=14) — anlamlı değil.\nBağlam: bugünün değeri içinde (POC 46937,5, VAH 47175); squeeze iki yönde normal."
+  },
+  {
+   "id": "AKIS-20270102-1222",
+   "time_ms": 1798881757526,
+   "time_utc3": "2027-01-02T12:22:00+03:00",
+   "type": "level_test",
+   "direction": "long",
+   "setup_name": "Akış haberi B+C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 47007.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 46975,
+   "kind": "kabul",
+   "trigger_values": {
+    "vah_4h": 46975,
+    "close_15m_1215": 46982.6,
+    "oi_chg_15m_pct": 0.085,
+    "kirildi_bid_47016_6_btc": 61.4,
+    "emilim_bid_46913_9_btc": 29.2
+   },
+   "mechanism": "Seviye üstünde yeni katılımcı bulundu; açık artırma fiyatı kabul ediyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (12:13–12:22 TSİ+3) — bilgi amaçlıdır, işlem sinyali değildir.\n• Değer kenarı sonucu (B): 4s VAH 46975 probu KABUL — 12:15 15dk kapanışı 46982,6 seviyenin üstünde. Şimdi 47007,8 (seviyeden +%0,07). OI 15dk +%0,085, 1s +%0,14. Mekanizma: seviye üstünde yeni katılımcı bulundu, açık artırma fiyatı kabul ediyor. Kanıt: veri birikiyor.\n  (TEST T1 tetiklendi ama açılmadı: %0,30 minimum stopla en yakın hedef 47175 net 0,95R veriyor, kural ≥1,0R.)\n• Orta duvarlar (≥5× medyan, ≥20 BTC) — Oracle etiketleri:\n  – EMİLİM vadeli alış 46913,9 (29,2 BTC, işlem 3,85, 11 dolum) · responsif: pasif alıcı satışı emip yeniledi.\n  – KIRILDI vadeli alış: 47016,6 (61,4 BTC ≈2,89M$, işlem 60,2), 47004,6 (50,2 / 15,4), 47009,9 (29,4 / 9,7) — yukarıda alışlar yenildi, fiyat 47030 civarında tutunamadı. Yatırımcı tipi: belirsiz.\n  – BLÖF vadeli alış (dokunulmadan çekildi): 46926,4 (33,3), 46908,2 (38,6), 46901,1 (26,7), 46899,5 (43,5).\nKanıt (TB-28): emilim %50 vs kontrol %37 (n=2), kırıldı %50 vs %39 (n=12), blöf %53 vs %34 (n=17) — anlamlı değil.\nBağlam: bugünün değeri içinde (POC 46937,5, VAH 47175); 12:15 5dk vadeli Δ −12; squeeze iki yönde normal."
   }
  ],
- "updated_utc3": "2027-01-02T12:12:57+03:00"
+ "updated_utc3": "2027-01-02T12:22:38+03:00"
 }
