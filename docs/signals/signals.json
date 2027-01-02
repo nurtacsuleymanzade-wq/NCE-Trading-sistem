@@ -11258,7 +11258,42 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) · 20:58\n• A · Agresyon patlaması LONG (S3) 20:45–20:50: net vadeli Δ +1451.5 BTC (~$68.6M), 20.4× 24s medyan, fiyat +%0.44 (5dk barları Δ +553.7 ve +1054.9 BTC). Eşik: |Δ| ≥2× medyan ve ≥%0.15 aynı yön. İşlemci tipi: inisiyatif → tükenme (tepe 47555'ten geri döndü). Short likidasyonu 60dk $1.18M (long $63k); OI 15dk −%0.17 → yeni alım değil, short kapatma/sıkışma. Önü: ince (LVN 47437–47512).\n  Hedefler (60 dk, TB-35 OOS Kas–Ara 2026): gün yüksek grubu 47387.5: %32.2, n=59, kontrol %26.8 → zayıf · sıradaki VP 47387.5: %25.3, n=83, kontrol %26.8 → kanıt yok · +%0.25 47423.8: %51.5, n=103, kontrol %47.8 → zayıf · +%0.5 47542: %35.0, n=103, kontrol %27.1 → zayıf (20:50'de ulaşıldı) · +%1 47778.6: %27.2, n=103, kontrol %19.8 → zayıf.\n  TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (sonraki HVN %36.8 vs ters %38.9), tüm gruplar ücret sonrası net negatif; güç aralık genişlemesini ölçer, yönü değil – kanıt en iyi ihtimalle zayıf.\n  Neden: short pozisyonların zorunlu kapanışı (piyasa alımı) defteri pasif emirlerin doldurduğundan hızlı tüketti.\n• B · Değer kenarı testi – bugünkü VAH 47200 ve gün yükseği 47400: 20:50'de tepe 47555 (gün yükseği üstü +%0.33). Sonuç: RED – 20:58'de 47173 ile 15 dk içinde bugünkü değer içine döndü (tepeden −%0.80). Sonda boyunca OI 15dk −%0.17. Neden: sıkışma yakıtı bitince yeni alıcı gelmedi, müzayede fiyatı reddetti. Kanıt: veri birikiyor.\n• C · Orta duvarlar (Oracle, 20:48–20:57, ≥20 BTC, vadeli):\n  – Tutuyor (responsif): satış 47228.9 (41.5), 47332.9 (30.9); alış 47257.3 (36.5) – sonra geçildi.\n  – Blöf (çekildi): alış 47139.1 (62.9), 47283.1 (53.4), 47226.5 (41.3), 47372.9 (32.1), 47336.1 (34.1), 47295.8 (35.2), 47288.3 (31.1), 47269.9 (37) – çoğu fiyat geçerken iptal.\n  Neden: düşüşte alış tarafı savunmasız, 47229–47333'te satış savunması oluştu. Kanıt: TB-28 (tutuyor %57 vs %59 n=14, blöf %53 vs %34 n=17 – anlamlı değil).\n• D · Squeeze radarı normal (long 49.4, short 50.0).\nBağlam: fiyat 47173, bugünkü VAH 47200 altına döndü; POC 46987.5, 4s VAH 47075. Likidite süpürme SHORT yapısı oluştu ama stop 47555 üstü / hedef POC → <1.5R, işlem yok."
+  },
+  {
+   "id": "TEST-20270102-2105-T1-L",
+   "book": "test",
+   "time_ms": 1798913107576,
+   "time_utc3": "2027-01-02T21:05+03:00",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "TEST Tek kapanış kabulü",
+   "combo_groups": [
+    "TEST Tek kapanış kabulü"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47261.1,
+   "entry": 47261.1,
+   "stop": 47119.3,
+   "target": 47575,
+   "trigger_values": {
+    "close_15m_2045": 47193,
+    "vah_4h": 47075,
+    "vah_today": 47200,
+    "oi_chg_15m_pct": 0.036,
+    "fut_delta_5m_2055_btc": 58.3,
+    "delta_median_btc": 70.5,
+    "short_liq_60m_usd": 1181813,
+    "stop_pct": 0.3,
+    "plus_1R": 47402.9
+   },
+   "mechanism": "Müzayede 4s değer kenarının üstünde fiyatı kabul etmeye başlıyor.",
+   "evidence": {
+    "n": 3,
+    "level": "veri_birikiyor"
+   },
+   "rules_v": "2027-01-02",
+   "text_tr": "🧪 TEST LONG · TEST Tek kapanış kabulü (T1)\nİşlemci tipi: belirsiz (son 5dk Δ +58.3 BTC = 0.8× medyan)\nGiriş 47261.1 (piyasa) · Stop 47119.3 (%0.30) · Hedef 47575 (gün yükseği/VP uç)\nR: brüt 2.21R, komisyon 0.333R → net 1.88R · +1R = 47402.9 (ulaşılırsa stop girişe)\nTetikler: 20:45–21:00 15dk kapanışı 47193.0 > 4s VAH 47075; OI 15dk +%0.036 (≥ −%0.02); son kapanan 5dk (20:55) vadeli Δ +58.3 BTC (aynı yön). Bağlam: 20:50 short sıkışması 47555 (short liq 60dk $1.18M), bugünkü VAH 47200.\nYakın duvarlar: ≥10× takipli duvar yok (defter en fazla 3.0×: alış 47230 $4.9M, satış 47290 $5.2M). Oracle 20:59–21:02: satış 47189.5 (31.6), 47207.5 (33.5), 47228.9 spot (20.5) geçilirken iptal (blöf); spot satış 47262.5 (24.9), 47282.3 (24.8) blöf.\nNeden: müzayede 4s değer kenarının üstünde fiyatı kabul etmeye başlıyor.\nKanıt: veri birikiyor (n=3).\nTest işlemi yalnız ölçüm içindir, ana kurallardan gevşektir, öneri değildir."
   }
  ],
- "updated_utc3": "2027-01-02T20:58:49+03:00"
+ "updated_utc3": "2027-01-02T21:05:09+03:00"
 }
