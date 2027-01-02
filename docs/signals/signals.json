@@ -11030,7 +11030,77 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) · 20:09\n• A · Agresyon patlaması LONG (S2): 5dk net vadeli Δ +253.7 BTC (~$11.9M), 3.6× 24s medyan (70.5 BTC), fiyat +%0.326, 6 dk aynı yön. Eşik: |Δ| ≥2× medyan ve ≥%0.15 aynı yön. İşlemci tipi: inisiyatif (satış duvarları 46785/46808.8/46833.5 yendi). Önü: ince (LVN/boşluk), değer alanı içi; patlama başlangıcı 46753.\n  Hedefler (60 dk, TB-35 OOS Kas–Ara 2026):\n  – Sıradaki VP/POC 46962.5 (%0.12): %34.2 ulaştı, n=73, kontrol %32.0, ters yön %37.0, ücret sonrası net −%0.10 → zayıf. (Sadece güç kovası: %40.9, n=337, kontrol %37.4.) Uyarı: mesafe %0.12, kova medyanı %0.50 – oran doğrudan uygulanamaz.\n  – S2|ince grubu HVN hedefi: veri birikiyor (n=21).\n  – Gün yükseği 47387.5 (%1.03): %34.9, n=63, kontrol %31.2 → zayıf (mesafe uyarısı: medyan %0.50).\n  TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (tüm patlamalar sonraki HVN %36.8 vs ters %38.9), tüm gruplar ücret sonrası net negatifti; güç yön değil aralık genişlemesi ölçüyor – kanıt en iyi ihtimalle zayıf.\n  Neden: agresif piyasa emirleri defteri pasif emirlerin doldurduğundan hızlı tüketiyor. OI 15dk −%0.025 (yeni pozisyon yok → TEST T3 açılmadı).\n• C · Orta duvarlar (Oracle wall_forward, 19:56–20:08, ≥20 BTC):\n  – Kırıldı (yendi, inisiyatif): vadeli satış 46735.7 (35 BTC, 30.3 işlem), 46785 (50.8), 46808.8 (32.7, 36.7 işlem), 46833.5 (34.8, 48.9 işlem).\n  – Tutuyor (responsif): satış 46746.6 (31.1) – sonra geçildi; alış 46698 (32.6, 1 dolum).\n  – Blöf (çekildi, işlem yok): alış 46719.9 (52.2), 46714.5 (46.7), 46758.4 (39), 46604.6 (37.2); satış 46971 (53.5), 46820.9 (47.5), 46860 (45), 46916.9 (40.1), 46829.3 (41.6).\n  Neden: yukarı agresyonda satış tarafı ya yenildi ya emrini çekti; tutan satış savunması kalmadı. Kanıt: TB-28 duvar çalışması (kırıldı %50 vs kontrol %39 n=12, blöf %53 vs %34 n=17 – anlamlı değil).\n• D · Squeeze radarı normal (long 52.2, short 49.2).\nBağlam: fiyat 46900, bugünkü değer içi (VAL 46625 – POC 46962.5 – VAH 47175), 4s POC 46712.5 üstünde; büyük alış duvarı 46790 (~387 BTC, 12.2×) izleniyor."
+  },
+  {
+   "id": "TEST-20270102-2001-T5-L-CLOSE",
+   "ref_id": "TEST-20270102-2001-T5-L",
+   "book": "test",
+   "time_ms": 1798910218400,
+   "time_utc3": "2027-01-02T20:16+03:00",
+   "type": "trade_close",
+   "direction": "long",
+   "setup_name": "TEST Duvar tepkisi",
+   "combo_groups": [
+    "TEST Duvar tepkisi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 46921.8,
+   "entry": 46735,
+   "stop": 46735,
+   "target": 46962.5,
+   "result": "win",
+   "pnl_pct": 0.487,
+   "trigger_values": {
+    "high_1m_2013": 47029.8,
+    "low_since_entry": 46691.2,
+    "gross_R": 1.62,
+    "fee_R": 0.333,
+    "net_R": 1.29
+   },
+   "mechanism": "Alış duvarı (46698, tutuyor) seviyeyi savundu; agresif alım fiyatı günün POC'una taşıdı.",
+   "evidence": "veri birikiyor (n=1)",
+   "text_tr": "🧪 TEST İŞLEM KAPANDI · HEDEF ✅\nTEST-20270102-2001-T5-L · LONG · TEST Duvar tepkisi\nGiriş 46735 → çıkış 46962.5 (hedef, 20:13; 1dk tepe 47029.8). Stop girişteydi (46735), değmedi.\nSonuç: brüt +1.62R, komisyon −0.333R → net +1.29R (+%0.49).\nTEST defteri toplamı: -3.09R net (6 kazanç / 17 kapanan).\nTEST Duvar tepkisi kaydı: 1/1 kazanç · kanıt: veri birikiyor (n=1).\nİşlemci tipi: inisiyatif (5dk Δ +253.7, +213.3, +170.8 BTC; satış duvarları 46950/46985 yenildi).\nYakın duvarlar: Takipli alış duvarı 46790 (~390 BTC, 14.5×) fiyat değmeden çekildi (blöf). Oracle 20:13: vadeli satış 46950 (62.2 BTC, 141.8 işlem) ve 46985.1 (57.4) kırıldı; 20:15 alış 46893 (39.6) ve 46816.2 (46.6) blöf.\nNeden: pasif alış duvarı seviyeyi savundu, agresif alım fiyatı POC'a taşıdı.\nTest işlemi yalnız ölçüm içindir, ana kurallardan gevşektir, öneri değildir."
+  },
+  {
+   "id": "WALL-20270102-2016-46790",
+   "time_ms": 1798910218401,
+   "time_utc3": "2027-01-02T20:16+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Duvar sonucu",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46921.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "blof",
+   "gone_how": "cekildi",
+   "side": "bid",
+   "btc": 390,
+   "usd": 18320000,
+   "x_median": 14.5,
+   "dist_pct": -0.28,
+   "traded_pct": 0,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "buyuk",
+   "trigger_values": {
+    "start_btc": 387,
+    "traded_btc": 0,
+    "remaining_pct": 0,
+    "touched": 0,
+    "reaction_pct": 0.05
+   },
+   "mechanism": "Emir kimse vurmadan kaldırıldı: niyet değil gösteriydi.",
+   "evidence": {
+    "hit_rate": 0.53,
+    "n": 17,
+    "control": 0.34,
+    "level": "zayif"
+   },
+   "text_tr": "🧱 Takipli duvar sonucu: BLÖF (çekildi)\nAlış duvarı 46790 · ~387–390 BTC (~$18.3M) · 14.5× medyan · büyük\nİlk görülme 20:08 (fiyatın %0.21 altında); 20:16'da yok. İşlem gören %0, kalan %0, dolum 0; fiyat seviyeye hiç değmedi.\nFiyat tepkisi: 46899.9 → 46921.8 (+%0.05), fiyat şu an %0.28 yukarıda.\nNeden: emir kimse vurmadan kaldırıldı; gerçek savunma değil, gösterge iz.\nKanıt: TB-28 blöf %53 vs kontrol %34 (n=17, anlamlı değil)."
   }
  ],
- "updated_utc3": "2027-01-02T20:09:50+03:00"
+ "updated_utc3": "2027-01-02T20:17:01+03:00"
 }
