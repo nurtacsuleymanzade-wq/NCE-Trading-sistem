@@ -10294,7 +10294,50 @@
    },
    "rules_v": "2027-01-02",
    "text_tr": "🧪 TEST LONG — TEST Değer kenarı reddi (T2) · ölçüm amaçlı, ana kurallardan gevşek, tavsiye değildir\nTüccar tipi: tükenme (footprint FP_EXHAUST 17:10 5dk 46680.1, 17:15 15dk 46709.3; 17:05 Δ −898.3 → 17:10 Δ −200.8)\nGiriş 46695.7 (piyasa, 17:18 UTC+3) · Stop 46453.0 (fitil dibi 46476.2'nin %0.05 altı; mesafe %0.52) · Hedef 46987.5 (bugünkü POC)\nR: brüt 1.20R, ücret (%0.10) 0.19R → net 1.01R · +1R = 46938.4'te stop girişe çekilecek.\nTetikler: B sondajı bugünkü VAL 46700 altına −%0.48 (dip 46476.2), 15 dk içinde değere geri; 17:00 15dk kapanış 46709.4 (VAL içinde) → RED. OI 15dk −%0.507, 60dk long likidasyon $948K.\nYakındaki duvarlar: ≥10× takipli duvar yok; Oracle: 46750 vadeli satış BLÖF (193.7 BTC, 17:15), 46688.8 vadeli alış BLÖF (42.7), 46712.6 vadeli alış BLÖF (33.6); defter: 46550 alış $4.7M (3.1×).\nMekanizma: VAL altındaki sondaj yeni satıcı değil stop/likidasyon akışı buldu; kenar reddedildi, fiyat değere (POC) dönüyor.\nKanıt: veri birikiyor (n=1, T2 kapanan: 0 kazanç). TEST defteri: 14 kapanan işlem, 4 kazanç, toplam −4.40R net."
+  },
+  {
+   "id": "AKIS-20270102-1730",
+   "time_ms": 1798900200000,
+   "time_utc3": "2027-01-02T17:30+03:00",
+   "type": "wall_new",
+   "label": "yeni",
+   "side": "ask",
+   "btc": 312,
+   "usd": 14620000,
+   "x_median": 9,
+   "dist_pct": 0.226,
+   "traded_pct": 0,
+   "remaining_pct": 100,
+   "refills": 0,
+   "tier": "orta",
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar",
+   "combo_groups": [
+    "B",
+    "A",
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 46791.6,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "ask_wall_46900_btc": 312,
+    "ask_wall_x_median": 9,
+    "bid_holding_46766_btc": 111.6,
+    "bid_bluff_46698_btc": 161.6,
+    "val_today": 46650,
+    "b1716_close_15m": 46709.4,
+    "a1623_ref": 47086.3,
+    "a1623_1h": 46760,
+    "a1716_ref": 46720,
+    "a1716_15m": 46792
+   },
+   "mechanism": "Büyük alış emirleri dokunulmadan çekiliyor; savunma 46766.5'te, tavan 46900 satış duvarı",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 17:30 (UTC+3) · bilgi, işlem değil\nFiyat 46791.6 · bugünkü değer alanı içinde (VAL 46650 / POC 46987.5 / VAH 47150), 4s VAL 46750'nin hemen üstünde. 17:05 dibi 46476.2'den +%0.68 toparlanma; 17:15 dip 46597 (daha yüksek dip).\n\n• Değer kenarı testi sonucu (B 17:16, bugünkü VAL 46700): RED — 17:00 15dk barı 46709.4'te değerin içinde kapandı (sondaj dibi 46476.2, −%0.48). Sonrasında hareket: 46791.6 (+%0.18 kapanıştan). Mekanizma: VAL altında yeni satıcı değil stop/likidasyon akışı bulundu, müzayede fiyatı değere geri itti. Kanıt: veri birikiyor.\n• Agresyon sonuçları: A 16:23 LONG (47086.3) 1 saat sonra 17:23'te ≈46760 (−%0.69, sinyal aleyhine). A 17:16 SHORT (46720) 15 dk sonra ≈46792 (+%0.15, aleyhte; patlamanın kendisi 46476.2'ye kadar gitmişti). Bu, TB-35 notunu destekliyor: güç yönü değil aralık genişlemesini ölçüyor.\n• Orta duvar (C): YENİ vadeli satış duvarı 46900 — ≈312 BTC ($14.6M), medyanın 9.0×'i, fiyatın +%0.226 üstünde (açık TEST LONG'un +1R seviyesi 46938.4'ün önünde). Oracle TUTUYOR: vadeli alış 46766.5 (111.6 BTC, fiyatın −%0.05 altında, 17:29); vadeli satış 46855.3 (27.2, 5 dolum) ve 46867.7 (25.9). BLÖF (işlem yok, çekildi): vadeli alış 46698.1 (161.6), 46680 (52.2), 46662 (43.1), 46672.9 (35.9), 46688.8 (42.7), 46597.5 (39.6), 46712.6 (33.6; önce tutuyordu); vadeli satış 46750 (193.7), 46705.4 (100.7), 46691 (69.9). Kanıt: TB-28 tutuyor %57 / kontrol %59 (n=14), blöf %53 / %34 (n=17); anlamlı değil. Mekanizma: büyük alış emirlerinin çoğu dokunulmadan çekiliyor; gerçek savunma 46766.5'te görünüyor, üstte 46900 satış duvarı tavan.\n• Bilgi: TEST T5 (46766.5 duvar tepkisi) atlandı — defter kovası 4.1× (orta duvar eşiği ≥5×).\nAçık işlem: 🧪 TEST T2 LONG 46695.7 (stop 46453.0, hedef 46987.5, +1R 46938.4) — stop/+1R görülmedi. Ana ve IG defter: işlem yok. OI 15dk +%0.109 · Kare radarı: long normal 55.0, short normal 53.1 · Balina: sinyal yok."
   }
  ],
- "updated_utc3": "2027-01-02T17:18:00+03:00"
+ "updated_utc3": "2027-01-02T17:30:40+03:00"
 }
