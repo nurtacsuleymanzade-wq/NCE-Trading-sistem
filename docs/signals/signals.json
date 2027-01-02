@@ -7716,7 +7716,39 @@
    "mechanism": "Kenarda yeni alıcılar bulundu, VAH üstü kabul görüyor.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 04:42 (UTC+3)\n• Değer kenarı testi SONUCU — bugünkü VAH 47050: KABUL. 04:28'de 47184.4'e yoklandı, 04:15 15dk barı 47105.4'te VAH üstünde kapandı (eşik: 15dk kapanış seviye ötesinde). Sonrası tepe 47273.8 (VAH'tan +%0.48), şimdi 47165.9 (VAH 47075 üstü). OI 1s +%0.41. Mekanizma: kenarda yeni alıcılar bulundu, açık artırma VAH üstünü kabul ediyor. Kanıt: veri birikiyor.\n• Agresyon patlaması LONG: 04:25 barı vadeli Δ +561.5 BTC (~9.7× 24s medyan 58), +%0.29 (46971→47105.4); 04:35 barı Δ +270.5 BTC (~4.7×), +%0.17 (47150.1→47232). Eşik: |Δ| ≥2× medyan ve ≥%0.15 aynı yön. İşlemci tipi: inisiyatif (Oracle 47200 vadeli satış duvarı 41.7 BTC kırıldı — 29.2 BTC işlendi; 47126 spot satış kırıldı, 47130/47162/47178/47263 satışlar çekildi). Hedef oranı bu patlamalar için ölçülmedi: veri birikiyor. TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta ulaştı (HVN %36.8 vs ters %38.9), her grup %0.10 ücret sonrası net negatif — güç yön değil aralık genişlemesi ölçüyor. Mekanizma: agresif alışlar satış tarafını pasif emirlerin yenilediğinden hızlı tüketti.\n• Squeeze radarı: short 73.5 \"yaklasiyor\" (değişmedi)."
+  },
+  {
+   "id": "TEST-20270102-0435-T1-L-close",
+   "time_ms": 1798854420000,
+   "time_utc3": "2027-01-02T04:47:00+03:00",
+   "type": "trade_close",
+   "ref_id": "TEST-20270102-0435-T1-L",
+   "book": "test",
+   "direction": "long",
+   "setup_name": "TEST Tek kapanış kabulü",
+   "combo_groups": [
+    "TEST Tek kapanış kabulü"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47145.8,
+   "entry": 47114.9,
+   "stop": 47114.9,
+   "target": 47312.5,
+   "result": "be",
+   "pnl_pct": 0,
+   "trigger_values": {
+    "low_1m_0447": 47102,
+    "high_since_entry": 47273.8,
+    "be_stop": 47114.9,
+    "fut_delta_5m_0440_btc": 5.8
+   },
+   "mechanism": "Agresif alış söndü, fiyat başabaş stopuna döndü.",
+   "evidence": {
+    "n": 3,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST LONG KAPANDI — başabaş (BE)\nGrup: TEST Tek kapanış kabulü · tip: inisiyatif\nGiriş 47114.9 → çıkış 47114.9 (stop 04:38'de +1R=47256.2 dokunuşundan sonra girişe çekilmişti; 04:47 1dk dip 47102.0 stopu aldı)\nSonuç: brüt 0R, masraf sonrası −0.33R\nTEST defteri toplamı: −2.78R (12 kapalı işlem, 4 kazanç)\nTEST Tek kapanış kabulü kaydı: 1 kazanç / n=3 — kanıt: veri birikiyor (n=3)\nYakın duvarlar: ≥10× takipli duvar yok; Oracle: 47091.1 spot alış 15.2 BTC tutuyor, 47173.4 vadeli alış 42.1 BTC kırıldı, 47161.1/47138.2/47085.1 vadeli alışlar blöf\nMekanizma: VAH üstü kabul sürdü ama 04:40 sonrası agresif alış söndü (5dk Δ +203 → +271 → +5.8 BTC), fiyat girişe geri döndü.\nNot: TEST defteri yalnızca ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T04:42:19+03:00"
+ "updated_utc3": "2027-01-02T04:48:51+03:00"
 }
