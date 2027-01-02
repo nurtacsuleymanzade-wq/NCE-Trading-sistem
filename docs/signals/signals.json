@@ -7965,7 +7965,41 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (06:04 UTC+3) — bilgi amaçlı, işlem değil\n• A · Agresyon patlaması SHORT · inisiyatif — 5 dk vadeli net Δ −363.9 BTC (~$17.2M), 24s medyanın 6.0 katı (S3), fiyat 5 dk'da −%0.28, 15 dk'da ≈ −%0.37 (47300 → 47128). Aşağıda hacim ince (LVN/boşluk); fiyat bugünkü POC 47187.5'in altında, 24s değerin dışında (24s VAL 47475). OI 15 dk +%0.03. Hedefler (TB-35 OOS, 60 dk): +%0.25 → 47025.8: %51.5 (n=103, kontrol %47.8, ters yön %64.1) zayıf; +%0.5 → 46908.0: %35.0 (n=103, kontrol %27.1) zayıf; sıradaki VP / gün dibi 46375.3 (%1.63): %25.3 (n=83, kontrol %26.8) kanıt yok — mesafe uyarısı: bu kovada geçmiş medyan %0.30, oran doğrudan uygulanamaz. Patlama başlangıcı 47274.9. Not (TB-35): fiyat aynı mesafeye ters yönde de benzer sıklıkta ulaştı (sonraki HVN %36.8 / ters %38.9) ve tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil aralık genişlemesi ölçer, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif piyasa satışları alış defterini pasif emirlerin yenileyebileceğinden hızlı tüketiyor.\n• C · Orta duvarlar KIRILDI · inisiyatif (Oracle wall_forward, 06:02) — vadeli alış 47156.0: 76.1 BTC (~$3.59M), 39.4 BTC işlendi (%52); vadeli alış 47147.3: 58.0 BTC (~$2.73M), 33.0 BTC işlendi (%57); vadeli alış 47130.5: 28.8 BTC (~$1.36M), 68.5 BTC işlendi (%238). Dolum yok, fiyat altına indi (şu an 47127.6, duvarlar +%0.01–0.06 yukarıda). × medyan: Oracle vermedi. Mekanizma: savunma alışları agresif satışla yendi. Kanıt: TB-28 kirildi %50 vs kontrol %39 (n=12, anlamlı değil).\nTEST T3 atlandı: patlama barı önceki 4 saatlik aralığın (dip 46375) içinde."
+  },
+  {
+   "id": "AKIS-20270102-0619",
+   "time_ms": 1798859996502,
+   "time_utc3": "2027-01-02T06:19:00+03:00",
+   "type": "level_test",
+   "direction": "short",
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "A Agresyon patlaması LONG",
+    "B VAH red",
+    "C Orta duvar kırıldı"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47164.8,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "level": 47325,
+   "kind": "red",
+   "trigger_values": {
+    "vah_today": 47325,
+    "probe_high": 47387.5,
+    "probe_pct": 0.13,
+    "burst_0605_delta_btc": 294.7,
+    "burst_0605_move_pct": 0.36,
+    "median_abs_delta_btc": 60.3,
+    "close_15m_0600": 47208.8,
+    "oi_15m_pct": 0.031,
+    "move_after_probe_pct": -0.47
+   },
+   "mechanism": "Kenarda yeni alıcı bulunamadı, açık artırma fiyatı değere geri itti.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (06:19 UTC+3) — bilgi amaçlı, işlem değil\n• A · Agresyon patlaması LONG · inisiyatif — 06:05 5 dk barı 47138.5 → 47309 (+%0.36), vadeli net Δ +294.7 BTC (~$13.9M), 24s medyanın (60.3 BTC) ~4.9 katı. Hedef oranları: veri birikiyor (aggr_reach_live ancak 06:19'da çalıştı, pencere tersine dönmüştü; oran üretilemedi). Sonrası: fiyat 47387.5'e kadar çıktı, şimdi 47164.8 (patlama kapanışından −%0.31). TB-35 notu: güç yön değil aralık genişlemesi ölçer; tüm gruplar ücret sonrası net negatif, kanıt en iyi ihtimalle zayıf. Mekanizma: agresif alışlar satış defterini pasif emirlerin yenileyebileceğinden hızlı tüketti.\n• B · Değer kenarı testi: bugünkü VAH 47325 — tepe 47387.5 (+%0.13), yoklamada Δ +294.7, OI 15 dk +%0.03. SONUÇ: RED — 06:10 ve 15 dk kapanışı 47208.8 ile değerin içine döndü; yoklamadan sonra hareket −%0.47 (47387.5 → 47164.8). Mekanizma: kenarda yeni alıcı bulunamadı, açık artırma fiyatı reddetti. Kanıt: veri birikiyor.\n• C · Orta duvarlar KIRILDI · inisiyatif (Oracle wall_forward): yukarı dalgada vadeli satış 47300 (41.0 BTC, 52.9 işlendi, %129), 47155 (43.4 BTC, %120), 47133.2 (38.1 BTC, %31), 47327.5 (26.3 BTC, %21), 47191.3 (27.1 BTC, %27), spot satış 47187 (20.7 BTC, %48); aşağı dönüşte vadeli alış 47218.6 (32.5 BTC, 31.7 işlendi, %98, 06:15) ve 47235.3 (26.7 BTC, %32, 06:14). Dolum yok, fiyat geçti. × medyan: Oracle vermedi. Mekanizma: duvarlar agresif akışla yenip geçildi; iki yönde de savunma tutmadı (aralıkta dalgalı, iki yönlü akış). Kanıt: TB-28 kirildi %50 vs kontrol %39 (n=12, anlamlı değil).\nTEST: T1 LONG izleme iptal (15 dk VAH üstü kapanış yok); T2 SHORT atlandı — fiyat zaten her iki POC'nin (47212.5 / 47187.5) altında, hedef kalmadı."
   }
  ],
- "updated_utc3": "2027-01-02T06:04:31+03:00"
+ "updated_utc3": "2027-01-02T06:19:59+03:00"
 }
