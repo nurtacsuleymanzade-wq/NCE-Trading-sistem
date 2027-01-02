@@ -8571,7 +8571,40 @@
    "mechanism": "Değer kenarının altında yeni satıcı bulunamadı; fiyat değere döndü.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (08:43 UTC+3) — bilgi amaçlıdır, işlem sinyali değildir\nFiyat 46931.2 · günlük VAL 46825 · HVN 46987.5 · 4s VAL 47000 · POC 47162.5 · OI 15dk −%0.09 · short likidasyon 60dk $63k (önceki $36k)\n\n• B Değer kenarı testi · RED: günlük VAL 46850 (profil güncellenince 46825) altındaki yoklama (08:26'dan beri, dip 46709, −%0.30) yaklaşık 15dk içinde değere geri döndü. Şimdi 46931 (VAL'in +%0.19 üstü, dipten +%0.48). Mekanizma: değer kenarının altında yeni satıcı bulunamadı, açık artırma fiyatı değere geri itti. Kanıt: veri birikiyor.\n• A takibi (08:28 SHORT S3 @46789.9): 15dk sonra ~46804 (+%0.03), şimdi 46931 (ters yönde +%0.30). 46672.9 hedefine ulaşılmadı (dip 46709). TB-35'teki \"ters yön de aynı sıklıkta\" notuyla uyumlu.\n• C KIRILDI (alıcılar yedi · inisiyatif adayı): vadeli satış 46874.7 (38.1 BTC, 142.2 işlendi), 46888.2 (30.8), 46901.9 (36.2), 46920.8 (32.3) ve 46936.1 (28.9); son dördünde ~21.9'ar BTC işlendi. Spot satış 46863 (14.9 BTC, 30.4 işlendi). Son 5dk agresif vadeli alış $29.2M, satış $18.5M. Kanıt: TB-28 kırıldı %50 vs %39 (n=12, anlamlı değil).\n• C BLÖF: vadeli satış 46890 (51.5 BTC) ve 46913.3 (37.1). Kanıt: TB-28 blöf %53 vs %34 (n=17).\n• Balina akışı bağlamı: whale_flow durumu \"birikim_teyit\" (LONG, top trader L/S kayması). OOS 4s n=79: %49.4 vs kontrol %49.4, zayıf/kısmi. Tek başına işlem sinyali değil."
+  },
+  {
+   "id": "TEST-20270102-0849-T4-L-close",
+   "ref_id": "TEST-20270102-0838-T4-L",
+   "time_ms": 1798868940000,
+   "time_utc3": "2027-01-02T08:49:00+03:00",
+   "type": "trade_close",
+   "book": "test",
+   "direction": "long",
+   "setup_name": "TEST Tükenme dönüşü",
+   "combo_groups": [
+    "TEST Tükenme dönüşü"
+   ],
+   "trader_type": "tukenme",
+   "price": 46730.3,
+   "entry": 46804.1,
+   "stop": 46804.1,
+   "target": 47162.5,
+   "result": "be",
+   "pnl_pct": -0.1,
+   "trigger_values": {
+    "high_1m_since_entry": 46974.4,
+    "close_1m_0844": 46715.4,
+    "low_1m_0847": 46710,
+    "price_now": 46730.3,
+    "fut_delta_5m_0845_forming_btc": -111.4
+   },
+   "mechanism": "Tükenme sonrası tepki 46974'te söndü; agresif satış (08:44 5dk vadeli Δ −8.1M$) fiyatı başabaş stopunun altına itti.",
+   "evidence": {
+    "n": 3,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST KAPANIŞ — LONG · TEST Tükenme dönüşü (başabaş)\nGiriş 46804.1 → çıkış 46804.1 (stop +1R sonrası girişe taşınmıştı; orijinal stop 46663.7, hedef POC 47162.5 görülmedi, tepe 46974.4)\nSonuç: brüt 0R, ücret sonrası −0.33R\nTrader tipi: tükenme · Tetik: 08:44 1dk kapanış 46715.4, 5dk vadeli Δ −8.1M$\nMekanizma: tepki alımı söndü, agresif satış fiyatı tekrar VAL 46825 altına itti.\nYakın duvarlar: ≥10× takipli duvar yok (en kalın 46670 alış 3.4×).\nTEST defteri toplamı: 13 kapalı işlem, 4 kazanç, net −3.11R\nTEST Tükenme dönüşü: 0/3 kazanç, net −2.85R · kanıt: veri birikiyor (n=3); kontrol (tüm TEST kazanç oranı) 4/13\nNot: TEST işlemleri sadece ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T08:44:27+03:00"
+ "updated_utc3": "2027-01-02T08:49:55+03:00"
 }
