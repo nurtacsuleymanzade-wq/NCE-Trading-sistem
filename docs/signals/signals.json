@@ -7821,7 +7821,42 @@
    "mechanism": "Değer alanı içinde iki taraf pasif emirle karşılık veriyor; üstteki satış emirleri çekiliyor.",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi (05:06) — bilgi amaçlıdır, işlem sinyali değildir\n• C · Orta duvar kayboldu: 47150 alış (~288 BTC, 8.4× medyan, 04:52'de bildirilmişti) — 04:50 mumunda fiyat 47125.4'e inip seviyeyi %0.05 geçti (5dk Δ −276.6 BTC), ardından duvar defterden kalktı. Seviyede işlenen hacim ölçülemedi, Oracle etiketi yok → etiket yok (çekildi mi yendi mi belirsiz). Kanıt: veri birikiyor.\n• Oracle emilim · responsif: 04:58 vadeli SATIŞ 47198.6 (23.7 BTC, 15.67 işlendi ≈%66, 4 yeniden dolum) ve 04:56 vadeli ALIŞ 47160 (26.2 BTC, 5.43 işlendi ≈%21). Mekanizma: 47160–47200 arasında iki taraf da pasif emirle karşılık verdi → POC 47162.5 çevresinde denge. Kanıt (TB-28): emilim %50 / kontrol %37 (n=2), anlamlı değil.\n• Oracle satış tarafı blöfleri 05:03–05:04: vadeli satış 47261.3 (41.5 BTC), 47269.9 (41.2), 47277.0 (66.6) işlem görmeden çekildi; ayrıca 04:55 vadeli satış 47159 (161.8 BTC) fiyat geçmeden iptal edildi. Spot satış 47244.6 ve 47260.5 kırıldı (6.2 / 4.8 BTC işlendi). Tip: belirsiz. Mekanizma: fiyatın üstündeki satış emirleri geri çekiliyor, alıcılar spot satıcıları tüketiyor → yukarı yol şimdilik açık. Kanıt (TB-28): blöf %53 / kontrol %34 (n=17), kırıldı %50 / kontrol %39 (n=12); anlamlı değil.\n• Bilgi (A eşiği altında): 05:00 5dk vadeli Δ +280.3 BTC (~5.5× medyan) ama hareket +%0.10 (<%0.15) → agresyon patlaması sayılmadı.\nBağlam: fiyat 47262.5, bugünkü VAH 47125 üstünde (05:00 15dk kapanış 47168.6); önde 4s HVN 47362.5 ve gün tepesi 47375; OI 1s +%0.58; short squeeze 68.8 (yaklaşıyor, değişmedi)."
+  },
+  {
+   "id": "AKIS-20270102-0516",
+   "time_ms": 1798856160000,
+   "time_utc3": "2027-01-02T05:16:00+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "A Agresyon patlaması",
+    "Oracle kırıldı/blöf/tutuyor"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47202.6,
+   "trigger_values": {
+    "bar": "05:05",
+    "fut_delta_btc": 345.7,
+    "median_abs_delta_btc": 61,
+    "mult": 5.7,
+    "move_pct": 0.185,
+    "high_after": 47313,
+    "target_vp": 47354,
+    "target_vp_oos_hit_pct": 31,
+    "target_vp_control_pct": 29.2,
+    "target_vp_n": 229,
+    "reversal_close_0510": 47217.6
+   },
+   "mechanism": "Agresif alış defteri tüketti ama devam gelmedi; patlama geri verildi.",
+   "evidence": {
+    "hit_rate": 0.31,
+    "n": 229,
+    "control": 0.292,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (05:16) — bilgi amaçlıdır, işlem sinyali değildir\n• A · Agresyon patlaması LONG (05:05 5dk): vadeli net taker Δ +345.7 BTC (~$16.3M), 24s medyanın ~5.7 katı (medyan 61 BTC), fiyat +%0.185 (47213.5→47300.7). Eşik: |Δ| ≥2× medyan ve aynı yönde ≥%0.15. Tip: belirsiz (patlama inisiyatif gibi başladı ama 05:10 mumunda tamamen geri verildi: 47300.6→47217.6, Δ −78.1; OI 15dk yalnızca +%0.13). Hedefler (TB-35 OOS Kas–Ara 2026, 60 dk, aggr_reach_live 05:13 ölçümü): sıradaki VP seviyesi 47354 → %31.0 ulaştı / kontrol %29.2 / ters yön %32.8, n=229, masraf sonrası −%0.10, kanıt zayıf. Sonuç: hedefe varılmadı, tepe 47313 (4s HVN 47362.5 ve gün tepesi 47375 altında). Not (TB-35): patlamalar aynı mesafeye ters yönde de yaklaşık aynı sıklıkla ulaştı (tümü sonraki HVN %36.8 vs ters %38.9), her grup %0.10 masraf sonrası negatifti; güç yön değil, aralık genişlemesi ölçer — kanıt en fazla \"zayıf\". Mekanizma: agresif piyasa emirleri defteri pasif emirlerin doldurabileceğinden hızlı tüketti, ama devam eden alıcı gelmedi.\n• Oracle duvar sonuçları 05:07–05:15: vadeli satış 47261.5 KIRILDI (33.9 BTC, 44.9 işlendi, tip inisiyatif — patlama sırasında), vadeli alış 47250 KIRILDI (31.3 BTC, 10.3 işlendi — geri dönüşte). BLÖF (işlem görmeden çekildi): vadeli satış 47352.2 (48.0), 47315.1 (46.5), 47327.8 (46.3), 47255.5 (36.3); vadeli alış 47202.6 (31.8), 47166.0 (58.3). TUTUYOR: vadeli alış 47211 (27.3 BTC, 1 dolum). Mekanizma: iki tarafta da görünen duvarlar çoğunlukla çekiliyor; gerçek savunma yalnızca 47200–47211 civarında. Kanıt (TB-28): blöf %53/kontrol %34 (n=17), kırıldı %50/%39 (n=12), tutuyor %57/%59 (n=14); hiçbiri anlamlı değil.\nBağlam: fiyat 47202.6, bugünkü VAH 47150 üstünde (05:15 15dk kapanış 47217.6), 4s POC 47162.5 yakın; short squeeze 69.5 (yaklaşıyor, değişmedi)."
   }
  ],
- "updated_utc3": "2027-01-02T05:06:18+03:00"
+ "updated_utc3": "2027-01-02T05:16:38+03:00"
 }
