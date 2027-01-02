@@ -8829,7 +8829,43 @@
    "refills": 0,
    "tier": "orta",
    "text_tr": "📡 Akış haberi (09:49, bilgi amaçlı — işlem değil)\nFiyat 46940.7 · günlük POC 46937.5 üzerinde, değer içi (VAL 46650–VAH 47200), denge.\n• Orta duvarlar (≥5× medyan & ≥20 BTC eşiği; Oracle wall_forward etiketleri):\n – KIRILDI (vadeli satış): 46909.1 (30.2 BTC, işlenen 7.0) ve 46918.7 (26.0 BTC, işlenen 6.6) — 09:46; alıcılar yedi, fiyat şimdi ~%+0.07 yukarıda. Trader tipi: belirsiz (5dk vadeli Δ +54.5 BTC, inisiyatif eşiği karşılanmadı).\n – KIRILDI (09:42–09:44): 46889.1 vadeli alış (29.9 BTC, işlenen 41.9), 46905.9 vadeli alış (23.3), 46890.7 spot alış (işlenen 69.2); 46918.1 vadeli satış (32.7). Fiyat sonra 46850.8 dibini yaptı, şimdi 46940.\n – BLÖF (dokunulmadan çekildi, işlenen 0): satış 46948.6 (41.8), 46967.6 (34.8), 46970.3 (57.0), 46974 (30.3), 47000.8 (51.6), 47028.1 (24.6); alış 46848.9 (43.1), 46858.9 (31.4), 46808.3 (28.2).\n – 46901.4 vadeli alış emilimi (61.6 BTC, 09:33) 09:41'de aşıldı (dip 46850.8, −%0.11), fiyat sonra geri döndü.\n Mekanizma: her iki taraftaki büyük emirler test edilmeden çekiliyor; gerçek savunma yok, fiyat POC çevresinde dengeleniyor.\n Kanıt: TB-28 duvar çalışması — blöf %53 vs kontrol %34 (n=17), kırıldı %50 vs %39 (n=12); hiçbiri anlamlı değil.\nNot: 1dk'da boğa CVD uyumsuzluğu (fiyat LL, CVD HL). Bilgi amaçlıdır, tavsiye değildir."
+  },
+  {
+   "id": "AKIS-20270102-1002",
+   "time_ms": 1798873345895,
+   "time_utc3": "2027-01-02T10:02:30+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46916.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "broken_bid_46893_btc": 25.2,
+    "broken_bid_46893_traded_btc": 16.8,
+    "holding_spot_ask_46950_btc": 21.3,
+    "bluff_ask_46970_btc": 57,
+    "bluff_bid_46820_btc": 47,
+    "oi_chg_15m_pct": -0.069
+   },
+   "mechanism": "Büyük emirler test edilmeden çekiliyor; fiyat POC çevresinde dengede.",
+   "evidence": "veri birikiyor",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "bid",
+   "btc": 25.2,
+   "usd": 1181724,
+   "x_median": null,
+   "dist_pct": -0.05,
+   "traded_pct": 67,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "text_tr": "📡 Akış haberi (10:02, bilgi amaçlı — işlem değil)\nFiyat 46916.9 · günlük POC 46937.5 hemen altı, değer içi (VAL 46650–VAH 47200); 4s POC 46987.5. Denge / dar aralık (1dk 46888–46954).\n• Orta duvarlar 09:49–10:01 (eşik ≥5× medyan & ≥20 BTC; Oracle wall_forward etiketleri):\n – KIRILDI: 46893.8 vadeli alış (25.2 BTC, işlenen 16.8 ≈ %67, 09:51) — satıcılar yedi; fiyat sonra 46888'e indi, şimdi ~%+0.05 üstünde. Trader tipi: belirsiz (09:57 5dk vadeli Δ −1.97M$, inisiyatif eşiği yok).\n – TUTUYOR: 46950.9 spot satış (21.3 BTC, işlenen 0.23, 09:57) — fiyatın %0.07 üstünde; 46958/46966/46995 spot satışlar da tutuyor ama <20 BTC.\n – BLÖF (dokunulmadan çekildi): satış 46952.4 (31.6), 46963.4 (42.6), 46970.3 (57), 46972.7 (38.9), 46973.9 (35.5), 46976.3 (43.7), 47003.4 (48), 47015.5 (30.7), 47023.1 (28), 47040.8/47041 (~29); alış 46904 (35.4), 46894.4 (37.9), 46880.1 (29.8), 46841.3 (30.6), 46820.4 (47), 46818.4 (26.4), 46817.9 (37).\n Mekanizma: iki tarafta da büyük emirler test edilmeden çekiliyor → gerçek savunma yok; fiyat POC çevresinde dengede, OI 15dk −%0.07 (pozisyon kapanıyor).\n Kanıt: TB-28 duvar çalışması — blöf %53 vs kontrol %34 (n=17), kırıldı %50 vs %39 (n=12), tutuyor %57 vs %59 (n=14); hiçbiri anlamlı değil.\n• Sıkışma radarı: short squeeze 66.2 \"yaklaşıyor\" (değişmedi), long normal.\nBilgi amaçlıdır, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T09:49:51+03:00"
+ "updated_utc3": "2027-01-02T10:02:27+03:00"
 }
