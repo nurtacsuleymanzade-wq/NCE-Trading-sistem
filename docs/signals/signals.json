@@ -9518,7 +9518,48 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (13:21, BTCUSDT 47145) — bilgi amaçlı, işlem/tavsiye değil\n• A) AGRESYON PATLAMASI · LONG · inisiyatif — 13:15 5dk vadeli: Δ +555.3 BTC (≈ $26.2M) = 24s medyanın 7.5× (medyan 73.9 BTC), kova S3, fiyat +%0.34 (47010.5 → 47170; tepe 47269). OI 15dk +%0.067; son 60dk short likidasyon $226K vs long $27K. Satış duvarları yenildi. Öndeki profil: ince (LVN/boşluk).\n Hedefler (TB-35 OOS Kas–Ara 2026, 60dk içinde, S3|ince):\n – 47187.5 HVN: veri birikiyor (n=29); yalnız güç kovası %39.4 vs kontrol %34.9, n=188 (zayıf). Mesafe uyarısı: şu an %0.04, geçmiş medyan %2.0.\n – +%0.25 47287.9: %51.5 vs %47.8, n=103 (zayıf)\n – +%0.5 47405.8: %35.0 vs %27.1, n=103 (zayıf)\n – gün yükseği 47387.5 (4s): %32.2 vs %26.8, n=59 (zayıf)\n – +%1.0 47641.7 (4s): %27.2 vs %19.8, n=103 (zayıf)\n TB-35 uyarısı: fiyat aynı mesafeye ters yönde de neredeyse aynı sıklıkta ulaştı (tüm patlamalar sonraki HVN %36.8 vs ters %38.9); tüm gruplar %0.10 ücret sonrası net negatif → güç yönü değil, aralık genişlemesini ölçüyor; kanıt en iyi \"zayıf\". Mekanizma: agresif piyasa alışları defteri pasif emirlerin yenileyebileceğinden hızlı tüketti.\n• B) DEĞER KENARI TESTİ (sondaj): bugün VAH 47150 %0.25 aşıldı (tepe 47269), 4s VAH 47025 %0.52 aşıldı; sondaj sırasında Δ +555 BTC, OI +%0.067. Fiyat 47145'e geri geldi — sonuç (kabul = 15dk kapanış üstünde / red = 15dk içinde geri) bir sonraki mesajda. Mekanizma: kenarda açık artırma ya yeni katılımcı bulur ya fiyatı reddeder. Kanıt: veri birikiyor.\n• C) ORTA DUVARLAR — KIRILDI (agresif alış yedi, yenilenmedi): vadeli satış 47129.4 (95.5 BTC, işlenen 91.9), 47149.2 (47.2), 47188 (50.2/33.7), 47200 (53.4/33.7), 47235.6 (42.4/146.6), 47000.8 (43.6/22, 13:13). BLÖF satışlar 13:12: 46988 (36.6), 47019.5 (36.8), 47031.5 (45.6), 47044.4 (49.5); BLÖF alışlar: vadeli 46871.8 (39.2), 46850.5 (46.5); spot 46887.2 (20.8), 46789.6 (20.4), 47040.8 (23.1). Tüccar tipi (kırıldı): inisiyatif. Kanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17 — anlamlı değil.\nNot: 🧪 TEST T3 (agresyon takibi) bu patlamada 4s aralık filtresini geçti (kapanış 47170 > önceki 4s tepe 47075) ama oluşan 13:20 barda agresyon devam etmiyor (Δ +9.7 < 1× medyan) → giriş yok, \"onay\" izleniyor: 13:20 5dk kapanışı 47170 üstü ve Δ pozitif olursa TEST girişi."
+  },
+  {
+   "id": "TEST-20270102-1325-T3-L",
+   "time_ms": 1798885550963,
+   "time_utc3": "2027-01-02T13:25+03:00",
+   "type": "trade_open",
+   "book": "test",
+   "direction": "long",
+   "setup_name": "TEST Agresyon takibi",
+   "combo_groups": [
+    "TEST Agresyon takibi"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47173.8,
+   "entry": 47173.8,
+   "stop": 47010.5,
+   "target": 47400,
+   "trigger_values": {
+    "entry_path": "onay",
+    "burst_bar": "13:15",
+    "burst_delta_btc": 555.3,
+    "burst_strength_x": 7.51,
+    "burst_move_pct": 0.339,
+    "burst_close": 47170,
+    "burst_origin": 47010.5,
+    "prior_4h_high": 47075,
+    "oi_chg_15m_pct_at_burst": 0.067,
+    "oi_chg_15m_pct_now": 0.128,
+    "confirm_bar": "13:20",
+    "confirm_close": 47176.9,
+    "confirm_delta_btc": 40.8,
+    "median_abs_delta_btc": 73.9,
+    "stop_pct": 0.346,
+    "fp_signal_1320": "PLAIN_MOM_5m long delta_z 4.31"
+   },
+   "mechanism": "Yeni pozisyonlu agresif alışlar defteri tüketiyor; onay barı patlama kapanışının üstünde kapandı.",
+   "evidence": {
+    "n": 6,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST LONG — TEST Agresyon takibi (T3, giriş yolu: onay)\nTüccar tipi: inisiyatif (13:15 5dk Δ +555.3 BTC = 7.5× medyan, fiyat +%0.34, satış duvarları yenildi)\nGiriş: 47173.8 (piyasa 13:25) | Stop: 47010.5 (patlama başlangıcı, %0.346) | Hedef: 47400 (gün yükseği VP seviyesi)\nR: brüt 1.39R, ücret 0.289R, net 1.1R\nTetikler: patlama barı 13:15 kapanış 47170 > önceki 4s tepe 47075 (4s aralık filtresi geçti); OI 15dk +%0.067 (şimdi +%0.128); oluşan barda agresyon devam etmedi (Δ +9.7 < 73.9) → onay beklendi; 13:20 onay barı kapanış 47176.9 > 47170, Δ +40.8 BTC; footprint PLAIN_MOM_5m long (delta_z 4.31).\nYakındaki duvarlar: ≥10× takipli duvar yok; orta: 47160.8 vadeli satış KIRILDI (41.6/44.6), 47221.7 spot satış TUTUYOR (24.5), 47125.3 vadeli alış BLÖF (51.4), 47087.5 vadeli alış BLÖF (39.6).\nMekanizma: Yeni pozisyonlu agresif alışlar defteri tüketiyor; onay barı patlama kapanışının üstünde kapandı.\nKanıt: T3 kapanmış test işlemleri 3/6 kazanç — veri birikiyor (n=6); TEST defteri toplam 13 kapanış, 4 kazanç, net −3.11R. +1R'de (47337.1) stop girişe çekilecek.\nNot: TEST defteri yalnız ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T13:21:24+03:00"
+ "updated_utc3": "2027-01-02T13:25:52+03:00"
 }
