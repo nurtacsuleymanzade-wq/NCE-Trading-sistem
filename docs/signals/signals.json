@@ -9803,7 +9803,45 @@
    "mechanism": "VAH üstünde kısa kabul, takip eden alım yok; fiyat değere döndü",
    "evidence": "veri birikiyor",
    "text_tr": "📡 Akış haberi — 14:51 (UTC+3) · bilgi, işlem değil\nFiyat 47118 · bugünkü değer alanının içinde (VAH 47175, POC 46937.5, VAL 46675); 4s VA 46900–47250, 4s POC 47137.5. 60dk: transitional (%68 kapanış değerde). Son 15 dk dar aralık 47109.7–47161.3.\n\n• Değer kenarı testi (B) sonucu — bugünkü VAH 47175 sondajı (14:23): KABUL (14:30 15dk kapanış 47201.7 VAH üstünde, eşik: 15dk kapanış seviyenin ötesinde). Ancak kabul sürmedi: 14:30 5dk vadeli Δ −38.6 BTC ile fiyat değere döndü, şu an VAH'ın %0.12 altında (hareket −%0.17). Mekanizma: kenarda kısa süre yeni katılımcı bulundu ama takip eden alım gelmedi. Kanıt: veri birikiyor.\n• Orta duvar (C), Oracle wall_forward 14:41–14:50 (±%0.5, ≥20 BTC):\n  – TUTUYOR vadeli alış 47109 (tepe 28.1 BTC ≈ $1.32M, işlem 0.05 BTC, yenileme yok; fiyata −%0.02). Tüccar tipi: belirsiz (14:45 5dk vadeli Δ −37 BTC, 2× medyan eşiğinin altında). Mekanizma: pasif alıcı seviyeyi savunuyor. Kanıt: TB-28 tutuyor %57 / kontrol %59 (n=14), anlamlı değil.\n  – BLÖF (vurulmadan çekildi): vadeli alış 47022.4 (45.4), 47024.8 (42.4), 47058.9 (37.3), 47065.8 (35.5), 47087.9 (34.9); vadeli satış 47228.6 (43.8); spot alış 47144.8 (21.2, fiyat geçince iptal). Kanıt: TB-28 blöf %53 / kontrol %34 (n=17), anlamlı değil.\n• Açık 🧪 TEST LONG (T3, giriş 47173.8, stop 47010.5, hedef 47400) sürüyor; 14:40'tan beri dip 47109.7, stop ve +1R (47337.1) görülmedi. Test işlemleri yalnızca ölçümdür, öneri değildir.\nKare (squeeze) radarı: long normal 52.2, short normal 63.8 · Balina: sinyal yok · Fonlama −%0.0027, OI 15dk −%0.032."
+  },
+  {
+   "id": "AKIS-20270102-1505",
+   "time_ms": 1798891530000,
+   "time_utc3": "2027-01-02T15:05+03:00",
+   "type": "wall_gone",
+   "label": "kirildi",
+   "gone_how": "yendi",
+   "side": "ask",
+   "tier": "orta",
+   "btc": 44.2,
+   "usd": 2083000,
+   "x_median": null,
+   "dist_pct": -0.015,
+   "traded_pct": 64.8,
+   "remaining_pct": null,
+   "refills": 0,
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar",
+   "combo_groups": [
+    "C"
+   ],
+   "trader_type": "belirsiz",
+   "price": 47122,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "ask_47128_9_kirildi_peak": 44.2,
+    "ask_47128_9_traded": 28.63,
+    "bid_47138_3_kirildi_peak": 23.2,
+    "bid_47138_3_traded": 15.81,
+    "close_15m_1500": 47157.2,
+    "fut_delta_5m_1455_btc": 28.1
+   },
+   "mechanism": "Agresif emirler iki taraftaki duvarları tüketiyor, yön seçilmedi",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 15:05 (UTC+3) · bilgi, işlem değil\nFiyat 47122 · bugünkü değer alanı genişledi: VAH 47325, POC 47162.5, VAL 46850. Fiyat değerin içinde, POC'un %0.09 altında; 60dk: accepting_value (değer içinde dengeli). 15:00 15dk kapanışı 47157.2 oldu, eski VAH 47175'in üstünde kapanış yok.\n\n• Orta duvar (C), Oracle wall_forward 14:51–15:04 (±%0.5, ≥20 BTC):\n  – KIRILDI vadeli satış 47128.9 (tepe 44.2 BTC ≈ $2.08M; 28.63 BTC işlem gördü, %65; yenileme yok; 15:03) ve vadeli alış 47138.3 (23.2 BTC; 15.81 işlem, %68; 15:01). İki yönde de kırılma var, fiyat 47113–47165 aralığında dönüyor. Tüccar tipi: belirsiz (14:55 5dk vadeli Δ +28.1 BTC, 2× medyan eşiğinin altında; son 5dk vadeli agresif alış 5.27M$ / satış 5.28M$). Mekanizma: agresif emirler iki taraftaki duvarları tüketiyor ama yön seçilmedi. Kanıt: TB-28 kırıldı %50 / kontrol %39 (n=12), anlamlı değil.\n  – BLÖF (vurulmadan çekildi): vadeli alış 47050 (50.5), 47028.1 (45.6), 47072 (42), 47089.7 (33.1), 47131.9 (32.2, fiyat geçince iptal), 47041 (32), 47120.2 (31.3), 47014.9 (30.7), 47013.9 (30.4), 47034.3 (29.5), 47032.7 (28.1); vadeli satış 47198.3 (44.2), 47208.2 (41), 47194 (40.2), 47242.7 (36.6), 47166.7 (21.7); spot alış 47165.3 (31.3), 47150.9 (28.3), 47158.5 (26.7), 47144.8 (25.5), 47151.5 (23.5). Kanıt: TB-28 blöf %53 / kontrol %34 (n=17), anlamlı değil.\n• Açık 🧪 TEST LONG (T3, giriş 47173.8, stop 47010.5, hedef 47400) sürüyor; stop ve +1R (47337.1) görülmedi. Test işlemleri yalnızca ölçümdür, öneri değildir.\nKare (squeeze) radarı: long normal 52.3, short normal 62.0 · Balina: sinyal yok · OI 15dk −%0.005."
   }
  ],
- "updated_utc3": "2027-01-02T14:51:20+03:00"
+ "updated_utc3": "2027-01-02T15:05:33+03:00"
 }
