@@ -7347,7 +7347,44 @@
    "mechanism": "Değer kenarında açık artırma ya yeni katılımcı bulur ya da fiyatı reddeder.",
    "evidence": "veri birikiyor",
    "text_tr": "(yukarıdaki Akış haberinin B maddesi)"
+  },
+  {
+   "id": "TEST-20270102-0319-T4-L",
+   "time_ms": 1798849182256,
+   "time_utc3": "2027-01-02T03:19:03+03:00",
+   "type": "trade_open",
+   "direction": "long",
+   "setup_name": "TEST Tükenme dönüşü",
+   "combo_groups": [
+    "TEST Tükenme dönüşü"
+   ],
+   "trader_type": "tukenme",
+   "price": 46895.6,
+   "entry": 46895.6,
+   "stop": 46645.7,
+   "target": 47762.5,
+   "trigger_values": {
+    "push_from": 47354,
+    "push_extreme": 46669,
+    "push_pct": -1.45,
+    "bar_0310_fut_delta_btc": -1528.3,
+    "bar_0315_forming_delta_btc": 42.7,
+    "fp_signal": "FP_EXHAUST_5m long 03:15 @46895.3",
+    "long_liq_60m_usd_0314": 1102427,
+    "long_liq_60m_usd_now": 583959,
+    "oi_chg_15m_pct": -0.063,
+    "level": "dünkü gün dibi 47000.6 altı / bugünkü VAL 46650 kenarı",
+    "stop_pct": 0.53
+   },
+   "mechanism": "İtici satıcıların yakıtı bitti, likidasyonlar söndü; fiyat değere dönmeye eğilimli.",
+   "evidence": {
+    "n": 1,
+    "level": "veri_birikiyor"
+   },
+   "book": "test",
+   "rules_v": "2027-01-02",
+   "text_tr": "🧪 TEST LONG — TEST Tükenme dönüşü (T4) · 03:19 (UTC+3)\nTrader tipi: tükenme (−%1.45 itişten sonra 03:15'te footprint satıcı tükenmesi FP_EXHAUST_5m; oluşan 5dk barda Δ +42.7 BTC'ye döndü; long likidasyon 60 dk $1.10M → $0.58M söndü).\nGiriş 46895.6 (piyasa) · Stop 46645.7 (itiş dibi 46669'un %0.05 altı; mesafe %0.53) · Hedef 47762.5 (4s POC, en yakın POC bu yönde)\nR: brüt 3.47R, ücret 0.19R, net 3.28R\nTetikler: itiş 47354 → 46669 (−%1.45 ≥%0.3), 03:10 barı Δ −1528.3 BTC, tükenme izi değer kenarında (bugünkü VAL 46650 / dünkü dip 47000.6 altı), OI 15dk −%0.063.\nYakındaki duvarlar: ≥10× takipli / ≥5× defter duvarı yok (defter ≤2.8×); Oracle 03:17: vadeli alış 46819.8 36.8 BTC tutuyor, spot alış 46899.1 15.5 BTC tutuyor, vadeli satış 46996 41.5 BTC blöf.\nMekanizma: itici tarafın (satıcıların) yakıtı bitti, likidasyonlar söndü; fiyat değere geri dönmeye eğilimli.\nKanıt: veri birikiyor (T4 kapanmış n=1, 0 kazanç). Not: 03:10 satış patlaması için T3 SHORT izlemesi vardı (giriş yolu 'devam' tutmadı: oluşan barda Δ ters yönde); TEST defterinde ters yönlü eş zamanlı işlem kuralı gereği T3 SHORT artık açılmayacak.\nTest işlemleri yalnızca ölçüm içindir, ana kurallardan gevşektir, tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T03:14:38+03:00"
+ "updated_utc3": "2027-01-02T03:19:43+03:00"
 }
