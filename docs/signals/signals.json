@@ -11370,7 +11370,45 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (21:17, bilgi — işlem değil)\n• A Agresyon patlaması LONG (S2): son 5dk vadeli Δ +265 BTC (~$12.6M) = 24s medyanın 3.63× (eşik 2×), fiyat +%0.31; 15dk: 47193→47454 +%0.55, Δ +244 BTC (eşik %0.30). Önü ince (LVN/boşluk), değer alanı dışı. OI 15dk −%0.29, short liq 60dk $1.20M → büyük ölçüde short kapatma. Trader tipi: inisiyatif (Δ ≥2× medyan, +%0.31, satış duvarları kırıldı). Hedefler (TB-35 OOS, 60dk, S2|ince): sıradaki VP/gün yükseği 47555 — %34.2 (n=73, kontrol %32.0, zayıf; mesafe uyarısı: şimdi %0.04, geçmiş medyan %0.50 — zaten değdi); +%0.25 47654 — %41.6 (n=77, kontrol %44.9, kanıt yok); +%0.5 47773 — %27.3 (n=77, kontrol %25.2, zayıf). TB-35 notu: fiyat aynı mesafeye ters yönde de yaklaşık aynı sıklıkta gitti (HVN %36.8 vs ters %38.9), tüm gruplar %0.10 ücret sonrası net negatif; güç yön değil, aralık genişlemesini ölçer — kanıt en iyi ihtimalle zayıf.\n• B Değer kenarı testi: 4s VAH 47450 üstüne %0.23 sonda (fiyat 47559), gün yükseği 47555 de aşıldı (1dk tepe 47566.7); sonda sırasında Δ pozitif, OI 15dk −%0.29. Sonuç (kabul/red) sonraki çalıştırmalarda. Mekanizma: değer kenarında müzayede ya yeni katılımcı bulur (kabul) ya fiyatı reddeder. Kanıt: veri birikiyor.\n• B sonuç (20:48 sondası, 4s VAH 47050): 21:00 15dk kapanışı 47193 → KABUL; ref 47098.2 → 21:16 47559 (+%0.98).\n• C Orta duvarlar (Oracle wall_forward, 20:58–21:15): vadeli satış 47353 (22.4 BTC, 18.9 işlem), 47399.9 (43.1, 14.0 işlem), 47402 (29.6, 34.1 işlem), 47409.2 (39.8, 12.4 işlem) KIRILDI · inisiyatif; spot satış 47334.5/47405.2/47408.3/47428.2 kırıldı. Vadeli satış 47292.1 (47.2), 47319.2 (40.9), 47449.1 (47.5) ve spot satış 47367.8 (23.7) BLÖF (çekildi); vadeli alış 47338 (81.6) ve 47155.3 (41.3) BLÖF. Vadeli alış 47183.5 (24.5 BTC, 11 dolum) ve 47241 (28.1) TUTUYOR. Mekanizma: satış tarafı savunması agresif alıma karşı çekildi ya da yendi. Kanıt (TB-28): kırıldı %50 vs %39 n=12, blöf %53 vs %34 n=17, tutuyor %57 vs %59 n=14 — hiçbiri anlamlı değil.\n• D Sıkışma radarı: normal (long 50.9, short 42.9) — değişiklik yok.\nBalina akışı: sinyal yok."
+  },
+  {
+   "id": "TEST-20270102-2105-T1-L-CLOSE",
+   "time_ms": 1798913960355,
+   "time_utc3": "2027-01-02T21:19+03:00",
+   "type": "trade_close",
+   "book": "test",
+   "ref_id": "TEST-20270102-2105-T1-L",
+   "direction": "long",
+   "setup_name": "TEST Tek kapanış kabulü",
+   "combo_groups": [
+    "TEST Tek kapanış kabulü"
+   ],
+   "trader_type": "inisiyatif",
+   "price": 47531.7,
+   "entry": 47261.1,
+   "stop": 47261.1,
+   "target": 47575,
+   "result": "win",
+   "pnl_pct": 0.664,
+   "trigger_values": {
+    "high_1m_2116": 47700,
+    "exit": 47575,
+    "gross_R": 2.21,
+    "fee_R": 0.333,
+    "net_R": 1.88,
+    "test_total_R": -1.21,
+    "test_closed_n": 18,
+    "test_wins": 7,
+    "t1_n": 4,
+    "t1_wins": 2
+   },
+   "mechanism": "Müzayede 4s değer kenarının üstünde fiyatı kabul etti; short kapatmalarıyla fiyat gün yükseğini aştı.",
+   "evidence": {
+    "n": 4,
+    "level": "veri_birikiyor"
+   },
+   "text_tr": "🧪 TEST — İŞLEM KAPANDI ✅ HEDEF\nTEST-20270102-2105-T1-L · TEST Tek kapanış kabulü · LONG · trader tipi: inisiyatif\nGiriş 47261.1 → çıkış 47575 (hedef; 21:16'da 1dk tepe 47700). Stop başabaştaydı (47261.1).\nSonuç: brüt +2.21R, ücret −0.33R → net +1.88R (+%0.66).\nTEST defteri toplamı: −1.21R net (18 kapalı işlem, 7 kazanç).\nTEST Tek kapanış kabulü kaydı: 4 işlemde 2 kazanç.\nYakındaki duvarlar: Oracle 21:16–21:18: vadeli alış 47538.8 (30.2 BTC, 114.7 işlem) kırıldı, spot alış 47592.5 (12.8) kırıldı; vadeli alış 47555 (53.7), 47520.3 (25.4), 47446 (83.7) blöf; vadeli satış 47692.4 (76.4) blöf. ≥10× takipli duvar yok.\nKanıt: veri birikiyor (n=4); kontrol için tüm kapalı test işlemlerinin kazanç payı 7/18. Test işlemleri yalnızca ölçümdür, ana kurallardan gevşektir, öneri değildir."
   }
  ],
- "updated_utc3": "2027-01-02T21:16:54+03:00"
+ "updated_utc3": "2027-01-02T21:19:21+03:00"
 }
