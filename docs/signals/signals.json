@@ -8469,7 +8469,50 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (08:33 UTC+3) — bilgi amaçlıdır, işlem sinyali değildir\nFiyat 46833.6 · günlük VAL 46850 · HVN 46837.5 · 4s VAL 47050 · POC 47162.5 · gün dibi 46375 · OI 15dk −%0.28 · long likidasyon 60dk $515k (08:21'de $162k)\n\n• A Agresyon patlaması · SHORT · S3: 08:25 5dk barında vadeli Δ −585 BTC (~$27.4M), fiyat 46952 → 46853.2 (−%0.21). Kayan 5dk ölçümde Δ −620.9 BTC, 24s medyanın 9.33 katı, −%0.40 (08:28). Önde ince hacim profili (LVN/boşluk) var. Trader tipi: inisiyatif; alış duvarları yendi. OI düşüyor: hareketi yeni short'lardan çok long tasfiyesi taşıyor.\n  Hedefler (TB-35, Kas–Ara OOS, 60dk içinde ulaşma):\n  – +%0.25 yönünde 46672.9: %51.5 vs kontrol %47.8, n=103, zayıf (ters yöne ulaşma %64.1)\n  – Sıradaki VP seviyesi / gün dibi 46375.3: %25.3 vs %26.8, n=83, kanıt yok. Uyarı: mevcut mesafe %0.89, bu kovanın geçmiş medyanı %0.30.\n  TB-35 notu: fiyat aynı mesafeye ters yönde de neredeyse aynı sıklıkta ulaştı (tüm patlamalar, sonraki HVN: %36.8 vs ters yön %38.9) ve her grup 0.10% ücret sonrası net negatifti. Patlama gücü yön değil, aralık genişlemesi ölçüyor; kanıt en iyi ihtimalle zayıf.\n  Mekanizma: agresif piyasa emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.\n• B Değer kenarı testi: günlük VAL 46850 aşağı yoklandı, dip 46709 (−%0.30 öte). 08:15–08:30 15dk mumu 46853.2'de, seviyenin hemen üstünde kapandı; fiyat yine 46850'nin altında. Sonuç (kabul/red) sonraki çalışmada. Kanıt: veri birikiyor.\n• A takibi (07:45 SHORT @47005.9): iki hedefe de 60dk içinde ulaşıldı (46902.2 ✓, 46784.6 ✓; dip 46709).\n• C KIRILDI (satıcılar yedi · inisiyatif): vadeli alış 46849 (63.1 BTC, 212.5 işlendi), 46900 (61.4 BTC, 123 işlendi), 46750.7 (38.2 BTC, 139.6 işlendi, 08:32), 46888 (50 BTC, 17.2 işlendi) ve 46853.9 (27.8 BTC, 16.5 işlendi). Kanıt: TB-28 kırıldı %50 vs %39 (n=12, anlamlı değil).\n• C EMİLİM · responsif: vadeli satış 47027.6 (43 BTC, 11 BTC işlendi, 1 refill, 08:32). Tepki alımları burada emildi. Kanıt: TB-28 emilim %50 vs %37 (n=2).\n• C TUTUYOR: spot alış 46697.3 (22.5 BTC), fiyattan −%0.29.\n• C BLÖF (çekildi): vadeli satış 46942.2 (38.2), 46831.1 (33.9), 46846.6 (33.2), 46929.9 (32.8); vadeli alış 46818.8 (34.1), 46794.6 (36.4). Kanıt: TB-28 blöf %53 vs %34 (n=17)."
+  },
+  {
+   "id": "TEST-20270102-0838-T4-L",
+   "time_ms": 1798868336655,
+   "time_utc3": "2027-01-02T08:38:00+03:00",
+   "type": "trade_open",
+   "book": "test",
+   "direction": "long",
+   "setup_name": "TEST Tükenme dönüşü",
+   "combo_groups": [
+    "TEST Tükenme dönüşü"
+   ],
+   "trader_type": "tukenme",
+   "price": 46804.1,
+   "entry": 46804.1,
+   "stop": 46663.7,
+   "target": 47162.5,
+   "trigger_values": {
+    "push_high": 47095.1,
+    "push_extreme_low": 46709,
+    "push_pct": -0.82,
+    "fut_aggr_sell_last5m_musd": 12.21,
+    "fut_aggr_sell_push_5m_musd": 59.07,
+    "sell_ratio_vs_push": 0.21,
+    "long_liq_60m_usd_now": 472558,
+    "long_liq_60m_usd_peak": 514625,
+    "delta_5m_0830_btc": -76.2,
+    "delta_5m_0825_btc": -585,
+    "val_today": 46825,
+    "hvn": 46837.5,
+    "oi_chg_15m_pct": -0.217,
+    "fp_exhaust_0830_px": 46853.2,
+    "stop_pct": 0.3,
+    "structural_stop": 46685.6,
+    "poc_today": 47162.5
+   },
+   "mechanism": "İtkiyi yapan satıcıların yakıtı bitti (satış hacmi ve long likidasyonları sönümlendi), fiyat değere dönüyor.",
+   "evidence": {
+    "n": 2,
+    "level": "veri_birikiyor"
+   },
+   "rules_v": "2027-01-02",
+   "text_tr": "🧪 TEST LONG — TEST Tükenme dönüşü (T4)\nTrader tipi: tükenme\nGiriş 46804.1 (piyasa) · Stop 46663.7 · Hedef 47162.5 (POC)\nR: brüt 2.55R, ücret 0.33R, ücret sonrası net 2.22R\nTetikleyiciler:\n– 47095.1'den 46709'a itki (−%0.82)\n– Son 5dk agresif vadeli satış $12.2M; itkideki 5dk $59.1M idi, yani %21 (eşik ≤%50)\n– Long likidasyon 60dk $515k → $473k (sönümleniyor)\n– 08:30 FP_EXHAUST long; 5dk Δ −585 → −76 BTC\n– Fiyat günlük VAL 46825 / HVN 46837.5 kenarında; OI 15dk −%0.22\nStop: dip 46709'un %0.05 altı (46685.6) hesaplandı, kural gereği min %0.30 stop için 46663.7'ye genişletildi.\nYakındaki duvarlar: ≥10× takipli duvar yok. 46838.8 vadeli satış tutuyor (28.8 BTC), 46818.6 vadeli alış kırıldı, 46697.3 spot alış tutuyor (22.5 BTC).\nMekanizma: İtkiyi yapan satıcıların yakıtı bitti (satış hacmi ve long likidasyonları sönümlendi), fiyat değere dönüyor.\nKanıt: veri birikiyor (n=2; T4'te kapanan 2 test işlemi, 0 kazanç).\nNot: TEST defteri yalnızca ölçüm içindir, ana kurallardan gevşektir ve tavsiye değildir."
   }
  ],
- "updated_utc3": "2027-01-02T08:33:55+03:00"
+ "updated_utc3": "2027-01-02T08:38:58+03:00"
 }
