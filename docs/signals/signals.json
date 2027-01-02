@@ -8431,7 +8431,45 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (08:21 UTC+3) — bilgi amaçlıdır, işlem sinyali değildir\nFiyat 46960.1 · 4s VAL 47100 (değerin altında) · günlük HVN 47012.5 · günlük VAL 46850 · POC 47162.5 · OI 15dk −%0.03\n\n• Bağlam: 08:16'da 47050'deki 475.6 BTC'lik alış duvarı çekildi (blöf). Ardından fiyat 47095.1 tepesinden 46960'a indi (−%0.29). Barlar henüz patlama eşiğinde değil: 08:15 Δ +41.1 BTC, 08:20 barı oluşuyor.\n• C BLÖF (çekildi): vadeli satış 47042 (63 BTC); vadeli alış 46943.4 (47.4), 47022.9 (45.8; fiyat geçince iptal) ve 47012.5 (46.3; 9.2 işlendi, iptal); spot alış 47015.5 (25.2); spot satış 47067.3 (24.3), 47022.2 (20.7) ve 47110 (20.3). Kanıt: TB-28 blöf %53, kontrol %34 (n=17, anlamlı değil).\n• C TUTUYOR: vadeli alış 46951.5 (27.6 BTC, 3 refill, 08:18). Fiyattan −%0.02 uzakta ve şu an test ediliyor. Mekanizma: pasif alıcı seviyede emrini yeniliyor. Kanıt: TB-28 tutuyor %57, kontrol %59 (n=14, anlamlı değil).\nTrader tipi: belirsiz (5dk Δ 2× medyan ve %0.15 eşiklerinin altında).\nMekanizma: her iki taraftaki büyük emirler de fiyat yaklaşınca çekiliyor; savunma zayıf, fiyat kısa vadede değerin altında serbestçe dolaşıyor."
+  },
+  {
+   "id": "AKIS-20270102-0833",
+   "time_ms": 1798868034106,
+   "time_utc3": "2027-01-02T08:33:00+03:00",
+   "type": "aggression",
+   "direction": "short",
+   "setup_name": "Akış haberi A",
+   "combo_groups": [],
+   "trader_type": "inisiyatif",
+   "price": 46833.6,
+   "entry": null,
+   "stop": null,
+   "target": 46672.9,
+   "trigger_values": {
+    "delta_5m_0825_btc": -585,
+    "move_5m_0825_pct": -0.21,
+    "rolling_delta_btc": -620.9,
+    "strength_mult": 9.33,
+    "bucket_S3": 3,
+    "target_plus025": 46672.9,
+    "target_plus025_hit": 0.515,
+    "target_vp_daylow": 46375.3,
+    "target_vp_hit": 0.253,
+    "oi_chg_15m_pct": -0.284,
+    "long_liq_60m_usd": 514625,
+    "val_today": 46850,
+    "probe_low": 46709,
+    "close_15m_0815": 46853.2
+   },
+   "mechanism": "Agresif piyasa emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.",
+   "evidence": {
+    "hit_rate": 0.515,
+    "n": 103,
+    "control": 0.478,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (08:33 UTC+3) — bilgi amaçlıdır, işlem sinyali değildir\nFiyat 46833.6 · günlük VAL 46850 · HVN 46837.5 · 4s VAL 47050 · POC 47162.5 · gün dibi 46375 · OI 15dk −%0.28 · long likidasyon 60dk $515k (08:21'de $162k)\n\n• A Agresyon patlaması · SHORT · S3: 08:25 5dk barında vadeli Δ −585 BTC (~$27.4M), fiyat 46952 → 46853.2 (−%0.21). Kayan 5dk ölçümde Δ −620.9 BTC, 24s medyanın 9.33 katı, −%0.40 (08:28). Önde ince hacim profili (LVN/boşluk) var. Trader tipi: inisiyatif; alış duvarları yendi. OI düşüyor: hareketi yeni short'lardan çok long tasfiyesi taşıyor.\n  Hedefler (TB-35, Kas–Ara OOS, 60dk içinde ulaşma):\n  – +%0.25 yönünde 46672.9: %51.5 vs kontrol %47.8, n=103, zayıf (ters yöne ulaşma %64.1)\n  – Sıradaki VP seviyesi / gün dibi 46375.3: %25.3 vs %26.8, n=83, kanıt yok. Uyarı: mevcut mesafe %0.89, bu kovanın geçmiş medyanı %0.30.\n  TB-35 notu: fiyat aynı mesafeye ters yönde de neredeyse aynı sıklıkta ulaştı (tüm patlamalar, sonraki HVN: %36.8 vs ters yön %38.9) ve her grup 0.10% ücret sonrası net negatifti. Patlama gücü yön değil, aralık genişlemesi ölçüyor; kanıt en iyi ihtimalle zayıf.\n  Mekanizma: agresif piyasa emirleri defteri pasif emirlerin dolduramayacağı hızda tüketti.\n• B Değer kenarı testi: günlük VAL 46850 aşağı yoklandı, dip 46709 (−%0.30 öte). 08:15–08:30 15dk mumu 46853.2'de, seviyenin hemen üstünde kapandı; fiyat yine 46850'nin altında. Sonuç (kabul/red) sonraki çalışmada. Kanıt: veri birikiyor.\n• A takibi (07:45 SHORT @47005.9): iki hedefe de 60dk içinde ulaşıldı (46902.2 ✓, 46784.6 ✓; dip 46709).\n• C KIRILDI (satıcılar yedi · inisiyatif): vadeli alış 46849 (63.1 BTC, 212.5 işlendi), 46900 (61.4 BTC, 123 işlendi), 46750.7 (38.2 BTC, 139.6 işlendi, 08:32), 46888 (50 BTC, 17.2 işlendi) ve 46853.9 (27.8 BTC, 16.5 işlendi). Kanıt: TB-28 kırıldı %50 vs %39 (n=12, anlamlı değil).\n• C EMİLİM · responsif: vadeli satış 47027.6 (43 BTC, 11 BTC işlendi, 1 refill, 08:32). Tepki alımları burada emildi. Kanıt: TB-28 emilim %50 vs %37 (n=2).\n• C TUTUYOR: spot alış 46697.3 (22.5 BTC), fiyattan −%0.29.\n• C BLÖF (çekildi): vadeli satış 46942.2 (38.2), 46831.1 (33.9), 46846.6 (33.2), 46929.9 (32.8); vadeli alış 46818.8 (34.1), 46794.6 (36.4). Kanıt: TB-28 blöf %53 vs %34 (n=17)."
   }
  ],
- "updated_utc3": "2027-01-02T08:22:02+03:00"
+ "updated_utc3": "2027-01-02T08:33:55+03:00"
 }
