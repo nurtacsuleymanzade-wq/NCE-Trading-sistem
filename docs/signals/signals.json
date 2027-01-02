@@ -8718,7 +8718,46 @@
     "level": "zayif"
    },
    "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 09:14\n• C Orta duvarlar (Oracle, 09:05–09:14):\n  – Vadeli SATIŞ kırıldı: 46884 (52.9 BTC, işlenen 26.5), 46964.5 (28.4; işlenen 47.7), 46980 (22.9; işlenen 36.4), 46999.9 (36.0; işlenen 66.1); spot satış 46949.4 (10.8) kırıldı\n  – Vadeli SATIŞ blöf: 46940 (44.2), 46952.4 (40.6), 46959.2 (45.6), 47030.8 (46.8), 47040.2 (46.1)\n  – Vadeli ALIŞ blöf: 46886.7 (35.8), 46918 (39.7), 46941.3 (29.9)\n  – Vadeli ALIŞ 46793.1 (26.2 BTC) tutuyor, 11 yenileme (responsif)\n  Fiyat 46855 (09:10 dip) → 47006 (+%0.32); oluşan 5dk bar Δ +141 BTC; OI 15dk −%0.048; short liq 60dk $116k → $208k.\n  Trader tipi: inisiyatif adayı (satış duvarları yendi, OI düşüyor → short kapanışı ağırlıklı, 5dk bar kapanmadı).\n  Mekanizma: agresif alıcılar satış limitlerini yiyor, short pozisyonlar kapanıyor; fiyat 4s değer alanına (VAL 46925) geri girdi.\n  Kanıt: TB-28 kırıldı %50 vs %39 (n=12), blöf %53 vs %34 (n=17), tutuyor %57 vs %59 (n=14) — anlamlı değil.\n• Bağlam: fiyat günlük VAL 46825 ve 4s VAL 46925 üstünde; önde 47030–47038 tepeleri, günlük POC 47162.5, 4s POC 47287.5. Short squeeze 68.8 \"yaklaşıyor\" (değişmedi)."
+  },
+  {
+   "id": "AKIS-20270102-0928",
+   "time_ms": 1798871330000,
+   "time_utc3": "2027-01-02T09:28:50+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi C",
+   "combo_groups": [],
+   "trader_type": "responsif",
+   "price": 47001,
+   "label": "tutuyor",
+   "side": "ask",
+   "btc": 33.1,
+   "usd": 1556000,
+   "x_median": null,
+   "dist_pct": 0.013,
+   "traded_pct": 10.5,
+   "remaining_pct": null,
+   "refills": 1,
+   "tier": "orta",
+   "trigger_values": {
+    "ask_47006_peak_btc": 33.1,
+    "ask_47006_traded_btc": 3.46,
+    "ask_46993_traded_btc": 22.92,
+    "ask_46999_traded_btc": 20.48,
+    "bluff_ask_46973_btc": 75.1,
+    "bluff_bid_46814_btc": 65.4,
+    "oi_chg_15m_pct": -0.107,
+    "a_short_0825_1h_pct": 0.32
+   },
+   "mechanism": "Büyük limitler yaklaşınca çekiliyor; 47007 satış duvarı yenilenerek tepeyi savunuyor.",
+   "evidence": {
+    "hit_rate": 0.57,
+    "n": 14,
+    "control": 0.59,
+    "level": "zayif"
+   },
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) — 09:28\n• C Orta duvarlar (Oracle, 09:16–09:28):\n  – Vadeli SATIŞ kırıldı: 46993.7 (20.9 BTC; işlenen 22.9), 46999.9 (21.4; işlenen 20.5); spot satış 46980.2 kırıldı\n  – Vadeli ALIŞ kırıldı: 46975.4 (21.9), 46989.3 (33.9) — 09:17 geri çekilmede\n  – Vadeli SATIŞ blöf: 46973.9 (75.1), 47002.4 (30.6), 47018.9 (26.3), 47025 (35.7), 47025.1 (60.6), 47038.9 (38.8), 47041.3 (48.7); spot satış 47135.1 (20.2) blöf\n  – Vadeli ALIŞ blöf: 46814.8 (65.4), 46878.7 (28.8), 46904.8 (37.3)\n  – Tutuyor: 47006.9 vadeli SATIŞ 33.1 BTC (işlenen 3.5, 1 yenileme — responsif); spot alışlar 46854.9 (7 yenileme), 46973, 46992.9\n  Trader tipi: responsif (47000–47040 bandında satış limitleri fiyatı tutuyor; büyük emirler fiyat yaklaşınca çekiliyor).\n  Mekanizma: her iki tarafta büyük limitler yaklaşınca çekiliyor; 47007'deki satış duvarı yenileniyor ve 47038 tepesini savunuyor.\n  Kanıt: TB-28 tutuyor %57 vs %59 (n=14), kırıldı %50 vs %39 (n=12), blöf %53 vs %34 (n=17) — anlamlı değil.\n• A takibi — 08:25 SHORT patlaması (1 saat): fiyat 46853 → 47001 (+%0.32, ters yönde); +%0.25 hedefi 46672.9 ve VP/gün dibi 46375.3 ulaşılmadı (en düşük 46709). TB-35 uyarısıyla uyumlu: güç yönü değil aralığı ölçer.\n• Bağlam: fiyat 47001, 4s POC 46987.5 (4s VAL 46750–VAH 47200) üstünde; günlük POC 47162.5. OI 15dk −%0.107, 60dk short liq $177k > long liq $80k. Short squeeze 69 \"yaklaşıyor\" (değişmedi)."
   }
  ],
- "updated_utc3": "2027-01-02T09:15:16+03:00"
+ "updated_utc3": "2027-01-02T09:29:12+03:00"
 }
