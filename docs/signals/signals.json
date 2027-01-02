@@ -9028,7 +9028,46 @@
    "refills": 0,
    "tier": "buyuk",
    "text_tr": "🧱 Duvar KIRILDI · inisiyatif: 46800 vadeli ALIŞ 143.7 BTC (≈$6.7M), işlenen 127.3 BTC (%89), kalan ~%0, refill yok; fiyat 46804 (seviyede). Mekanizma: agresif satıcılar alış duvarını yedi. Kanıt: TB-28 kırıldı %50 vs kontrol %39 (n=12), anlamlı değil. Bilgi amaçlı."
+  },
+  {
+   "id": "AKIS-20270102-1048",
+   "time_ms": 1798876161323,
+   "time_utc3": "2027-01-02T10:48:40+03:00",
+   "type": "wall_gone",
+   "direction": null,
+   "setup_name": "Akış haberi C: Orta duvar",
+   "combo_groups": [],
+   "trader_type": "belirsiz",
+   "price": 46817.1,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "kirildi",
+   "side": "bid",
+   "btc": 21.8,
+   "usd": 1020563,
+   "x_median": null,
+   "dist_pct": -0.005,
+   "traded_pct": 238,
+   "remaining_pct": 0,
+   "refills": 0,
+   "tier": "orta",
+   "gone_how": "yendi",
+   "trigger_values": {
+    "vadeli_satış_46848.0_kırıldı_btc": 32.6,
+    "spot_alış_46830.4_kırıldı_btc": 22.1,
+    "vadeli_satış_47008.6_tutuyor_btc": 23,
+    "vadeli_satış_46916.2_blöf_btc": 40.9,
+    "vadeli_satış_46888.6_blöf_btc": 28.5,
+    "vadeli_satış_46882.3_kırıldı_btc": 28.7,
+    "vadeli_satış_46943.9_blöf_btc": 34.8,
+    "vadeli_alış_46734.5_blöf_btc": 43.3,
+    "vadeli_alış_46814.8_kırıldı_btc": 21.8
+   },
+   "mechanism": "Orta duvarların sonucu: kırılanlar agresif akışla yendi, blöfler vurulmadan çekildi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (10:48, BTCUSDT 46817.1) — bilgi amaçlı, işlem/tavsiye değil\nEşik: ±%0.5 içinde ≥20 BTC orta duvar + Oracle wall_forward etiketi. Tüccar tipi: belirsiz (son 5dk vadeli Δ −21.3 BTC, <2× medyan).\n• 10:38–10:41 Orta duvar KIRILDI · belirsiz — 46848.0 vadeli satış, 32.6 BTC (~1.53M$), işlenen 12.4 BTC, fiyata uzaklık +0.07%. Mekanizma: agresif emirler seviyeyi yedi, pasif taraf yenilemedi. Kanıt: TB-28: %50 vs kontrol %39, n=12 (anlamlı değil).\n• 10:38–10:41 Orta duvar KIRILDI · belirsiz — 46830.4 spot alış, 22.1 BTC (~1.03M$), işlenen 21.1 BTC, fiyata uzaklık +0.03%. Mekanizma: agresif emirler seviyeyi yedi, pasif taraf yenilemedi. Kanıt: TB-28: %50 vs kontrol %39, n=12 (anlamlı değil).\n• 10:42 Orta duvar TUTUYOR · belirsiz — 47008.6 vadeli satış, 23 BTC (~1.08M$), işlenen 0 BTC, fiyata uzaklık +0.41%, 9 yenileme. Mekanizma: pasif emir defalarca yenilenerek seviyeyi savunuyor. Kanıt: TB-28: %57 vs kontrol %59, n=14 (anlamlı değil).\n• 10:43 Orta duvar BLÖF · belirsiz — 46916.2 vadeli satış, 40.9 BTC (~1.92M$), işlenen 0 BTC, fiyata uzaklık +0.21%. Mekanizma: emir kimse vurmadan çekildi (niyet değil, iz). Kanıt: TB-28: %53 vs kontrol %34, n=17 (anlamlı değil).\n• 10:43 Orta duvar BLÖF · belirsiz — 46888.6 vadeli satış, 28.5 BTC (~1.34M$), işlenen 0 BTC, fiyata uzaklık +0.15%. Mekanizma: emir kimse vurmadan çekildi (niyet değil, iz). Kanıt: TB-28: %53 vs kontrol %34, n=17 (anlamlı değil).\n• 10:44 Orta duvar KIRILDI · belirsiz — 46882.3 vadeli satış, 28.7 BTC (~1.35M$), işlenen 11.88 BTC, fiyata uzaklık +0.14%. Mekanizma: agresif emirler seviyeyi yedi, pasif taraf yenilemedi. Kanıt: TB-28: %50 vs kontrol %39, n=12 (anlamlı değil).\n• 10:45 Orta duvar BLÖF · belirsiz — 46943.9 vadeli satış, 34.8 BTC (~1.63M$), işlenen 0 BTC, fiyata uzaklık +0.27%. Mekanizma: emir kimse vurmadan çekildi (niyet değil, iz). Kanıt: TB-28: %53 vs kontrol %34, n=17 (anlamlı değil).\n• 10:47 Orta duvar BLÖF · belirsiz — 46734.5 vadeli alış, 43.3 BTC (~2.02M$), işlenen 0 BTC, fiyata uzaklık -0.18%. Mekanizma: emir kimse vurmadan çekildi (niyet değil, iz). Kanıt: TB-28: %53 vs kontrol %34, n=17 (anlamlı değil).\n• 10:47 Orta duvar KIRILDI · belirsiz — 46814.8 vadeli alış, 21.8 BTC (~1.02M$), işlenen 51.91 BTC, fiyata uzaklık -0.00%. Mekanizma: agresif emirler seviyeyi yedi, pasif taraf yenilemedi. Kanıt: TB-28: %50 vs kontrol %39, n=12 (anlamlı değil).\nÖzet: 46880–46945 arası satış duvarları çekildi/kırıldı, ama 46814.8 ve 46830 alışları da yendi; fiyat 4s VAL 46775 üstünde, değer içinde (POC 46937.5). OI 15dk −%0.10, fonlama +%0.0004, squeeze normal (short 61.3 / long 54.7)."
   }
  ],
- "updated_utc3": "2027-01-02T10:37:19+03:00"
+ "updated_utc3": "2027-01-02T10:49:22+03:00"
 }
