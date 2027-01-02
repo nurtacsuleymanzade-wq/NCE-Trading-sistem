@@ -11100,7 +11100,43 @@
     "level": "zayif"
    },
    "text_tr": "🧱 Takipli duvar sonucu: BLÖF (çekildi)\nAlış duvarı 46790 · ~387–390 BTC (~$18.3M) · 14.5× medyan · büyük\nİlk görülme 20:08 (fiyatın %0.21 altında); 20:16'da yok. İşlem gören %0, kalan %0, dolum 0; fiyat seviyeye hiç değmedi.\nFiyat tepkisi: 46899.9 → 46921.8 (+%0.05), fiyat şu an %0.28 yukarıda.\nNeden: emir kimse vurmadan kaldırıldı; gerçek savunma değil, gösterge iz.\nKanıt: TB-28 blöf %53 vs kontrol %34 (n=17, anlamlı değil)."
+  },
+  {
+   "id": "AKIS-20270102-2022",
+   "time_ms": 1798910522248,
+   "time_utc3": "2027-01-02T20:22+03:00",
+   "type": "wall_new",
+   "direction": null,
+   "setup_name": "Akış haberi",
+   "combo_groups": [
+    "C",
+    "D"
+   ],
+   "trader_type": "belirsiz",
+   "price": 46958.2,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "label": "yeni",
+   "side": "bid",
+   "btc": null,
+   "usd": null,
+   "x_median": null,
+   "dist_pct": null,
+   "traded_pct": null,
+   "remaining_pct": null,
+   "refills": 0,
+   "tier": "orta",
+   "trigger_values": {
+    "broken_count": 7,
+    "bluff_count": 7,
+    "delta_5m_last3": 108.4,
+    "oi_15m_pct": 0.041
+   },
+   "mechanism": "Kalıcı pasif savunma yok; duvarlar yeniyor ya da çekiliyor.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi (bilgi, işlem değil) · 20:22\n• C · Orta duvarlar (Oracle wall_forward, 20:10–20:21, ≥20 BTC, vadeli):\n  – Kırıldı (yendi, inisiyatif): satış 46950 (62.2 BTC, işlem 141.8), 46985.1 (57.4, işlem 92.6), 46973.9 (39.2, işlem 38.2) – yukarı agresyonda satış tarafı yenildi; sonra alış 46985 (32.0, işlem 46.6), 46996.2 (26.4), 46971.3 (35.5), 46976.2 (27.0) kırıldı – 47000 üstünden geri çekilirken alışlar yenildi.\n  – Blöf (çekildi, işlem yok/az): alış 46958.2 (47.7), 46816.2 (46.6), 46886.5 (44.3), 46893 (39.6), 46851.1 (36.2), 46809.5 (34.3), 46937.4 (30.4).\n  – Takipli büyük alış duvarı 46790 (~387 BTC, 14.5×) 20:16'da blöf (ayrı bildirildi).\n  Neden: seviyelerde kalıcı pasif savunma yok; her iki tarafta da duvarlar ya yeniyor ya çekiliyor, fiyat POC çevresinde dönüyor.\n  Kanıt: TB-28 (kırıldı %50 vs kontrol %39 n=12, blöf %53 vs %34 n=17 – anlamlı değil).\n• D · Squeeze radarı normal (long 52.2, short 49.8).\nBağlam: fiyat 46958 = bugünkü POC 46962.5; 20:13 tepe 47029.8, 20:18 alt tepe 47015.2. 5dk Δ azalıyor (+213 → +171 → +108 BTC), OI 15dk +%0.04. 4s VAH 47100 ve bugünkü VAH 47175 yukarıda."
   }
  ],
- "updated_utc3": "2027-01-02T20:17:01+03:00"
+ "updated_utc3": "2027-01-02T20:22:03+03:00"
 }
