@@ -7496,7 +7496,38 @@
    "mechanism": "Kenar yeni katılımcı bulamadı, fiyat değere döndü.",
    "evidence": "veri birikiyor",
    "text_tr": ""
+  },
+  {
+   "id": "AKIS-20270102-0344",
+   "time_ms": 1798850699058,
+   "time_utc3": "2027-01-02T03:44:21+03:00",
+   "type": "aggression",
+   "direction": "long",
+   "setup_name": "Akış haberi A · Agresyon patlaması",
+   "combo_groups": [
+    "Balina emilimi"
+   ],
+   "trader_type": "responsif",
+   "price": 46603.9,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "trigger_values": {
+    "bar_0330_fut_delta_btc": 174.1,
+    "median_abs_delta_btc": 55,
+    "delta_mult": 3.2,
+    "bar_0330_move_pct": 0.15,
+    "bar_0335_delta_btc": -284.6,
+    "bar_0340_delta_btc": -95.2,
+    "oracle_bluff_bid_px": 46635.3,
+    "oracle_bluff_bid_btc": 247.9,
+    "whale_spot_L_z_1h": -3.14,
+    "whale_spot_L_net_1h_musd": -28.98
+   },
+   "mechanism": "Dipte agresif alışlar defteri kısa süre tüketti ama satış geri geldi.",
+   "evidence": "veri birikiyor",
+   "text_tr": "📡 Akış haberi — 03:44 (UTC+3) · bilgi amaçlı, işlem değil\n• A) Agresyon patlaması LONG (10 dk sınırı nedeniyle bekletildi) — 03:30 5dk vadeli barı: net taker Δ +174.1 BTC (~$8.1M) ≈ 24s medyanın 3.2× (medyan ~55 BTC; eşik ≥2×), fiyat 46661 → 46732.1 (+%0.15; eşik ≥%0.15, sınırda). Trader tipi: responsif (dipte, 03:30 footprint satıcı tükenmesi FP_EXHAUST 5m+15m sonrası). Sonuç: devam etmedi — 03:35 Δ −284.6, 03:40 Δ −95.2; fiyat 03:44'te 46603.9 (bar kapanışının −%0.27 altı). Kanıt: veri birikiyor (bu bar için hedef oranları ölçülmedi). TB-35 uyarısı: ters yöne ulaşma da aynı sıklıkta, ücret sonrası tüm gruplar negatif.\n  Mekanizma: agresif alışlar dipte defteri kısa süre tüketti ama satış geri geldi.\n• Duvar (Oracle, bilgi): 03:40'ta 46635.3 vadeli ALIŞ 247.9 BTC (~$11.6M) dokunulmadan çekildi → blöf; aynı anda 46636 ve 46672.7 spot alışlar (22–29 BTC) da blöf. İşlem görme %0. TB-28 kanıtı: blöf 53% vs kontrol 34% (n=17), anlamlı değil.\n  Mekanizma: büyük pasif alış emri fiyata yaklaşmadan kaldırıldı; destek izlenimi gerçek değildi.\n• Balina emilimi koşulu yeniden oluştu (ayrı uyarı değil — son Balina uyarısı 00:55, 4 saat sınırı 04:55): 1s spot Büyük net z = −3.14, spot Büyük net 1s −$28.98M; fiyat 46603.9, 1s dip 46375.3'ün üstünde (yeni dip yok). Ölçüm: TB-31 OOS n=121, %50.4 vs kontrol %41.7, zayıf. Teyit bayrağıdır, tek başına işlem değildir.\nBağlam: fiyat bugünkü değer içinde (VAL 46500 / POC 46662.5 / VAH 46950), 4s VAL 46850 altında; OI 15dk +%0.094; short squeeze radarı \"yaklasiyor\" (72.2, değişmedi)."
   }
  ],
- "updated_utc3": "2027-01-02T03:32:46+03:00"
+ "updated_utc3": "2027-01-02T03:45:00+03:00"
 }
